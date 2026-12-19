@@ -136,6 +136,12 @@ works, since the data is loaded as scripts, not fetched.)
 Run `node tests/model-tests.cjs` from the repository root to check date resolution
 in both calendars against published dates. The tests use only Node.js built-ins.
 
+### Playback tests
+
+Run `node tests/playback-tests.cjs` from the repository root. A simulated clock,
+Web Audio context and score SVG let Node check note highlighting, rests, tempo
+changes and stopping offline without a browser or audio device.
+
 ---
 
 ## Adding or fixing chant data
