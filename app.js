@@ -535,6 +535,7 @@ function renderSequenceStanzas(entry) {
     block.className = "sequence-stanza";
     const la = document.createElement("p");
     la.className = "sequence-stanza-latin";
+    la.lang = "la";
     (st.latin || "").split(" / ").forEach(function (line, i) {
       if (i > 0) la.appendChild(document.createElement("br"));
       la.appendChild(document.createTextNode(line));
@@ -666,6 +667,9 @@ function onPlaybackStatus(text) {
 // Hand the freshly rendered score to the engine. Called from renderChant's onReady,
 // so the SVG is already in the DOM (its notation groups are what light up).
 function prepareAudio(score, svg) {
+  // #score is role="img" with a label; the full Latin and English text follow it,
+  // so keep the SVG's syllable fragments out of the accessibility tree.
+  if (svg) svg.setAttribute("aria-hidden", "true");
   const playable = window.ChantPlayback.load(score, svg, onPlaybackStatus, null);
   playBtn.textContent = PLAY_LABEL;
   playBtn.disabled = !playable;

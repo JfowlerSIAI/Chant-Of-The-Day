@@ -61,10 +61,10 @@
     <section class="score-card">
       <div id="mass-options" class="mass-options" role="group" aria-label="Choose which Mass to show" hidden></div>
       <div id="propers-tabs" class="propers-tabs" role="group" aria-label="Choose which proper to show" hidden></div>
-      <div id="score" class="score" aria-label="Square-note notation for today's chant"></div>
+      <div id="score" class="score" role="img" aria-label="Square-note notation for today's chant"></div>
       <div class="score-tools">
         <button type="button" id="play-btn" class="ghost">▶ Hear it</button>
-        <span id="play-note" class="play-note"></span>
+        <span id="play-note" class="play-note" role="status"></span>
         <label class="tempo-control" for="tempo-slider">
           Tempo
           <input type="range" id="tempo-slider" min="80" max="260" step="5" aria-label="Playback tempo in beats per minute" />
@@ -90,15 +90,15 @@
     </section>
 
     <section class="introit-text" aria-label="The introit text">
-      <p class="introit-latin" id="introit-latin"></p>
+      <p class="introit-latin" id="introit-latin" lang="la"></p>
       <p class="introit-translation" id="introit-translation"></p>
       <div class="sequence-stanzas" id="sequence-stanzas" hidden></div>
       <div class="verse-block" id="verse-block" hidden>
         <p class="verse-label">℣ Psalm verse</p>
-        <p class="introit-latin" id="verse-latin"></p>
+        <p class="introit-latin" id="verse-latin" lang="la"></p>
         <p class="introit-translation" id="verse-translation"></p>
         <p class="verse-label" id="gloria-patri-label" hidden>Glória Patri</p>
-        <p class="introit-latin" id="gloria-patri-latin"></p>
+        <p class="introit-latin" id="gloria-patri-latin" lang="la"></p>
         <p class="introit-translation" id="gloria-patri-translation"></p>
       </div>
       <p class="introit-reference" id="introit-reference"></p>
@@ -120,17 +120,17 @@
         <p class="orations-note" id="orations-note" hidden></p>
         <div class="oration-block">
           <h3>Collect</h3>
-          <p class="oration-latin" id="collect-latin"></p>
+          <p class="oration-latin" id="collect-latin" lang="la"></p>
           <p class="oration-translation" id="collect-translation"></p>
         </div>
         <div class="oration-block">
           <h3>Secret</h3>
-          <p class="oration-latin" id="secret-latin"></p>
+          <p class="oration-latin" id="secret-latin" lang="la"></p>
           <p class="oration-translation" id="secret-translation"></p>
         </div>
         <div class="oration-block">
           <h3>Postcommunion</h3>
-          <p class="oration-latin" id="postcommunion-latin"></p>
+          <p class="oration-latin" id="postcommunion-latin" lang="la"></p>
           <p class="oration-translation" id="postcommunion-translation"></p>
         </div>
       </details>

@@ -20,8 +20,8 @@
 :root {
   --gold: #d6ad60;
   --gold-soft: #ecd7a0;
-  --gold-rule: var(--gold-rule);
-  --gold-wash: var(--gold-wash);
+  --gold-rule: rgba(214, 173, 96, 0.28);
+  --gold-wash: rgba(214, 173, 96, 0.18);
   --parchment: #fbf6ea;
   --ink: #1c1a17;
   --cream-edge: #e4d8bd;
@@ -275,7 +275,7 @@ body {
   color: #6b5d44;
 }
 .tempo-control input[type="range"] {
-  accent-color: var(--gold);
+  accent-color: var(--page-rule);
   width: 110px;
 }
 .tempo-control output, .tempo-control span { font-variant-numeric: tabular-nums; }
@@ -287,7 +287,7 @@ body {
   gap: 7px;
 }
 .verse-toggle-control input[type="checkbox"] {
-  accent-color: var(--gold);
+  accent-color: var(--page-rule);
   width: 15px;
   height: 15px;
 }
