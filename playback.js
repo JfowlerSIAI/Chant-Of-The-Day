@@ -273,7 +273,7 @@ window.ChantPlayback = (function () {
     if (!svgEl || !svgEl.isConnected) { finish(); return; }
     if (cursor >= steps.length) { finish(); return; }
 
-    var step = steps[cursor++];
+    var step = steps[cursor];
     var secs = stepSeconds(step);
     if (step.rest) {
       clearHighlight();
@@ -281,7 +281,11 @@ window.ChantPlayback = (function () {
       highlight(step);
       voice(audioCtx, numberToFreq(step.pitchNum), secs);
     }
-    timer = setTimeout(tick, secs * 1000);
+    // Keep the cursor on this note or rest until it finishes so pause can replay it.
+    timer = setTimeout(function () {
+      cursor++;
+      tick();
+    }, secs * 1000);
   }
 
   // Shared body of play()/playFrom(): validate, then start ticking from `idx`.
