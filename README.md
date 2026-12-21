@@ -78,7 +78,12 @@ Tract in Lent, Offertory, and Communion) across their entire temporal cycles:
   through Holy Thursday (with the Scrutiny-Mass year variants), all of
   Eastertide through Pentecost, Trinity, Corpus Christi, Sacred Heart, all of
   Ordinary Time, and Christ the King. Ordinary-Time days whose propers vary by
-  lectionary cycle carry `-a`/`-b`/`-c` variants.
+  lectionary cycle carry `-a`/`-b`/`-c` variants. Movable solemnities follow
+  US usage: the Epiphany is kept on the Sunday from January 2 to 8, the
+  Baptism of the Lord on the Sunday after it (or the Monday, when the Epiphany
+  falls on January 7 or 8), the Ascension on the Seventh Sunday of Easter, and
+  Corpus Christi on the Sunday after Trinity. The 2nd Sunday after the Nativity
+  and 7th Sunday of Easter chants stay in the data but no date resolves to them.
 - **1962 calendar**: Advent through Epiphanytide, Septuagesima, Lent, Passiontide
   and Holy Week, Eastertide, and every Sunday after Pentecost, plus Trinity,
   Corpus Christi, Sacred Heart, and Christ the King.

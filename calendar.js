@@ -25,9 +25,16 @@
  * in data/introits.js. The resolver itself knows nothing about which introits
  * are authored — app.js does the lookup + fallback against INTROITS.
  *
- * V1 simplifications (documented so the gaps are intentional, not bugs):
- *   - Epiphany is fixed to Jan 6 (not transferred to a Sunday).
- *   - Ascension stays on Thursday; Corpus Christi is the Sunday (US usage).
+ * Movable solemnities follow US usage:
+ *   - Epiphany is the Sunday from Jan 2 to Jan 8. When it isn't a Sunday, Jan 6
+ *     is an ordinary Christmas weekday, and there is no "2nd Sunday after the
+ *     Nativity" (every Sunday from Jan 2 to Jan 5 is the Epiphany itself).
+ *   - The Baptism of the Lord is the Sunday after Epiphany, or the Monday after
+ *     it when Epiphany falls on Jan 7 or 8.
+ *   - Ascension is the Seventh Sunday of Easter (Easter + 42), as in most US
+ *     dioceses; the key stays "viri-galilaei", so the 7th-Sunday
+ *     key "easter-7" is no longer emitted. Corpus Christi is the Sunday after
+ *     Trinity.
  *
  * Sanctoral precedence (the fixed feasts the Diocese of La Crosse lists):
  *   Fixed/sanctoral feasts override Ordinary-Time Sundays and every ferial day.
@@ -84,6 +91,10 @@
     // itself is a Sunday, that octave Sunday would be Christmas, so it moves to Dec 30.
     var holyFamily = sundayOnOrBefore(ymd(year, 12, 31));
     if (sameDay(holyFamily, ymd(year, 12, 25))) holyFamily = ymd(year, 12, 30);
+    // Epiphany (US): the Sunday from Jan 2 to Jan 8. The Baptism of the Lord is the
+    // following Sunday, unless Epiphany is Jan 7 or 8, when it moves to the Monday.
+    var epiphany = sundayOnOrBefore(ymd(year, 1, 8));
+    var baptism = epiphany.getUTCDate() >= 7 ? addDays(epiphany, 1) : addDays(epiphany, 7);
     return {
       year: year,
       easter: e,
@@ -92,8 +103,9 @@
       pentecost: addDays(e, 49),
       trinity: addDays(e, 56),
       corpusChristi: addDays(e, 63),     // Sunday after Trinity (US usage)
-      epiphany: ymd(year, 1, 6),
-      baptism: nextSunday(ymd(year, 1, 6)), // Sunday after Epiphany
+      epiphany: epiphany,
+      baptism: baptism,
+      ascension: addDays(e, 42),         // Seventh Sunday of Easter (US usage)
       christmas: ymd(year, 12, 25),
       holyFamily: holyFamily,
       adventOne: adventOne,
@@ -106,7 +118,9 @@
   function otNumberAfterPentecost(sunday, A) {
     return 34 - daysBetween(sunday, A.christTheKing) / 7;
   }
-  // Early OT (Baptism .. Ash Wednesday): the Sunday after Baptism is OT II.
+  // Early OT (Baptism .. Ash Wednesday): the Sunday after Baptism is OT II. When
+  // Baptism is a Monday, the week it opens governs from the Epiphany Sunday, which
+  // gives OT I for its weekdays.
   function otNumberBeforeLent(sunday, A) {
     var secondSunday = nextSunday(A.baptism);
     return 2 + daysBetween(secondSunday, sunday) / 7;
@@ -134,7 +148,7 @@
   }
 
   // Fixed-date feasts (month-day), keyed to the introit keys in data/introits.js.
-  // Jan 1 (Mary), Dec 24 (Christmas Vigil), Dec 25, Jan 6, Nov 2 are handled as
+  // Jan 1 (Mary), Dec 24 (Christmas Vigil), Dec 25, Nov 2 are handled as
   // marquee days in resolve(); everything else lives here. `color` defaults white.
   var SANCTORAL = {
     "2-2":  { key: "candlemas", title: "The Presentation of the Lord", rank: "Feast", link: "https://en.wikipedia.org/wiki/Presentation_of_Jesus_at_the_Temple" },
@@ -330,16 +344,19 @@
           season: "christmas", color: "white", rank: "Feast", dayKey: "holy-family",
           seasonKey: "season-christmas", link: "https://en.wikipedia.org/wiki/Holy_Family" });
       }
-      // 2nd Sunday after the Nativity: a Sunday between Jan 1 and the Epiphany (Jan 6).
-      if (isSun && date.getUTCMonth() === 0 && date.getUTCDate() >= 2 && date.getUTCDate() <= 5) {
-        return out({ key: "dum-medium-silentium", title: "2nd Sunday after the Nativity",
-          season: "christmas", color: "white", rank: "Sunday", dayKey: "dum-medium-silentium",
-          seasonKey: "season-christmas" });
-      }
+      // No "2nd Sunday after the Nativity" in US usage: every Sunday from Jan 2 to
+      // Jan 8 is the Epiphany (handled above), so "dum-medium-silentium" goes unused.
       // Fixed feasts within the Christmas octave (Stephen, John, Holy Innocents,
-      // Dec 26-28) displace a Christmas-Time weekday, but a Sunday (Holy Family or
-      // the 2nd Sunday after the Nativity, already handled above) outranks them.
+      // Dec 26-28) displace a Christmas-Time weekday, but a Sunday (Holy Family,
+      // already handled above) outranks them.
       if (!isSun) { var cfe = fixedFeast(date); if (cfe) return feast(cfe, "christmas"); }
+      // Weekdays between the Epiphany and the Baptism are "after Epiphany" and sing
+      // the Epiphany chants; earlier ones (Jan 6 included, when it isn't the Sunday)
+      // are plain Christmas weekdays that fall back to the Christmas Day Mass.
+      if (date > A.epiphany && date < A.baptism) {
+        return out({ key: "christmas-feria", title: WEEKDAY[dow(date)] + " after Epiphany",
+          season: "christmas", color: "white", sundayKey: "ecce-advenit", seasonKey: "season-christmas" });
+      }
       return out({ key: "christmas-feria", title: "Christmas Time", season: "christmas",
         color: "white", sundayKey: "puer-natus", seasonKey: "season-christmas" });
     }
@@ -418,7 +435,7 @@
           cycle: lectionaryYear(date), seasonKey: "season-easter",
           link: "https://en.wikipedia.org/wiki/Pentecost" });
       }
-      if (sameDay(date, addDays(A.easter, 39))) { // Ascension Thursday (Easter + 39)
+      if (sameDay(date, A.ascension)) { // Seventh Sunday of Easter (US usage)
         return out({ key: "viri-galilaei", title: "The Ascension of the Lord", season: "easter",
           color: "white", rank: "Solemnity", dayKey: "viri-galilaei",
           cycle: lectionaryYear(date), seasonKey: "season-easter",
@@ -436,8 +453,9 @@
         var elf = lesserFeast(date); if (elf) return feast(elf, "easter");
       }
       var ew = 1 + daysBetween(A.easter, sundayOnOrBefore(date)) / 7;
-      // ew 1 is Easter week (octave -> Resurrexi); ew 2..7 are the Eastertide Sundays.
-      var easterKey = ew === 1 ? "resurrexi" : "easter-" + ew;
+      // ew 1 is Easter week (octave -> Resurrexi); ew 2..6 are the Eastertide Sundays.
+      // The 7th Sunday is the Ascension (above), so week 7's weekdays take its key.
+      var easterKey = ew === 1 ? "resurrexi" : ew === 7 ? "viri-galilaei" : "easter-" + ew;
       return out({ key: isSun ? easterKey : "easter-feria",
         title: ferialTitle(ew, "of Easter", date), season: "easter", color: "white",
         dayKey: isSun ? easterKey : null, sundayKey: easterKey,

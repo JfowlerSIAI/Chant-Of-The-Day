@@ -99,6 +99,21 @@ window.INTROITS = {
       source: "Liturgia Latina blog, \"Our Lady on Saturday.\"",
     },
   },
+  "mary-mother-of-the-church": {
+    title: "Salve sancta Parens",
+    latin: "Salve sancta Parens, eníxa puérpera Regem, qui caelum terrámque regit in saécula saeculórum.",
+    translation: "Hail, holy Mother, who brought forth the King who rules heaven and earth for ever and ever.",
+    mode: "Introit · The Blessed Virgin Mary, Mother of the Church · Mode II",
+    reference: "",
+    gabc: "(f3) SAl(ce!fg)ve(f.) *(,) san(f)cta(fe) Pa(f!gwh_f)rens,(f.) (;) e(ef)ní(hhi)xa(h) pu(h)ér(h)pe(h)ra(hiHG') Re(hggfg)gem,(gf..) (:) qui(eh) cae(h)lum(hhh) ter(fe~)rám(f!hhf/gf)que(ef) re(fhhfgv_[oh:h]F~E~)git(fe..) (;) in(ef) saé(hh)cu(hi)la(f.) (,) sae(f!h'i)cu(hiHG')ló(hggfg)rum.(gf..) (::)",
+    source: "Graduale Romanum (GregoBase #1140)",
+    fullGabc: "(f3) SAl(ce!fg)ve(f.) *(,) san(f)cta(fe) Pa(f!gwh_f)rens,(f.) (;) e(ef)ní(hhi)xa(h) pu(h)ér(h)pe(h)ra(hiHG') Re(hggfg)gem,(gf..) (:) qui(eh) cae(h)lum(hhh) ter(fe~)rám(f!hhf/gf)que(ef) re(fhhfgv_[oh:h]F~E~)git(fe..) (;) in(ef) saé(hh)cu(hi)la(f.) (,) sae(f!h'i)cu(hiHG')ló(hggfg)rum.(gf..) (::) T. P. Al(ef'h~)le(h_g)lú(hih){ia},(hhhffe.) (,) al(fh~)le(hghf)lú(f_[oh:h]g_[oh:h]f_[oh:h]){ia}.(f.) (::) Ps. E(e)ru(fe)ctá(eh)vit(h) cor(h) me(h)um(hg) ver(hi)bum(i) bo(hi)num :(h.) (:) * di(hf)co(fh) e(h)go(h) ó(h)pe(h')ra(i) me(hf)a(h) re(ge)gi.(fgf.) (::) Gló(e)ri(fe)a(eh) Pa(h)tri.(h) (::) E(h') u(i) o(hf) u(h) a(ge) e.(fgf.) (::)",
+    verse: { latin: "Eructávit cor meum verbum bonum : dico ego ópera mea regi.", translation: "My heart hath uttered a good word: I speak my works to the king: My tongue is the pen of a scrivener that writeth swiftly.", gloriaPatri: true },
+    blurb: {
+      text: "Unusually for an Introit, this text isn't drawn from Scripture: it's two lines lifted from Sedulius's 5th-century Latin poem Carmen Paschale (Book II, lines 63-64), adapted in the late Middle Ages to enrich a Marian chant repertoire that was otherwise thin. By tradition it is sung to the same melody as the Introit for Epiphany.",
+      source: "Liturgia Latina blog, \"Our Lady on Saturday.\"",
+    },
+  },
   "nativity-mary": {
     title: "Gaudeamus ... Nativitate",
     latin: "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre Maríae Vírginis : de cujus Nativitáte gaudent Angeli, et colláudant Fílium Dei.",

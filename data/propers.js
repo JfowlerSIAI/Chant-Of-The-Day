@@ -245,6 +245,60 @@ window.PROPERS = {
       },
     },
   },
+  "mary-mother-of-the-church": {
+    gradual: {
+      title: "Benedicta et venerabilis",
+      latin: "Benedícta et venerábilis es, Virgo María : quae sine tactu pudóris invénta es mater Salvatóris. ℣. Virgo Dei Génitrix, quem totus non capit orbis, in tua se clausit víscera factus homo.",
+      translation: "Blessed and venerable are you, O Virgin Mary: who without stain were found the mother of the Saviour. ℣. Virgin Mother of God, he whom the whole world cannot contain enclosed himself in your womb, being made man.",
+      mode: "Gradual · The Blessed Virgin Mary, Mother of the Church · Mode IV",
+      reference: "",
+      gabc: "(c4) BE(fe)ne(fg)dí(g)cta(gv.ff/ded.) (,) * et(f) ve(dfe)ne(fg)rá(gff)bi(df)lis(egF'E) es,(e.) (;) Vir(e[ll:1]d~)go(g) Ma(hj)rí(i!jw!kvJI'H//fhf/gh)a :(g.) (:) quae(df) si(feg)ne(gefd) ta(cd)ctu(d.) pu(f)dó(gh)ris(ixh.0/[-0.5]ivHG'h/ef'g) (;) in(gh~)vén(hfhhvGE'fd)ta(cd) es(d.) (,) ma(dc/[1]{/[-3]ix}fg'h)ter(h.0/[-0.5]ivHG'ef'g) Sal(g)va(df)tó(efED.)(,)(ixf.0/[-0.5]hiHG'ge./ghGF'Ef_gF'E)ris.(e.) (::) ℣. Vir(h)go(ixjhhgh/ef'!geg!ivHGhvFDe.) (,) (ghF'Eghfff'1dfED'fg'h) (,) De(gf/gh)i(g) Gé(f)ni(ghgh)trix,(hgh'1f) (;) quem(e[ll:1]d) to(f_g//ef!hvGE'fd)tus(d.) (,) non(e) ca(c)pit(d) or(d!ff//fffdfvED'ef'g)bis,(ghhg.) (:) in(f) tu(f)a(ghgh) se(h) clau(hgh'1f)sit(e[ll:1]d) (,) ví(f_g//ef!hvGE'fd)sce(cd)ra(d.) (;) * fa(cd!ff)ctus(fg) ho(g_[oh:h]f/hgh)mo.(hhf.) (,) (h_ghvFDgff'fvEC//dd[ull:1]c/da..) (,) (cd!fvvDC'd!ff/gff/ded.) (::)",
+      source: "Graduale Romanum (GregoBase #392)",
+      blurb: {
+        text: "Benedicta et venerabilis is sung between the Epistle and the Gospel, and the Gospel of the day (Luke 11:27-28) opens with a woman crying out from the crowd: \"Beátus venter, qui te portávit,\" blessed is the womb that bore you. The Gradual has just sung the same opening word, \"Benedícta,\" of Mary. The verse then presses further into that same image, describing the one whom the whole world cannot contain enclosing himself in Mary's womb, which is precisely the womb the Gospel woman singles out for blessing.",
+        source: "Divinum Officium, Commune/C10 (Missale Romanum formulary)",
+      },
+    },
+    alleluia: {
+      title: "Felix es sacra Virgo",
+      latin: "Allelúia. ℣. Felix es, sacra Virgo María, et omni laude digníssima : quia ex te ortus est sol justítiae, Christus Deus noster.",
+      translation: "Alleluia. ℣. Happy are you, O holy Virgin Mary, and most worthy of all praise: for out of you arose the sun of justice, Christ our God.",
+      mode: "Alleluia · The Blessed Virgin Mary, Mother of the Church · Mode VIII",
+      reference: "Cf. Mal. 4:2",
+      gabc: "(c4) AL(g)le(ghG'Fg)lú(h/jh/jhhg~){ia}.(g'//hvG'Fg.) *(;) ij.(hjjikvJHG.ihj/hiHG.) (,) (kkg//hiHG.iih!iw!jvIH'hg.) (::) ℣. Fe(gjji)lix(i/jkJH'hg) es,(g.) (,) sa(hgh)cra(fh!jjlvKJH'G) Vir(fg~)go(g.) (,) Ma(ghG'Fg/hj)rí(ghg___)a,(g.) (:) et(g) o(ghG~'F~)mni(f) lau(hg/jjhivHG.)(,)(kkg//hiHG.iih!iw!jvI~H~)de(hg) di(hih')gnís(g)si(fg)ma :(g.) (:) qui(gd)a(fe) ex(fg) te(g.) or(hg/hf//gh!jvHGef!gvFEfg)tus(dc) est(c.) (;) sol(gf) ju(fh)stí(hg)ti(fg)ae,(g.) (,) Chri(gh)stus(g) De(g)us(ghG'Fg) ()* no(h/jh/jhhg~)ster.(g'//hvG'Fg.) (,) (hjjikvJHG.ihj/hiHG.) (,) (kkg//hiHG.iih!iw!jvIH'hg.) (::)",
+      source: "Graduale Romanum (GregoBase #481)",
+      blurb: {
+        text: "Felix es sacra Virgo praises Mary as worthy of every praise because Christ, the sun of justice, arose from her. The title \"sun of justice\" comes from the prophet Malachi.",
+        source: "Chant of the Day (this project's own chant entry)",
+      },
+    },
+    offertory: {
+      title: "Beata es Virgo Maria",
+      latin: "Beáta es, Virgo María, quae ómnium portásti Creatórem : genuísti qui te fecit, et in aetérnum pérmanes Virgo, allelúia.",
+      translation: "Blessed are you, O Virgin Mary, who bore the Creator of all: you brought forth him who made you, and you remain a Virgin for ever, alleluia.",
+      mode: "Offertory · The Blessed Virgin Mary, Mother of the Church · Mode VIII",
+      reference: "",
+      gabc: "(c4) BE(fg)á(g./[-0.5]hjHG'gf)ta(ghg___) es,(g.) *(,) Vir(jvIHk_[hl:1]j//ijh/ig./[-0.5]hi/jg.)(,)(jvIHk_[hl:1]j//ijh/ig./[-0.5]hi/jg.)(,)(ggghvGFg_[oh:h]d//g!jhi)go(hg..) (,) Ma(ig/h!jjk)rí(hg)a,(gd..) (;) quae(d) ó(d)mni(d)um(d) por(d)tá(dc/d!ff/gh/jg)sti(g.) (;) Cre(h)a(g)tó(gjI'Ghh//fh!jvGF'fd/ef!ghg)rem :(g.) (:) ge(g_[oh:h]d)nu(f_e)í(fhg)sti(g.) (,) qui(g) te(gh) fe(h_g/hiH'Gj_g//hiH'G//fg/hg/hjjh/i_[oh:h]g)cit,(g.) (:) et(hvGF) in(hji) ae(jhj)tér(hjg)num(gfh.) (,) pér(gj)ma(ji)nes(jkJH'//gi.hjIH'//g!jj/h_[oh:h]i_[oh:h]g_[oh:h]) Vir(ghg___)go,(g.) (:) al(g@k!ik~)le(kv.jkj'kvJ'IG.hj/ijHG.)(,)(h!kik./jkj'kvJ'IG.hi//hjg___)lú(ghg___){ia}.(g.) (::)",
+      source: "Graduale Romanum (GregoBase #567)",
+      blurb: {
+        text: "Beata es Virgo Maria blesses Mary as the one who bore the Creator and gave birth to the one who made her. The antiphon holds together maternity and enduring virginity in a compact praise for Mary.",
+        source: "Chant of the Day (this project's own chant entry)",
+      },
+    },
+    communion: {
+      title: "Beata viscera",
+      latin: "Beáta víscera Maríae Vírginis, quae portavérunt aetérni Patris Fílium.",
+      translation: "Blessed is the womb of the Virgin Mary, which bore the Son of the eternal Father.",
+      mode: "Communion · The Blessed Virgin Mary, Mother of the Church · Mode I",
+      reference: "Cf. Luke 11:27",
+      gabc: "(c4) BE(d)á(f)ta(fe) ví(fg)sce(efED'e)ra(e[ll:1]d..) (,) * Ma(f)rí(gh)ae(hvGF) Vír(ixghg/hi)gi(h)nis,(h.) (:) quae(f) por(gh~)ta(hg/hfgvFE)vé(d!ewfef)runt(e[ll:1]d..) (,) ae(h)tér(ixjhhg/hi)ni(h.) Pa(dc/fg'h)tris(f_e) Fí(cd)li(d_c/d!ewf)um.(e[ll:1]d..) (::)",
+      source: "Graduale Romanum (GregoBase #160)",
+      blurb: {
+        text: "Beata viscera alludes to Luke 11:27, where a woman in the crowd calls out to Jesus, in the Latin of the Vulgate: \"Beatus venter qui te portavit, et ubera quæ suxisti.\" The chant text draws on that cry but reshapes it, naming Mary by name, specifying her virginity, and identifying the child as the Son of the eternal Father. The same text was also set as a monophonic conductus by Pérotin (fl. c. 1200), the Notre Dame composer: Anonymous IV, a late-thirteenth-century English student who studied in Paris, lists \"Beata viscera etc.\" among Pérotin's works of that form.",
+        source: "Cf. Luke 11:27 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Pérotin\" (rev. 1367640205)",
+      },
+    },
+  },
   "nativity-mary": {
     gradual: {
       title: "Benedicta et venerabilis",
