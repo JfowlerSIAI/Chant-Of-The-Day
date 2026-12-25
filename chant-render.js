@@ -184,13 +184,13 @@
   // keep the bar + new clef ("(::c4)"). Without this, St. Fabian & Sebastian's
   // "Gloriosus Deus" Gradual (and a couple of 1962 chants) render as an empty staff.
   //
-  // A note-shape "optional height" print-engraving hint with a millimeter offset —
-  // "[oh:h+2.87mm]" — hits the same `new Custod` crash for an unrelated reason:
-  // Exsurge's tokenizer treats any token whose 2nd character is "+" as a custos
-  // marker, and the "+2.87mm" inside the bracket qualifies. This bracket is a pure
-  // print-kerning hint (it never encodes a pitch), so it's safe to drop outright —
-  // unlike the custos above, there's no "keep the rest" step needed. Without this,
-  // Lent 3's "Exsurge Domine" Gradual (both calendars) fails to render at all.
+  // Square-bracket codes inside a note group — "[ll:1]", "[oh:h]", "[uh:l]",
+  // "[-0.5]", "[oh:h+2.87mm]" — are print-engraving hints (ledger lines, episema
+  // heights, kerning) and never encode a pitch. Exsurge doesn't know them and reads
+  // their letters as notes: "e[ll:1]d" drew and played e, l, l, d. The "+2.87mm" form
+  // also hit the `new Custod` crash above. So every bracket inside a group is dropped.
+  // Until 2026-12-24 only the "+" form was, and about 1,000 entries had false notes.
+  //
   // A liquescent "~" on an UPPERCASE (descending) note -- "F~", "E~" -- leaves
   // that note's bounds entirely NaN (x, y, width AND height), unlike the
   // height-only NaN repairNotationBounds handles above, so there's nothing
@@ -210,9 +210,12 @@
   // and the note COUNT is unchanged -- verified on that Offertory, which keeps
   // all 69 notations and 136 sounding notes either way, so playback timing, the
   // audio bounce and the highlight's group/note indices are untouched.
+  //
+  // Braces in the words -- "al(f)le(g)lú(h){ia}.(g)" -- only tell Gregorio how to
+  // center a syllable. Exsurge printed them, so they are dropped outside note groups.
   function sanitizeGabc(gabc) {
     return gabc.replace(/[a-m]\+(?=::)/g, "")
-      .replace(/\[oh:[^\]]*\+[^\]]*\]/g, "")
+      .replace(/\([^)]*\)|[{}]/g, function (m) { return m[0] === "(" ? m.replace(/\[[^\]]*\]/g, "") : ""; })
       .replace(/([A-M]'?)~/g, "$1");
   }
 
@@ -266,10 +269,31 @@
   // pitch and modifier is kept and the note count is unchanged, so playback timing
   // and highlight indices are untouched; only that neume's ligature shape changes.
   // Seven Cantus & Chronicle chants hit this, e.g. GregoBase 8297 "Laudate Dominum".
+  //
+  // Other long neumes don't crash but come back with four or five notes repeated:
+  // "hghfgvFE" parses as 11 notes, not 7. The same split repairs them, so a group
+  // also counts as broken when its parsed notes don't match the notes written.
+  function writtenNotes(grp) {
+    var g = grp.replace(/(^|[^a-zA-Z'])[cf]b?[1-4]/g, "$1")   // clefs
+      .replace(/[a-m][xy#]/g, "").replace(/[a-m]\+/g, "");     // accidentals, custodes
+    return (g.match(/[a-mA-M]/g) || []).length;
+  }
+
+  function writtenNotesIn(gabc) {
+    return (gabc.match(/\([^)]*\)/g) || []).reduce(function (n, grp) {
+      return n + writtenNotes(grp.slice(1, -1));
+    }, 0);
+  }
+
+  function parsedNotes(score) {
+    return score.notations.reduce(function (n, x) { return n + (x.notes || []).length; }, 0);
+  }
+
   function groupLaysOut(clef, grp) {
     try {
       var ctxt = new window.exsurge.ChantContext();
       var score = window.exsurge.Gabc.loadChantScore(ctxt, "(" + clef + ") a(" + grp + ")", true);
+      if (parsedNotes(score) !== writtenNotes(grp)) return false;
       layoutPreamble(ctxt, score);
       score.notations.forEach(function (n) { n.hasLyric(); n.performLayout(ctxt); });
       return true;
@@ -356,12 +380,15 @@
     attemptRender(targetEl, sanitized, onReady, current, function (err) {
       if (!current()) return;
       var repaired = splitCrashingNeumes(sanitized);
-      if (repaired === sanitized) { fail(err); return; }
+      if (repaired === sanitized && err !== REPEATED_NOTES) { fail(err); return; }
       attemptRender(targetEl, repaired, onReady, current, fail);
-    });
+    }, true);
   }
 
-  function attemptRender(targetEl, gabc, onReady, current, onError) {
+  // checkNotes is set on the first attempt only: a chant whose repeated notes can't
+  // be repaired is still worth drawing.
+  var REPEATED_NOTES = new Error("Exsurge repeated notes in a neume");
+  function attemptRender(targetEl, gabc, onReady, current, onError, checkNotes) {
     targetEl.innerHTML = "";
     try {
       const ctxt = new window.exsurge.ChantContext();
@@ -379,6 +406,7 @@
       } finally {
         wordStartFlags = null;
       }
+      if (checkNotes && parsedNotes(score) !== writtenNotesIn(gabc)) throw REPEATED_NOTES;
       const containerPx = targetEl.clientWidth || 660;
       const layoutWidth = Math.max(MIN_LAYOUT_WIDTH, containerPx / CHANT_SCALE);
       layoutScore(ctxt, score, function () {

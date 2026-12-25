@@ -39,7 +39,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) AL(fh~)le(gvFE'h)lú(gf~){ia}.(f.) *(;) ij.(ivHGF'Effg//hvGF'E/![ull:0{1]fc/!cb[ull:}]//fv.ef!gvgf.0) (::) ℣. Sta(f!gw!hvGF'E)bat(hij) san(kxkvJIH'GFghf)cta(f) Ma(fe)rí(fgff)a,(e.) (;) cae(fe)li(hij) Re(kxkvJIH'ih)gí(iki)na,(j.0kvJIH'GF.) (;) et(fgff) mun(e)di(ghi) Dó(ivH'GhvGFgf)mi(ef)na,(f.) (:) jux(h)ta(gf) cru(gvFEf!gwh)cem(gf) Dó(hi)mi(h)ni(g) no(ij)stri(j.) (,) Je(ji)su(gh) Chri(fvECef)sti(f/ghggf.0) *(,) do(fh)lo(gvFE'h)ró(gf)sa.(f.) (;) (ivHGF'Effg//hvGF'E/![ull:0{1]fc/!cb[ull:}]//fv.ef!gvgf.0) (::)",
       source: "Graduale Romanum (GregoBase #853)",
       blurb: {
-        text: "Stabat sancta Maria alludes to John 19:25, where four women stand at the cross: Mary the mother of Jesus, her sister Mary of Cleophas, and Mary Magdalen. The chant singles out Mary alone, and adds titles absent from the Gospel verse, \"caeli Regína et mundi Dómina\" (Queen of heaven and Lady of the world), before naming her sorrow. The word the Gospel uses for standing, \"stabant,\" reappears here as \"stabat,\" the one verbal thread the chant carries over directly.",
+        text: "Stabat sancta Maria alludes to John 19:25, where three women named Mary stand at the cross: the mother of Jesus, Mary of Cleophas, and Mary Magdalen. The chant singles out Jesus' mother and adds titles absent from the Gospel verse, \"caeli Regína et mundi Dómina\" (Queen of heaven and Lady of the world), before naming her sorrow. The word the Gospel uses for standing, \"stabant,\" reappears here in the singular as \"stabat\" to match.",
         source: "Cf. John 19:25 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -125,7 +125,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) RE(ff)spi(f)ce,(gh) *(,) Dó(h)mi(fg)ne,(ix[oh:h{]g_d//f_eg.[oh}]higgf.0) (;) in(f) te(g)sta(h)mén(jj)tum(j_h) tu(hjjh)um :(jjjh/jkjj'j/hih.) (:) et(jjk) á(j)ni(jik)mas(kjjvIH.) (,) páu(ixhi~)pe(hg)rum(gig/iii) tu(fg)ó(fg)rum(ixf!iiig/jjjh) (,) (jjjvIH'jggf.0) (:) ne(f) ob(f)li(g)vi(h)scá(h/jjh/jh/jf)ris(f.) (;) in(gv.fhg) fi(f_[oh:h]g_[oh:h]f_[oh:h])nem.(ixf./[-0.5]hj//klKJ'jg//h_f//hiGF.) (z0::c3) ℣. Ex(d)súr(d)ge(fe) Dó(eh)mi(h)ne,(ih) (,) (hhh'/ihhg./[-0.5]i/ji/!ih.0/[-0.5]j/!kj/!jh.0/[-0.5]i/jiig./h/ihh//fh//ghFE'e[ll:1]d.0) (:) et(d) jú(fdfED//f_d/ef!gwhhi)di(h)ca(hhi!kvvh_[oh:h]i_[oh:h]h._[oh:h]) (;) cau(hh/ihghFE'e[ll:1]d.0)(,)(fdfED//f_d/ef!gwh/ih~)sam(hi) tu(h'/ihhg/h'/ihhg/h'/ihhggfg)am :(gf..) (:) me(d)mor(ef) e(f_e/f!gwhhi)sto(h.) (,) op(h)pró(h)bri(ivHF'fe)i(f!hhhf//hhhvGF'hee[ll:1]d.0) (;) ser(d)vó(dfE'D)rum(ef) * tu(h)ó(hiH'Fhhh)rum.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff//dfe/fee[ll:1]d.0) (::)",
       source: "Graduale Romanum (GregoBase #1232)",
       blurb: {
-        text: "Respice Domine gathers Psalm 74's pleas for the covenant, the poor, and the servants who bear reproach. The thirteenth Sunday Gospel ends when one healed man returns to give glory to God, so the Gradual's appeal stands within a day of remembered mercy.",
+        text: "Respice Domine takes its pleas from Psalm 74, asking God to look upon his covenant and not to forget the souls of his poor. The day's Gospel ends with Christ healing ten lepers who had cried out for mercy. God remembered all ten, and yet nine of them forgot him. Only a Samaritan came back to give thanks.",
         source: "Ps. 74:20, 19, 22 (Vulgate numbering Ps. 73:20, 19, 22) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent13-0.txt [Officium heading]; Divinum Officium, Pent13-0 (Missale Romanum formulary)",
       },
     },
@@ -179,7 +179,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BO(ff)num(fg) est(fef.) (,) * con(f)fí(ixg!hwi)de(gf)re(fgFD.1) (,) in(d) Dó(dgf/gh)mi(g)no,(ixg./hiGF'fd/f_[oh:h]g_[oh:h]f._[oh:h]) (;) quam(ixhih) con(hg~)fí(gj)de(jjh)re(ixhv.fhg___/hiH'GF'fhvGFgf..) (,) in(fg) hó(g)mi(gff)ne.(dec.) (,) (fhg___/jkijh.fhg/hggf.0) (z0::c3) ℣. Bo(d)num(f) est(gxfh/ih/i_[oh:h]h//ivFD'//fh.ivFD'f!hfg.) (,) (fh/ih/i_[oh:h]h//ivFD'e_[oh:h][ll:1]d.0ddd/f_h/ijh.1) (;) spe(hi)rá(h)re(hg) in(ij) Dó(i_[oh:h]h)mi(h)no,(hg/i_[oh:h]h//jvIH'Ghf..) (:) quam(hh) spe(h)rá(ih/ij_hih/ij_ij//hi/jij)re(jh/jkihh/fgf.) (;) * in(de'f) prin(f)cí(fhGF')pi(i)bus.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff/dfe/fee[ll:1]d.0) (::)",
       source: "Graduale Romanum (GregoBase #547)",
       blurb: {
-        text: "Bonum est confidere in Domino sets confidence in the Lord against confidence in people and princes. The Gradual repeats that contrast in its two verses, making trust in the Lord its full response.",
+        text: "The verses of the Gradual, Psalm 118:8-9, say that it is better to trust in the Lord than in man, and better to hope in the Lord than in princes. The day's Gospel, from Matthew 6, puts the same choice in Christ's own words: \"No man can serve two masters.\"",
         source: "Ps. 118:8-9 (Vulgate numbering Ps. 117:8-9) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent14-0.txt [Officium heading]; Divinum Officium, Pent14-0 (Missale Romanum formulary)",
       },
     },
@@ -205,7 +205,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) IM(gh~)mít(hv.fhg)tet(g.) *(,) An(g!jj//jjj)ge(h)lus(ghg.) Dó(h!iwjjvIG)mi(h!iwjjvIG)ni(h!iwj/kjji.) (;) in(j) cir(hg~)cú(j'/ki'/jh')i(h)tu(f_[oh:h]g_[oh:h]f._[oh:h]) (,) ti(hg)mén(hg/jj//jjj)ti(hg)um(ixgv.fh!ivHG) e(ghg___)um,(g.) (:) et(g) e(gh/ji)rí(jjvIG)pi(h!iwji)et(j.) e(jjh/jkjkvJI)os :(j.) (:) gu(ji)stá(jv.jjj/kjk)te(h_g) (,) et(g) vi(hji)dé(jkj'/ki'jvH'GjjvIH'iwj)te,(g.) (;) quó(gh)ni(gf)am(g) su(h)á(h/jjj)vis(g) est(h_g/h!iwj/kjji.) (;) Dó(j'/kj'/ki'jvH'Fg.)(,)(fgh!jvvIH'iw!jvIH)mi(gh!ivHG'h)nus.(hg..) (::)",
       source: "Graduale Romanum (GregoBase #747)",
       blurb: {
-        text: "Psalm 34 supplies two consecutive verses for this Offertory, though the second is cut short. Verse 9 reads in full, \"O taste, and see that the Lord is sweet: blessed is the man that hopeth in him,\" yet the chant stops after \"taste and see that the Lord is sweet,\" leaving the closing beatitude aside. The Gospel of the day, from Matthew 6, is the passage in which Jesus tells his disciples not to be anxious about food or clothing, trusting in the Father's care, and so the invitation to taste and see the Lord's sweetness rests within a sustained meditation on trust and divine provision.",
+        text: "Psalm 34 supplies two consecutive verses for this Offertory, though the second is cut short. Verse 9 reads in full, \"O taste, and see that the Lord is sweet: blessed is the man that hopeth in him,\" yet the chant stops after \"taste and see that the Lord is sweet.\" By dropping the beatitude, it keeps the focus on the bread and wine that shortly after the chant concludes will become the Lord himself.",
         source: "Ps. 34:8-9 (Vulgate numbering Ps. 33:8-9) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent14-0 (Missale Romanum formulary)",
       },
     },
@@ -354,7 +354,7 @@ window.PROPERS_1962 = {
       gabc: "(c2) AL(c)le(cfe)lú(g/fg~){ia}.(g.) *(,) ij.(hgjvIH//ef!gvvFDC.) (;) (g_[oh:h]f/h_e//fggvFD'Cd_eddc.) (::) ℣. Dó(c!feg)mi(fg)ne,(g.) (,) ex(gh!i'j)áu(j_k)di(g_[oh:h]i_[oh:h]g_[oh:h]!hwi_[oh:h]hivHGhg..) (;) o(f)ra(fff)ti(gi)ó(hv.ghf)nem(dfE'De) me(cdc___)am,(c.) (:) et(c) cla(cfe)mor(fg~) me(gg/i_[oh:h]gg'h!i'j//hjI'HGhi)us(hg..) *(;) ad(c) te(cfe) vé(g)ni(fg)at.(g./hgjvIH//ef!gvvFDC.) (;) (g_[oh:h]f/h_e//fggvFD'Cd_eddc.) (::)",
       source: "Graduale Romanum (GregoBase #595)",
       blurb: {
-        text: "Psalm 102:2 is the verse this alleluia carries, though the psalm opens one verse earlier with a heading-like line the Douay-Rheims renders: \"The prayer of the poor man, when he was anxious, and poured out his supplication before the Lord.\" The alleluia steps past that introduction and begins the plea itself. There is also a small textual difference worth noticing: where the Clementine Vulgate reads \"clamor meus ad te veniat,\" the chant sings \"pervéniat,\" a compound form of the same verb carrying the same sense of arriving or reaching.",
+        text: "Psalm 102:2 is the verse of this Alleluia. The Psalm opens with \"The prayer of the poor man, when he was anxious, and poured out his supplication before the Lord.\" The good news, or Gospel, that every Alleluia introduces is the answer to that anxious prayer. There is also a small textual difference. Where the Clementine Vulgate reads \"clamor meus ad te veniat,\" the chant sings \"pervéniat,\" a compound form of the verb with the same sense of arriving or reaching.",
         source: "Ps. 102:2 (Vulgate numbering Ps. 101:2) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -380,7 +380,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) VO(ef'g)vé(f)te,(f.) *(,) et(ef'h~) réd(hhi)di(h)te(h.) (,) Dó(h)mi(hhh)no(f) De(h)o(f) ve(hih)stro,(hhh) (;) o(fgF~'E~)mnes(f_e) qui(e) in(e) cir(ehg~)cú(hi)i(i)tu(hi) e(i)jus(e.) (,) af(f)fér(hih)tis(gh) mú(f)ne(f_[oh:h]g_[oh:h]f_[oh:h])ra :(f.) (:) ter(h)rí(hj)bi(iji)li,(i.) (,) et(hg) e(h_[oh:h]i_[oh:h]f_[oh:h])i(f.) qui(hg) au(hi)fert(hvGF) (,) spí(h)ri(h)tum(g!i'j) prín(ji/jhi)ci(h.g!hwihi)pum :(ih..) (:) ter(h)rí(hgh)bi(f)li(e.) (,) a(fgef)pud(efE'C) o(ef)mnes(f_e) re(hh)ges(ig/h_g) ter(fg!hvGF'g)rae.(gf..) (::)",
       source: "Graduale Romanum (GregoBase #1134)",
       blurb: {
-        text: "Psalm 76 calls those around the Lord to make their vows and bring their offerings. The Communion continues with the Psalm's awe before God, who takes away the spirit of princes and is terrible among earthly kings.",
+        text: "Psalm 76 praises the God who broke the bow, the shield, and the sword, and who rose in judgment to save the meek of the earth. Its last two verses, the text of this Communion, tell all who are around him to pay their vows and bring him gifts. The faithful have just offered their gifts at the altar, and as this chant is sung they receive the Lord himself in return.",
         source: "Ps. 76:12-13 (Vulgate numbering Ps. 75:12-13) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent17-0.txt [Officium heading]; Divinum Officium, Pent17-0 (Missale Romanum formulary)",
       },
     },
@@ -462,7 +462,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) AL(ef)le(f)lú(hf/hh/ihhi){ia}.(ijhhe.) *(,) ij.(hhh'j!lvI'HGF'gwhf.1) (::) ℣. Con(f)fi(hh)té(i)mi(h)ni(hjihh/fgf.) (,) Dó(hf/hh/ihhi)mi(f)no,(efe.) (;) et(fd) in(e)vo(f)cá(fih'/ig'/hf)te(efe.) (,) no(f)men(fgef) e(f!gwhgh)jus :(gf..) (:) an(g)nun(e)ti(f)á(hjIH'h//fiH'GEf./hf/hf/he)te(e.) (,) in(e)ter(e) gen(egFE'f!hhhf//ijhh)tes(g_[oh:h]fgvFEfe..) *(;) ó(fd)pe(e)ra(f) e(hf/hh/ihhi)jus.(ijhhe.) (,) (hhh'j!lvI'HGF'gwhf.1) (::)",
       source: "Graduale Romanum (GregoBase #1192)",
       blurb: {
-        text: "Psalm 105:1 joins thanksgiving to calling on the Lord's name and making God's deeds known among the nations. The Alleluia takes that first verse as a brief summons to praise in public.",
+        text: "Psalm 105 opens by calling on Israel to thank the Lord and to \"declare his deeds among the Gentiles.\" The Alleluia sings that verse just before the Gospel, in which God's word is proclaimed to the nations.",
         source: "Ps. 105:1 (Vulgate numbering Ps. 104:1) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -475,7 +475,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) SI(ghg) am(f)bu(g)lá(gj/hi//hjj'1j)ve(kjjvI'HG)ro(hhg.) *(;) in(g) mé(hg/h!jjk)di(hg)o(g.) (,) tri(g!hwi_[oh:h]h)bu(hg)la(gffvED')ti(g)ó(g!hwihi)nis,(hg..) (:) vi(ghg)vi(f)fi(g)cá(gj/hi//h!jj//jjjhhggf.0)(,)(h!iwjj)bis(kj~) me,(jv.ijh'ivH'G//jjjvIH'iw!jvIH) (,) Dó(hg)mi(g!hwihi)ne :(hg..) (:) et(g!h!gh~) su(f)per(g) i(gjji!jwkj)ram(j_k) (,) in(j)i(jkJ'H)mi(ji)có(jv.ijhi)rum(hhg.) (,) me(g)ó(ghGF'gffvEDgh)rum(g.) (;) ex(h)tén(gjI'Ghh//fh!jvGF'fd/ef!ghg)des(g.) (;) ma(ig/h!jj/klKJ'jvIG)num(jj) tu(h!iw!jvI'HG'h)am,(gh/ih..) (:) et(g) sal(hi~)vum(i) me(i) fe(ij!kvJHji)cit(i.) (;) déx(ij'k)te(j)ra(kjj'jj_h) tu(jj//jjj_h//jjh//jvIGh.)(,)(fh!jvIG___//ivHGhg)a.(g.) (::)",
       source: "Graduale Romanum (GregoBase #616)",
       blurb: {
-        text: "Si ambulavero draws its text from a single verse of Psalm 138, but it quietly rewrites the verbs. Psalm 138:7 in the Vulgate looks back in thanksgiving, with \"extendisti manum tuam\" and \"salvum me fecit dextera tua\" recording in the past tense what God has already done. The Offertory shifts both verbs to the future, \"extendes\" and \"salvum me faciet,\" turning the psalmist's retrospective confidence into a petition, something asked for at the moment of the offering of the gifts rather than gratefully remembered.",
+        text: "Si ambulavero draws its text from a single verse of Psalm 138, but it quietly rewrites the verbs. Psalm 138:7 in the Vulgate looks back in thanksgiving, with \"extendisti manum tuam\" and \"salvum me fecit dextera tua\" recording in the past tense what God has already done. The Offertory shifts both verbs to the future, \"extendes\" and \"salvum me faciet,\" turning the psalmist's retrospective confidence into a petition asked for at the moment of the offering of the gifts.",
         source: "Ps. 138:7 (Vulgate numbering Ps. 137:7) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -488,7 +488,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) TU(h) man(hf~)dá(hi)sti(h.) *(,) man(fe~)dá(gxfgf)ta(e) tu(f/hhh)a(h.) (,) cu(d)sto(ef)dí(gxfgF'E)ri(hh) ni(i_[oh:h]h)mis :(hiHF.1) (:) ú(gxfg)ti(f)nam(f) di(f)ri(gxgh)gán(h)tur(f) vi(ih)ae(gxgh) me(gxh)ae,(hihh/fgf.) (;) ad(d) cu(ef)sto(gxfgf')di(e)én(fgF~'E~)das(f_e) (,) ju(d)sti(gxfgf')fi(e)ca(fgf')ti(e)ó(fg!hvG'FE)nes(fe/f_e) tu(de!fvED'e)as.(e[ll:1]d..) (::)",
       source: "Graduale Romanum (GregoBase #479)",
       blurb: {
-        text: "Tu mandasti draws two consecutive verses from Psalm 119, verses 4 and 5, without omission or interruption. It is sung as Communion at the Mass for the nineteenth Sunday after Pentecost, where the Gospel is the parable from Matthew 22 of a king whose invited guests ignored his summons to a wedding feast and went about their own business. The longing to have one's ways directed toward keeping God's commandments is prayed at the very moment of receiving that feast, and against the Gospel's picture of those who turned away.",
+        text: "Tu mandasti draws two consecutive verses from Psalm 119, verses 4 and 5. The Gospel read just prior for the nineteenth Sunday after Pentecost is the parable of a king whose invited guests ignored his summons to a wedding feast and went about their own business. The chant prays for one's ways to be directed toward God's commandments, so as not to become like those invited guests.",
         source: "Ps. 119:4-5 (Vulgate numbering Ps. 118:4-5) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent19-0 (Missale Romanum formulary); Divinum Officium, Pent19-0.txt [Officium heading]",
       },
     },
@@ -503,7 +503,7 @@ window.PROPERS_1962 = {
       gabc: "(c2) O(c.d!ewff)cu(gffvED)li(d_c) *(,) ó(cd/ede)mni(cd!evDC'd)um(dc..) (;) in(cf) te(fg) spe(g'hvGF')rant,(gffe~) (,) Dó(fg)mi(g)ne :(gigivvHGhg/j_i//hjii/ghg.) (:) et(f) tu(h/iji) das(i_[oh:h]h) il(iiiv_[oh:h]H~G~)lis(ghgg/efe.) (;) e(ef!gh!ivGF'Ef_g)scam(ghff'fvE'DCdc..) (;) in(cd) tém(fe/f_g)po(gefvEDef)re(e./fgf'/gd//evDCdc..) (;) op(cd)por(fe~)tú(fgf)no.(fg!ii//g!iiivGF'fvD'C) (,) (fffdfvEC'dc'/fd/e[ll:1]ddc.) (::) ℣. A(g)pe(hgge/f'/gffe/g'/hgge//f'/gff)(,)(d!fffvDC'd!ff//eg!hvFEghG'Fgh)ris(gh) tu(g.) (;) ma(gigivvHGhg/j_i)num(i_[oh:h]h) (,) tu(hjI'HG)am :(gv.d_f!g!hw!ivHF'iv//hig/hhg.) (:) et(ghG'E) im(f!gwh)ples(g'/hg'/hff'f/gddc//dc/ded.) (,) o(cd)mne(c) á(c)ni(c.d!ew!fvED'e)mal(dc..) *(;) be(cd)ne(fe)di(fgf)cti(ge)ó(fg)ne.(fg!ii//g!iiivGF'fvD'C) (,) (fffdfvEC'dc'/fd/e[ll:1]ddc.) (::)",
       source: "Graduale Romanum (GregoBase #1230)",
       blurb: {
-        text: "Oculi omnium in te sperant sets two consecutive verses of Psalm 145: first, creatures wait upon the Lord for food, then God opens his hand to fill them with blessing. The Gradual moves from waiting eyes to the generosity that answers them.",
+        text: "Oculi omnium in te sperant sets two consecutive verses of Psalm 145. In the first, creatures wait upon the Lord for food, and in the second he opens his hand to fill them with blessing. Sung between the Epistle and the Gospel, the Gradual places that prayer for food right before the faithful are fed with the word of God.",
         source: "Ps. 145:15-16 (Vulgate numbering Ps. 144:15-16) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent01-4.txt [Officium heading]; Divinum Officium, Pent01-4 (Missale Romanum formulary)",
       },
     },
@@ -570,7 +570,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) AL(ef'g~)le(g./hig/hffe)lú(fg~){ia}.(g.) *(;) ij.(fiH'Fg./f!hh) (,) (f!gwh'!ivH'Fg./f!hh) (,) (g!hwi!jvIH'ivHF'gffe.) (;) (ef/hffe//gihh'hhvG'FE//g_[uh:l]hggf.0) (::) ℣. In(e!fwggf) éx(f!gwh)i(gf)tu(f.) Is(hjji)ra(gfhvF'Eg)el(g.) (;) ex(kxfji___!jw!kvJI'j) Ae(gfh)gý(ef'h)pto,(g//hiG'FhvGEf.) (:) do(fg!h'i)mus(i_[oh:h]g) Ja(hiG'Fhhg)cob(g.) (;) de(eg) pó(i_[oh:h]g/ijIG.e_[oh:h]g_[oh:h]f_[oh:h]ivGFhhg)pu(ef)lo(f.) *(,) bár(ef'g~)ba(g)ro.(gv.fiH'Fg./f!hh) (,) (f!gwh'!ivH'Fg./f!hh) (,) (g!hwi!jvIH'ivHF'gffe.) (;) (ef/hffe//gihh'hhvG'FE//g_[uh:l]hggf.0) (::)",
       source: "Graduale Romanum (GregoBase #1380)",
       blurb: {
-        text: "In exitu Israel de Aegypto begins the psalm's account of Israel's departure from Egypt. The next verse names God's sanctuary and Israel's dominion, so the Alleluia opens a song of the Lord's power in deliverance.",
+        text: "In exitu Israel de Aegypto begins the psalm's account of Israel's departure from Egypt. The psalm goes on to name Judea as God's sanctuary and Israel as his dominion, but the Alleluia stops before that verse. The Gospel about to be proclaimed takes its place, and God's dominion extends to all who hear it.",
         source: "Ps. 114:1 (Vulgate numbering Ps. 113:1) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -583,7 +583,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) VIR(c) e(ef'g)rat(f.) *(,) in(fe~) ter(fhvhfgv_[oh:h]F~E~)ra(fe..) (;) nó(h)mi(hi_[oh:h]H'_[oh:h]GF)ne(f.e!fw!gvFE'f) Job,(f!gwhf.1) (:) sim(h'/igh)plex(f.) et(gh'i~) re(i_[oh:h]g/hihi)ctus,(f.) (;) ac(f) ti(fe)mens(f!gwh/ig/h_g) De(fhf)um :(fe/fgf.) (:) quem(fc~) Sa(ef'g)tan(fe~) pé(hi'j)ti(jiihi)it,(i_[oh:h]h) (;) ut(hhg) ten(fe~)tá(fg!hvGF'g)ret :(gf..) (:) et(f) da(h)ta(hi) est(i) e(ij)i(i.) pot(i)é(i'/jij)stas(hih.) (,) a(f) Dó(hi)mi(ivH'GhvGF'g)no(gf..) (;) in(fe~) fa(f)cul(hg~)tá(h)te(f.) (,) et(f) in(hg~) car(h)ne(f) e(fgF~'E~)jus :(fe/fgf.) (:) per(fc~)di(e)dít(fg~)que(f.) (,) o(fgF~'E~)mnem(f_e) sub(hg)stán(hi)ti(iv.hh/i_[oh:h]h)am(h) i(h)psí(hig/hg)us,(fe..) (;) et(fhf___!gw!h!gh~) fí(f)li(fg!hvGF'g)os :(gf..) (:) car(hhg~)nem(ih~) quo(hhg)que(fe) e(fgF~'E~)jus(f_e) (;) gra(f)vi(h) úl(hhg)ce(fe)re(f.) (,) vul(f)ne(h.f!gwh_g)rá(fg!hvGF'g)vit.(gf..) (::)",
       source: "Graduale Romanum (GregoBase #1363)",
       blurb: {
-        text: "Vir erat in terra Hus takes Job's opening description of a man who is simple, upright, and fears God. It makes that confession of integrity the starting point for its account of Job's trial.",
+        text: "Vir erat in terra Hus takes Job's opening description of a man who is \"simple and upright, and fearing God,\" and then tells of his trial. During the Offertory the priest washes his hands with the words of Psalm 26, \"I will wash my hands among the innocent,\" and prays to be redeemed as one who has walked in innocence. The chant describes in Job the uprightness the priest is asking for before he offers the sacrifice.",
         source: "Job 1:1 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent21-0.txt [Officium heading]; Divinum Officium, Pent21-0 (Missale Romanum formulary)",
       },
     },
@@ -611,7 +611,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) EC(ixdh!ivHGfhg/hi)ce(h.) *(,) quam(fh~) bo(h)num,(ghGE.) (,) et(f) quam(ghg/hf~) ju(gh)cún(g_[oh:h]e/fgfg)dum(d.) (;) ha(h)bi(jj)tá(jkj)re(jijvIHiij) fra(g!hwi'!jv)tres(ih..) (;) in(fh) u(ixh_g!jjvH'G//hig)num!(efd/f_h//ghGE/!f_g/!/!fgFD.1) (::) ℣. Sic(d)ut(d) un(dh~)guén(h)tum(hjH'GF.eg/hgh//fgFD.1) (,) (cd/fd//cd!ff/g.h!iw!jvIH.) (;) in(h) cá(h)pi(h)te,(hjH'Gh!jjjh//jjjvIH'jggf.0) (:) quod(hk) de(k_[hl:1]j)scén(j_lKJ'kjj'jh~)dit(i_[oh:h]h_[oh:h]) (,) in(f) bar(ixhv./!fhg/!hiG'F/!/!gf/ghf/!f'fd!ewfef)bam,(e[ll:1]d..) (:) bar(d/fff)bam(g_[oh:h]f) *() A(f')a(hg'h)ron.(hhf.) (,) (h_ghvFDgff'fvE'C//ddc/da..) (,) (cd!fvvDC'd!ff/gff/ded.) (::)",
       source: "Graduale Romanum (GregoBase #614)",
       blurb: {
-        text: "Ecce quam bonum draws its respond from Psalm 133, but cuts the psalm short at a striking point. Verse 2 continues past the beard of Aaron to add \"which ran down to the skirt of his garment,\" and the psalm closes with a third verse: \"As the dew of Hermon, which descendeth upon mount Sion. For there the Lord hath commanded blessing, and life for evermore.\" The chant stops before the garment, before Hermon, and before the final promise of blessing, leaving the image of the anointing oil suspended mid-descent.",
+        text: "Ecce quam bonum draws its text from Psalm 133 but ends partway through the second verse. The psalm continues with the oil running down to the skirt of Aaron's garment, then the dew of Hermon and the promise of \"life for evermore.\" The chant stops with the anointing oil suspended mid-descent, as if the upcoming Gospel will fulfill the Old Testament action.",
         source: "Ps. 133:1-2 (Vulgate numbering Ps. 132:1-2) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -624,7 +624,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) AL(d)le(ff)lú(gv.f!hgh){ia}.(hjH'GF.) *(;) ij.(e!gwhgh./fhg/hffvEC.) (,) (d!ewf!gv.egF'ED'ewfd.1) (::) ℣. Qui(cd) ti(ixdh//gihivGF//ggf/gg//fgh!jjg)(,)(ixhhghvGF.hiHG'hw!ivHGhi)ment(h.) (,) Dó(h_g/jjvH'Gixhihi)mi(g)num,(ge~) (,) spe(f_e/f!gwhgh)rent(hg/hf/ghg) in(gd) e(f_e/g_[oh:h]fgvFD'ewfd)o :(d.) (:) ad(d)jú(d/ffd/ffddef!gh)tor(ghg.) (,) et(f) pro(ghg)té(h/jjhhgh.)(,)(ixfh!ivGF'fd/ffhvGF'fvED)ctor(e[ll:1]d..) (;) * e(d)ó(d/fff/g_[oh:h]f)rum(f!hgh) est.(hjH'GF.) (;) (e!gwhgh./fhg/hffvEC.) (,) (d!ewf!gv.egF'ED'ewfd.1) (::)",
       source: "Graduale Romanum (GregoBase #933)",
       blurb: {
-        text: "Qui timent Dominum comes last in a sequence of three verses that make the same promise in turn to the house of Israel, the house of Aaron, and everyone who fears the Lord. Psalm 115 says of each that they hoped in the Lord and found him their helper and protector.",
+        text: "Qui timent Dominum comes last in a sequence of three verses in Psalm 115 that call in turn on the house of Israel, the house of Aaron, and everyone who fears the Lord to hope in him. The Alleluia takes only the third, the one open to every people, and sings it before the Gospel that is offered to all nations.",
         source: "Ps. 115:11 (Vulgate numbering Ps. 113:19) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -637,7 +637,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) RE(ddc)cor(f)dá(fhg)re(ghh) me(g)i,(g.) *(,) Dó(ixgiHG'gfgvFD)mi(d!ewfd)ne,(d.) (;) o(d!f'g)mni(g) pot(g)en(g)tá(gg/hgh)tu(f/gfg)i(d!ewf) (,) dó(d!f'g)mi(gvF'EfvED'e)nans :(e[ll:1]d..) (:) da(d!f'g) ser(g)mó(g)nem(gh~) re(ixh_ghvGFixf'g/hg/hi)ctum(h.) (,) in(h) os(hjj) me(jkJ'IH)um,(ghg.) (;) ut(gh~) plá(h)ce(giw!ji/jkJ'IH)ant(hhg~) (,) ver(ixgihh)ba(g_[oh:h]e) me(fgffvED)a(d/ffd/fge'/fgD'Cd.) (:) in(c) con(d)spé(ghfff'gff'ff)(,)(fd/ffvD'Cd!ffd.)(,)(ghf/!ff'gff'ff)(,)(fd/ef/ggf//gf/ge/fgefvDC)(,)(ffd/ffc//g_[oh:h]f)ctu(fe/fe/f_g) prín(d)ci(dee[ll:1]d)pis.(d.) (::)",
       source: "Graduale Romanum (GregoBase #67)",
       blurb: {
-        text: "Esther 14:12-13 is a prayer in tribulation, asking God to give the speaker courage and ordered speech. The Offertory preserves the request for words that will please the prince, while the biblical verse calls him a lion.",
+        text: "Recordare mei Domine is Queen Esther's prayer before she goes in unbidden to the king: remember me, O Lord, and give me well-ordered speech, that my words may please the prince. At the Offertory, as the priest begins the prayers that offer the gifts, the same request asks that the Church's words and gifts be pleasing in the sight of God.",
         source: "Esth. 14:12, 13 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent22-0.txt [Officium heading]; Divinum Officium, Pent22-0 (Missale Romanum formulary)",
       },
     },
@@ -691,7 +691,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) DE(c) pro(e)fún(f'/hf/hhh)dis(f_ef.) *(,) cla(e)má(e.f!gwh_f)vi(h_g) ad(hghf) te,(fgE'Defef) Dó(f)mi(f_[oh:h]g_[oh:h]f_[oh:h])ne :(f.) (:) Dó(hig'/hf)mi(ef)ne(ff) (,) ex(hji)áu(high)di(f.) (,) o(f)ra(fe)ti(gih)ó(hhhe/gf)nem(fg) me(f)am :(f//hhhe/g_[oh:h]f) (,) (f'/hg/hiG'F//g_[oh:h]fgvFEfvEC//e.f!gwh_f) (,) (h_f/hhhvFE'ec/eef.) (:) de(c) pro(e)fún(f'/hf/hhh)dis(f_ef.) (,) cla(e)má(e.f!gwh_f)vi(h_g) ad(hghf) te,(fgE'Defef) Dó(f)mi(f_[oh:h]g_[oh:h]f_[oh:h])ne.(f.) (::) (z)",
       source: "Graduale Romanum (GregoBase #986)",
       blurb: {
-        text: "De profundis clamavi draws its words from the opening two verses of Psalm 130, one of the six penitential psalms, but reshapes them. The psalm's second verse reads in full, \"Lord, hear my voice. Let thy ears be attentive to the voice of my supplication\"; this Offertory keeps only the first half, and changes \"vocem meam\" to \"orationem meam,\" so \"hear my voice\" becomes \"hear my prayer.\" The antiphon then closes by repeating the opening cry, \"de profundis clamavi ad te, Domine,\" giving the whole a circular, insistent shape that the psalm itself does not have.",
+        text: "De profundis clamavi draws its words from the opening two verses of Psalm 130, one of the six penitential psalms, but reshapes them. The psalm's second verse reads in full, \"Lord, hear my voice. Let thy ears be attentive to the voice of my supplication.\" This Offertory keeps only the first half and changes \"vocem meam\" to \"orationem meam,\" so \"hear my voice\" becomes \"hear my prayer.\" The change suits the Offertory, when the gifts are placed on the altar and, at a High Mass, incensed with the words of Psalm 141, \"let my prayer be directed as incense in thy sight.\"",
         source: "Ps. 130:1-2 (Vulgate numbering Ps. 129:1-2) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -769,7 +769,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) CAn(d)tá(gxege)bo(g) *() Dó(gxf/ghg)mi(gvFE)no,(ge/fgf.) (,) qui(ef) bo(hhi)na(h) trí(hihhe)bu(f)it(fiH'Gh) mi(f_[oh:h]g_[oh:h]f_[oh:h])hi :(f.) (:) et(h) psal(hi~)lam(g_[oh:h]f) nó(hi!jk)mi(k)ni(j/klk) Dó(ij)mi(ih)ni(hihhvG'FEfe..) (,) al(gig//ijhh'hvF'ED//fhf)tís(f)si(f_[oh:h]g_[oh:h]f_[oh:h])mi.(f.) (::)",
       source: "Graduale Romanum (GregoBase #794)",
       blurb: {
-        text: "Psalm 13 ends with two acts of praise: \"I will sing to the Lord, who giveth me good things: yea, I will sing to the name of the Lord, the most high.\" The Communion takes only these closing words, leaving aside the trust and rejoicing that lead to them in the psalm. The day's Gospel answers with the parable of the great supper.",
+        text: "Psalm 13 ends with two acts of praise: \"I will sing to the Lord, who giveth me good things: yea, I will sing to the name of the Lord, the most high.\" The Communion takes only those closing words, sung as the faithful come to receive. The day's Gospel is the parable of the great supper, and the antiphon gives thanks for the good things of the Lord's own table.",
         source: "Ps. 13:6 (Vulgate numbering Ps. 12:6) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent02-0 (Missale Romanum formulary)",
       },
     },
@@ -797,7 +797,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) AL(g)le(g)lú(gvvE'Dgh){ia}.(g.) *(;) ij.(de//dec./g_[uh:l]h//gihgiHG'g) (,) (fghj_hjv.ijHG.) (;) (fghj_hkv.jlKJ'jvI'HG'g) (,) (fghkvJI//gjh/ihhg.) (::) ℣. De(g)us(gh) ju(ggg)dex(d) ju(ev.dec./g!hwi_[oh:h]hivHG'h)stus,(g.) (;) for(gfde~)tis(ev.dec.) et(gh'i~) pá(i)ti(h!iwj!kvJH'GF'g)ens :(g.) (:) num(i)quid(g) i(h!iwj)ra(jvIH)scé(fh/jh/ig)tur(g.) (;) * per(f) sín(f!h'j)gu(ih)los(ji) di(hg)es?(g.) (,) (fghj_hjv.ijHG.) (;) (fghj_hkv.jlKJ'jvI'HG'g) (,) (fgh!kvJI//gjh/ihhg.) (::)",
       source: "Graduale Romanum (GregoBase #1264)",
       blurb: {
-        text: "Deus judex justus gives Psalm 7's confession that God is a just judge, strong and patient. Its question about anger every day keeps the Psalm's appeal to judgment from becoming a cry for vengeance.",
+        text: "Psalm 7:12 stands at a pivot in the psalm. The two verses just before it speak of God directing the just and saving the upright of heart; the two verses immediately after turn sharply toward judgment: \"Except you will be converted, he will brandish his sword; he hath bent his bow, and made it ready.\" The single verse this alleluia draws on holds the balance between those poles, posing the question of God's anger as the hinge between his mercy toward the just and his readiness against the unrepentant.",
         source: "Ps. 7:12 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -810,7 +810,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) SPe(gh/jij)rent(i) in(ij~) te(i.) *(,) o(ikj)mnes,(i./jjj) qui(h) no(ghg)vé(h)runt(hi/jhhg.) (,) no(gh/jij)men(j) tu(j_h/k_[hl:1]j)um,(j) Dó(i)mi(ikJ'I)ne :(i.) (:) quó(g)ni(hih)am(hi) non(gh'j) de(jjjvIH)re(ghG'F)lín(gh)quis(ghggf.0) (,) quae(g)rén(gh/jij)tes(g./h!iw!jvIHivHG'h) te :(hg..) (:) psál(gh'/ji~)li(jjj)te(h) Dó(j.h!iwj)mi(ghGF'g)no,(gf..) (;) qui(g) há(gh/i.h!iw!jvI'HG')bi(g)tat(gh/i.h!iw!jvI'HG.) (,) in(g.h!iw!jvIH) Si(f_[oh:h]g_[oh:h]f_[oh:h])on :(fff) (:) quó(e[ll:1]d)ni(g)am(g) non(gh/ihi) est(g_[uh:l]h) ob(f)lí(efghgh)tus(fdf.) (,) o(c)ra(d)ti(f)ó(f_eg//hhj)nem(gh) páu(e)pe(egF'E)rum.(e.) (::)",
       source: "Graduale Romanum (GregoBase #1328)",
       blurb: {
-        text: "Sperent in te omnes draws from three consecutive verses of Psalm 9, shaped carefully by the compiler. From verse 12, the phrase \"annuntiate inter gentes studia ejus\" is dropped, and from verse 13 the opening clause, \"quoniam requirens sanguinem eorum recordatus est,\" is also dropped, leaving a continuous plea of trust. The chant closes with one further change: where the Vulgate of verse 13 reads \"non est oblitus clamorem pauperum,\" he has not forgotten the cry of the poor, the offertory text substitutes \"orationem pauperum,\" the prayer of the poor.",
+        text: "Sperent in te omnes draws from three consecutive verses of Psalm 9, but reshapes them by omission and one substitution. From verse 12, it sets aside the call to proclaim God's deeds among the nations. From verse 13, it keeps only the closing phrase, leaving behind \"requirens sanguinem eorum recordatus est.\" In that same closing phrase, the psalm's \"clamorem pauperum\" becomes \"oratiónem páuperum,\" quietly turning the poor man's cry into his prayer.",
         source: "Ps. 9:11-13 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -823,7 +823,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) DI(h)co(f) vo(hi)bis,(i.) *(,) gáu(ij)di(i)um(h) est(h) An(h)ge(g)lis(i) De(h_[oh:h]i_[oh:h]f_[oh:h])i(f.) (;) su(f)per(e) u(f)no(e) pec(f)ca(d)tó(ef)re(f.) (,) pae(f)ni(h)tén(f)ti(e)am(f!gwhg/hih) a(f)gén(d_[oh:h]e_[oh:h]d~)te.(d.) (::)",
       source: "Graduale Romanum (GregoBase #1058)",
       blurb: {
-        text: "The Gospel of the day, Luke 15:1-10, ends at exactly the verse this chant quotes, so the two parables of the lost sheep and the lost coin have just been proclaimed when the Communion is sung. The antiphon draws its text from the closing line of that reading, though it compresses the Vulgate slightly. Where Luke 15:10 reads \"gaudium erit coram angelis Dei,\" the chant has \"gaudium est Angelis Dei,\" shifting from future to present tense and placing joy among the angels rather than before them.",
+        text: "Dico vobis gaudium est quotes Luke 15:10, the closing line of the parable sequence about the lost sheep and lost coin. The antiphon compresses the Vulgate slightly: where Luke reads \"gaudium erit coram angelis Dei,\" the chant has \"gaudium est Angelis Dei,\" shifting from future to present tense and placing joy among the angels rather than before them.",
         source: "Luke 15:10 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent03-0r (Missale Romanum formulary)",
       },
     },
@@ -959,7 +959,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) AL(f)le(fgh)lú(gh!ivHG'j){ia}.(j.) *(,) {ij.}(jj//ghGF.jh/i_[oh:h]g//hg/hffe.) (;) (ef'ghghF'Ef_gffe.) (::) ℣. In(g) te(g) Dó(gh'j)mi(jijh)ne(jhhg.) (,) spe(hih)rá(jv.jjjvIHjgh)vi,(ge..) (;) non(e!fwg'!hv) con(g)fún(gh!jvH'GF'gwh'!iv)dar(hg__) (,) in(g) ae(hih)tér(ivHG'hffe//ghG'FgvFE)num :(e.) (:) in(e[ll:1]d~) tu(ghg)a(hi) ju(hg)stí(h!jj)ti(gh)a(g_[oh:h]f_[oh:h]) lí(g)be(f)ra(g) me,(e.) (;) et(e) é(e)ri(ef'g)pe(gh!jvH'GF'gwh'!iv) me :(hg..) (:) in(g)clí(gh/ji)na(jijh) ad(h) me(jhhg.) (,) au(hih~)rem(j.) tu(jjjvIHjgh)am,(ge..) (:) ac(e)cé(ef'ghiH'G)le(g.h!iw!jvIHij)ra(i.) *(,) ut(e) e(ef'g)rí(hiH'G)pi(hj)as(j) me.(jj//ghGF.) (,) (jh/i_[oh:h]g//hg/hffe.) (;) (ef'ghghF'Ef_gffe.) (::)",
       source: "Graduale Romanum (GregoBase #239)",
       blurb: {
-        text: "Psalm 31 begins by placing hope in the Lord and asking never to be confounded. The Alleluia carries the prayer onward, asking God to bend his ear, hasten to deliver, and be a house of refuge.",
+        text: "In te Domine speravi places hope in the Lord and asks for deliverance, an attentive ear, and haste to save. The Alleluia gathers these urgent petitions into a prayer of steadfast trust.",
         source: "Ps. 31:2-3 (Vulgate numbering Ps. 30:2-3) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -985,7 +985,7 @@ window.PROPERS_1962 = {
       gabc: "(c2) CIr(f)cu(fc)í(exegf)bo,(f.) (,) * et(f) im(h)mo(f)lá(g)bo(f.) (,) in(fc~) ta(f)ber(gi~)ná(i)cu(iii)lo(g) e(gihiv_[oh:h]H~G~)jus(hg..) (;) hó(h!iwj'!kv)sti(j)am(j) ju(j)bi(jh)la(ij)ti(h)ó(f_[oh:h]g_[oh:h]f_[oh:h])nis :(f.) (:) can(df~)tá(fef)bo,(d.) (,) et(dc~) psal(fgf)mum(fe~) di(giihivHGh_g/hff)cam(f) Dó(f)mi(f_[oh:h]g_[oh:h]f_[oh:h])no.(f.) (::)",
       source: "Graduale Romanum (GregoBase #1079)",
       blurb: {
-        text: "Psalm 27:6 opens with triumph over enemies before turning to the temple offering, but this antiphon takes only the second half of the verse, beginning where the psalmist enters the tabernacle to sacrifice and sing. The wording parts from the Clementine Vulgate: where the psalm has \"hostiam vociferationis,\" a sacrifice of outcry, the antiphon sings \"hostiam jubilatiónis,\" shifting the tone toward joy. The Vulgate verse is in the past tense, \"Circuivi, et immolavi\"; the antiphon moves to \"Circuibo, et immolabo,\" as if the act of offering is still approaching.",
+        text: "Psalm 27:6 opens with triumph over enemies before turning to the temple offering. This antiphon takes only the second half of the verse, where the psalmist goes round the tabernacle to sacrifice and sing, and both of its changes to the wording point to Communion. The Vulgate's \"hostiam vociferationis,\" a sacrifice of outcry, becomes \"hostiam jubilatiónis,\" a sacrifice of joy. The past tense \"Circuivi, et immolavi,\" I went round and offered, becomes the future \"Circuibo, et immolabo,\" I will go round and offer, as the faithful approach the altar to share in the sacrifice just offered.",
         source: "Ps. 27:6 (Vulgate numbering Ps. 26:6) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1000,7 +1000,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) VE(d)ní(ff)te(ghgh) fí(h_fg)li(g)i,(f.) *(,) au(hj~)dí(j_h//jij)te(ixgjh/i_[uh:l]j) me :(ixih..) (:) ti(h)mó(hg)rem(j) Dó(j)mi(ij)ni(h_f) do(gh)cé(f)bo(ef) vos.(dec.) (,) (fhg___//jkijh.fhg/hggf.0) (z0::c3) ℣. Ac(d)cé(d)di(f)te(hvvGFhvGEff) (,) (gxde!fgF'EfvEDe.) (,) (fh/ih/ih/ijh.1) (,) ad(h) e(ih/kkh/ih/kkvIH)um,(hv.ghGF.) (;) et(h) il(h)lu(h)mi(h)ná(i!jwk)mi(ih)ni :(hihh/fgf.) (:) et(fh~) fá(h)ci(h)es(g) ve(h)strae(f.) *(,) non(df) con(e!hgh)fun(f)dén(de~)tur.(d!ewfef//highf.dfe/fee[ll:1]d.0) (::)",
       source: "Graduale Romanum (GregoBase #1022)",
       blurb: {
-        text: "Venite filii draws two verses from Psalm 34 that are not adjacent in the psalm, and sets them in reverse order. The body of the gradual takes verse 12, the psalmist's direct invitation to his children, while the verse reaches back to verse 6, six verses earlier: \"Come ye to him and be enlightened: and your faces shall not be confounded.\" Between those two psalm verses lie the cry of the poor man, the angel encamping around those who fear God, and the hunger of the rich who forget him.",
+        text: "Venite filii draws two verses from Psalm 34 that are not adjacent. The body of the gradual takes verse 12, the psalmist's invitation: \"Come, children, hearken to me: I will teach you the fear of the Lord.\" The verse reaches back to verse 6: \"Come ye to him and be enlightened: and your faces shall not be confounded.\" Sung just before the Gospel, the invitation to listen and be taught is answered by Christ himself, who warns in the day's reading from Matthew 7 against false prophets and teaches that a tree is known by its fruits.",
         source: "Ps. 34:12, 6 (Vulgate numbering Ps. 33:12, 6) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1026,7 +1026,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) Si(gxde/fg)cut(f) (::) in(f) ho(fg)lo(f)cáu(feede)stis(ed) (;) a(d)rí(ede)e(fegf)tum,(f) (;4) et(fh~) tau(gyhg)ró(hv//ghfg)rum,(f) (:) et(f) si(h!ij)cut(i) in(i) mí(iji)li(hih)bus(h) (;) a(h)gnó(gxgih)rum(h) pín(h)gui(gxg!hiHGFg)um:(gf) (:) sic(fdf) fi(fhhf)at(f) (;) sa(f)cri(h)fí(h)ci(g!hiHGFg)um(gf) (;4) no(fegFE/fd)strum(d) (;) in(d) con(fh)spé(ijiiv)ctu(h) tu(hih)o(hf) (;3) hó(hhv)di(hih)e,(h) (;) ut(fdf) plá(fhg//hih)ce(f)at(efe) ti(d!efEDe)bi:(ed) (:) qui(d)a(ef) non(fhg//hih) est(f) (;4) con(efe~)fú(d)si(d!efEDe)o(ed) (;) con(d)fi(ef)dén(f)ti(e)bus(ef/hg//hih) in(f) te,(efe) (;) Dó(d)mi(d!efEDe)ne.(d!efe//fhffv/ded) (::)",
       source: "Graduale Romanum (GregoBase #5001)",
       blurb: {
-        text: "Sicut in holocaustis arietum comes from Daniel's prayer that sacrifice be made before God to please him. Its final words trust that those who place their confidence in the Lord will not be put to confusion.",
+        text: "Sicut in holocaustis arietum comes from the prayer of Azarias in the fiery furnace, asking that his sacrifice be made before God to please him. Sung at the Offertory, it matches what the priest is doing, and his own prayer over the gifts, \"In spiritu humilitatis,\" borrows from the same passage: so may our sacrifice be made in thy sight this day, that it may please thee.",
         source: "Dan. 3:40 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent07-0.txt [Officium heading]; Divinum Officium, Pent07-0 (Missale Romanum formulary)",
       },
     },
@@ -1067,7 +1067,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) AL(ei)le(i)lú(hhivHFhi~){ia}.(i.) *(,) {ij.}(hij!kvJI'Hi./hii) (,) (hij!kvJI'Hi./hii) (,) (gi!jvIH'Fg./fh!ivFE'De.) (;) (ei!jvIH'Fg./fh!ivFE'DeegE'Dffe.) (::) ℣. Ma(ivHFhi~)gnus(i.) Dó(ikj/klm)mi(kvJI)nus,(i.) (;) et(ij~) lau(ih~)dá(fe)bi(de)lis(e.) val(ivHFhi~)de,(i.) (:) in(i) ci(hg)vi(hi)tá(i)te(hij!kvJI'Hi./hii) (,) (hij!kvJI'Hi./hii) (,) (gi!jvIH'Fg./fh!ivFE'De.) De(egf/gh)i,(fe..) *(;) in(e) mon(g)te(e) san(g)cto(h) e(ij)jus.(i.) (,) (hij!kvJI'Hi./hii) (,) (hij!kvJI'Hi./hii) (,) (gi!jvIH'Fg./fh!ivFE'De.) (;) (ei!jvIH'Fg./fh!ivFE'DeegE'Dffe.) (::)",
       source: "Graduale Romanum (GregoBase #709)",
       blurb: {
-        text: "Magnus Dominus draws its verse from Psalm 48:2, attributed in its heading to the sons of Korah. The Clementine Vulgate reads \"laudabilis nimis\" at that point, where this chant has \"laudabilis valde\"; both Latin words carry the sense of \"exceedingly\" or \"greatly,\" but the chant text departs from the Vulgate wording.",
+        text: "Magnus Dominus draws its verse from Psalm 48:2, \"Great is the Lord, and exceedingly to be praised, in the city of our God, in his holy mountain.\" The Clementine Vulgate reads \"laudabilis nimis\" where this chant has \"laudabilis valde,\" and both mean \"exceedingly.\" The difference comes from the chant's age. Most Mass chants took their words from Latin psalters older than the Vulgate edition and kept that wording.",
         source: "Ps. 48:2 (Vulgate numbering Ps. 47:2) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1080,7 +1080,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) PO(fgf)pu(fgf)lum(fg'h) hú(hjHG')mi(hggfg)lem(gf..) *(;) sal(hj)vum(jh~) fá(jlk)ci(j_i)es,(jjj//hjG'Fg.) (,) Dó(d/ff//gh/j.h!iwj)mi(f_[oh:h]g_[oh:h]f_[oh:h])ne,(f.) (:) et(fg) ó(g.h!iw!jvIH)cu(h_[oh:h]i_[oh:h]h_[oh:h])los(h.) su(h)per(h_g~)bó(ixgiHG')rum(hggf.0) (,) hu(hf)mi(g)li(hj)á(jkJ'Hjjj_h//jkJ'H)bis :(h_[oh:h]i_[oh:h]h._[oh:h]) (:) quó(f)ni(g)am(h) quis(j_h/jjhi) De(g.h!iwj/kjjij)us(ji..) (;) prae(hi)ter(hg~) te,(jj) Dó(jkj'/ki'jvHG.jkj'/ki'jvH'Fg.)(,)(fhhgh//jki'/jh)mi(f_[oh:h]g_[oh:h]f_[oh:h])ne?(f.) (::)",
       source: "Graduale Romanum (GregoBase #1080)",
       blurb: {
-        text: "Populum humilem salvum facies draws from Psalm 18, but not from a single passage. It joins verse 28 to verse 32, passing over the four verses between them. The join also quietly rewrites verse 32: the psalm's own words run \"quis deus praeter Deum nostrum,\" who is God but our God, but the Offertory turns this into a direct address, substituting \"praeter te, Domine,\" but you, O Lord, so the song ends not in a statement about God but in words spoken to him.",
+        text: "Populum humilem salvum facies joins verse 28 of Psalm 18 to verse 32, and the join rewrites verse 32. The psalm runs \"quis deus praeter Deum nostrum,\" who is God but our God, but the Offertory substitutes \"praeter te, Domine,\" but you, O Lord. That turns it into a direct address, just as the priest at the Offertory turns to address God in the prayers over the gifts.",
         source: "Ps. 18:28, 32 (Vulgate numbering Ps. 17:28, 32) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1296,7 +1296,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) PRe(e)cá(fhe)tus(d!ewfef) est(f_e) (,) * Mó(f)y(h)ses(hihhvGEf.) (;) in(b) con(b)spé(de)ctu(de) Dó(f_e/f!gw!hvGF)mi(e!gw!hvGF'g)ni(g_[oh:h]f) (,) De(f)i(e[ll:1]d) su(ef!gvFE'f)i,(fe..) (;) et(e) di(e!hhe/ff//df!hvED'db//cd!efe)xit.(e.) (:) Pre(e)cá(fhe/fe)tus(d!ewfef) est(f_e) (,) Mó(f)y(h)ses(hg/hihhvGEf.) (;) in(b) con(b)spé(de)ctu(de) Dó(f_e/f!gw!hvGF)mi(e!gw!hvGF'g)ni(g_[oh:h]f) (,) De(f)i(e[ll:1]d) su(ef!gvFE'f)i,(eb..) (;) et(b) di(b!ddb//cd!efe)xit :(e.) (:) Qua(ehhi)re,(hi) Dó(h)mi(ivHF)ne,(efe.) (,) i(e)rá(e!hh//hhhffee[ll:1]d!ewf!gvFE)sce(fe)ris(e.) (;) in(d) pó(efe/fg)pu(f)lo(f) tu(e.[ll:1]d!ewfef)o?(fe..) (:) Par(de/f!hhhhi~)ce(g) i(h)rae(efe.) (,) á(hhi)ni(f)mae(efe) tu(ffeg'FEfvEDef!gvFE'f)ae :(fe..) (:) me(e)mén(ei'!jv)to(i) A(i)bra(i)ham,(i!jw!kvJI) (,) I(hi)sa(gh)ac(iih.0) (,) et(hv.hh//hhh_g/hi!kvJI) Ja(hi)cob,(i_[oh:h]e/f_[oh:h]g_[oh:h]f._[oh:h]) (;) qui(d)bus(e) ju(f)rá(fi)sti(h) da(hg)re(f) ter(h)ram(hh//hhh) (,) flu(e)én(f)tem(e[ll:1]d~) lac(e.) (`) et(e!fwgf/g_[oh:h]f/hhf/hhvFD'ew!fvEDef) mel.(e.) (:) Et(d) pla(f)cá(h)tus(hf~) fa(hi'j)ctus(i) est(hiHF.1) (,) Dó(h!iwj_i)mi(i.h!iwjij)nus(ji..) (;) de(iv.hhhh_i) ma(e)li(f)gni(g)tá(g)te,(iv.hhhh_i) (;) quam(fe~) di(h!iwj_i)xit(j) fá(ijhh)ce(hv.fh!ivHG'h)re(hg..) (;) pó(i_[oh:h]h)pu(h)lo(ihhf/hhhhv'1GE//fhfhvFD.1) (,) (ef!hvvGF'gw!hvGF) su(ef!gvFE'f)o.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #325)",
       blurb: {
-        text: "Precatus est Moyses draws from Exodus 32:11-14, but compresses Moses's prayer. Verse 12, where Moses argues that the Egyptians will mock God for leading the people out only to destroy them in the mountains, is dropped entirely. The promise Moses invokes in verse 13, that God would multiply their seed as the stars of heaven and give them the whole land, is silently replaced with the phrase \"terram fluentem lac et mel,\" a land flowing with milk and honey, a phrase that belongs to other passages in the books of Moses rather than to this moment. The Epistle sung at this same Mass, from 2 Corinthians 3, itself mentions Moses by name.",
+        text: "Precatus est Moyses draws from Exodus 32:11-14, but compresses Moses's prayer. Verse 12, where Moses argues that the Egyptians will mock God for leading the people out only to destroy them in the mountains, is dropped entirely. The promise Moses invokes in verse 13, that God would multiply their seed as the stars of heaven and give them the whole land, is silently replaced with the phrase \"terram fluentem lac et mel,\" a land flowing with milk and honey, a phrase that belongs to other passages in the books of Moses rather than to this moment. The chant retains the opening plea and the appeal to the patriarchs in compressed liturgical form.",
         source: "Ex. 32:11-14 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent12-0 (Missale Romanum formulary)",
       },
     },
@@ -1414,7 +1414,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) AL(e)le(ef)lú(fg){ia}.(e.) *(,) ij.(fe/fhGE.ee/fe/fe/fhGE.) (;) (giHG'FEfe//fhG'FEffe.) (::) ℣. Be(eee)ne(eh)dí(h)ctus(hg) es,(fe/fgffe.) (;) Dó(e)mi(ei)ne(i) De(ivHG'h)us(hg..) (,) pa(e)trum(gf~) no(hg)stró(fe)rum,(e./fhg/hihhg.) (:) et(eh) lau(hg~)dá(f)bi(fe)lis(e./fgffe.) *(;) in(eee) saé(e)cu(fg)la.(g_[oh:h]e) (,) (fe/fhGE.ee/fe/fe/fhGE.) (;) (giHG'FEfe//fhG'FEffe.) (::)",
       source: "Graduale Romanum (GregoBase #1289)",
       blurb: {
-        text: "Benedictus es draws from Daniel 3:52, the opening line of a canticle sung by three men inside a fiery furnace after the flames left them unharmed. The chant takes only the first clause of the verse, setting aside the second: \"and blessed is the holy name of thy glory: and worthy to be praised and exalted above all, in all ages.\" The verse belongs to a passage that St. Jerome noted was absent from the Hebrew text in his time but present in the Greek manuscripts and received by the Church as canonical scripture in her liturgy.",
+        text: "Daniel 3:52 is longer than what appears in this chant. The full verse continues: \"et laudabilis, et gloriosus, et superexaltatus in sæcula. Et benedictum nomen gloriæ tuæ sanctum: et laudabile, et superexaltatum in omnibus sæculis.\" The chant keeps only its opening words. Those words were first spoken inside a furnace: Daniel 3:51 shows the three young men, just rescued from the flames by an angel, breaking into praise together before a pagan king.",
         source: "Dan. 3:52 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1427,8 +1427,8 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(dg)ne(g./hji)dí(jkj)ctus(jvIH) sit(h.) (,) * De(hj!kvJH)us(hjhhg.) Pa(ikjjvIH)ter,(h_g//ih/igh.) (;) u(ef)ni(g)ge(h_g/jki'jvH'G)ni(g_[oh:h]fh)tús(ghfg)que(f.) (;) De(ffff_d/gih)i(g) Fí(g./hjh)li(f_d/fhg)us,(efg..) (:) San(gh/jij)ctus(gjj'1jj_gjv) quo(ixjjjvH'GF'gwh!ivHG'h)que(h_g) (,) Spí(hji)ri(jkjijh)tus :(ih..) (:) qui(dg)a(gj) fe(jjjvH'G)cit(g_[oh:h]f) no(hji)bís(jkjijH'G)cum(gf..) (;) mi(ef'g)se(fh/jgh)ri(ef)cór(g)di(g.h!iw!jvIH)am(h.) (,) su(hjH'G)am.(gvFEf_e//g_[oh:h]f/gffe.) (::)",
       source: "Graduale Romanum (GregoBase #1303)",
       blurb: {
-        text: "Benedictus sit Deus Pater blesses the Father, the only-begotten Son, and the Holy Spirit for divine mercy. Tobias calls the faithful to bless the God of heaven for mercy shown to them; the Offertory gives that praise a threefold form.",
-        source: "Tob. 12:6 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent01-0.txt [Officium heading]; Divinum Officium, Pent01-0 (Missale Romanum formulary)",
+        text: "Tobit 12:6 calls the faithful to bless God before all who live. Benedictus sit Deus Pater receives that blessing as praise of the Father, Son, and Holy Spirit for mercy.",
+        source: "Tob. 12:6 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
     communion: {
@@ -1440,8 +1440,8 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(h)ne(gf)dí(gh)ci(g)mus(e.) (,) * De(gef)um(e[ll:1]d/fg!hvGFghg) cae(egff)li,(fe..) (:) et(h) co(g)ram(h) ó(g_[oh:h]f)mni(gh)bus(h) vi(h)vén(gh)ti(gh)bus(g_[oh:h]e) (,) con(e)fi(gef)té(dgf)bi(df)mur(fgF'D) e(f!gwhgh)i :(hg..) (:) qui(gef)a(e_[oh:h][ll:1]d) fe(fgef)cit(e_[oh:h][ll:1]d) no(ixh)bís(jhhgi)cum(h_g/h_[oh:h]i_[oh:h]h._[oh:h]) (;) mi(h)se(ghfg)ri(f_e)cór(ef'g)di(g)am(hggf/ghg) su(egff)am.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #391)",
       blurb: {
-        text: "Benedicimus Deum caeli follows Raphael's command to bless the God of heaven before all the living. The next verse calls the works of God worthy of proclamation, so the Communion gives thanks for mercy openly received.",
-        source: "Tob. 12:6 (Douay-Rheims; Latin from the Clementine Vulgate)",
+        text: "Benedicimus Deum caeli carries Tobit 12:6 from blessing God before all the living to giving glory for mercy. The Trinity Communion makes public praise a response to the mercy already received.",
+        source: "Tob. 12:6 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
   },
@@ -1455,8 +1455,8 @@ window.PROPERS_1962 = {
       gabc: "(c2) O(c.d!ewff)cu(gffvED)li(d_c) *(,) ó(cd/ede)mni(cd!evDC'd)um(dc..) (;) in(cf) te(fg) spe(g'hvGF')rant,(gffe~) (,) Dó(fg)mi(g)ne :(gigivvHGhg/j_i//hjii/ghg.) (:) et(f) tu(h/iji) das(i_[oh:h]h) il(iiiv_[oh:h]H~G~)lis(ghgg/efe.) (;) e(ef!gh!ivGF'Ef_g)scam(ghff'fvE'DCdc..) (;) in(cd) tém(fe/f_g)po(gefvEDef)re(e./fgf'/gd//evDCdc..) (;) op(cd)por(fe~)tú(fgf)no.(fg!ii//g!iiivGF'fvD'C) (,) (fffdfvEC'dc'/fd/e[ll:1]ddc.) (::) ℣. A(g)pe(hgge/f'/gffe/g'/hgge//f'/gff)(,)(d!fffvDC'd!ff//eg!hvFEghG'Fgh)ris(gh) tu(g.) (;) ma(gigivvHGhg/j_i)num(i_[oh:h]h) (,) tu(hjI'HG)am :(gv.d_f!g!hw!ivHF'iv//hig/hhg.) (:) et(ghG'E) im(f!gwh)ples(g'/hg'/hff'f/gddc//dc/ded.) (,) o(cd)mne(c) á(c)ni(c.d!ew!fvED'e)mal(dc..) *(;) be(cd)ne(fe)di(fgf)cti(ge)ó(fg)ne.(fg!ii//g!iiivGF'fvD'C) (,) (fffdfvEC'dc'/fd/e[ll:1]ddc.) (::)",
       source: "Graduale Romanum (GregoBase #1230)",
       blurb: {
-        text: "Every creature's eyes wait upon the Lord for food in due season, and he opens his hand to fill them with blessing. The Gradual gives that prayer of trust to the feast named Corpus Christi.",
-        source: "Ps. 145:15-16 (Vulgate numbering Ps. 144:15-16) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent01-4.txt [Officium heading]; Divinum Officium, Pent01-4 (Missale Romanum formulary)",
+        text: "Oculi omnium looks to the Lord, whose open hand fills every living thing. On Corpus Christi, the Gradual receives this Psalm of trust as a prayer before the feast.",
+        source: "Ps. 145:15-16 (Vulgate numbering Ps. 144:15-16) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
     alleluia: {
@@ -1560,7 +1560,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) AL(cd)le(efED//gvFE)lú(de~){ia}.(e.) *(;) ij.(eg!hvhg/jg/hhvG'FE.) (,) (ef!gvvF'ED'ec./g.f!gwhG'FE'e[ll:1]d/ec/dde.) (::) ℣. Tól(ef!gvvFE)li(de)te(e.) (,) (eg!hvhg/jg/hhvG'FE.) ju(ef!gvvF'ED'ec)gum(c.) me(g.f!gwhG'FE)um(fe) su(de)per(effe) vos(e.) (:) et(dg) dí(gh)sci(g)te(g) a(gh!jvHG'hvGF'ED'e) me,(efvED'Cd.) (,) qui(ef!gvvFE)a(fe) mi(de)tis(effe) sum(e.) (;) et(dg/h!jjjvIGh_g/h_i) (,) (dg/h!jjjvIGh_g/h_i) (,) hú(jkkvJ'Ij)mi(hg)lis(hj) Cor(ghhg)de,(g.) (:) et(g) in(gh)ve(g)ni(gefvEDC'g)é(hg)tis(hj) ré(jjjvIGh_g/h_i)(,)(dg/h!jjjvIGh_g/h_i)(,)(jkkvJ'IHG.ij!kvkjjij)qui(hg)em(g.) *(;) a(g.h!iw!jvI'HG'F)ni(g)má(ghg)bus(fe) ve(de)stris.(e.) (,) (eg!hvhg/jg/hhvG'FE.) (,) (ef!gvvF'ED'ec./g.f!gwhG'FE'e[ll:1]d/ec/dde.) (::)",
       source: "Graduale Romanum (GregoBase #907)",
       blurb: {
-        text: "Tollite jugum meum draws on a single sentence from Matthew 11, verse 29, lifted from between two closely related ones. The preceding verse 28 opens the passage with an invitation, \"Venite ad me omnes qui laboratis, et onerati estis,\" and verse 30 closes it with a reason, \"Jugum enim meum suave est, et onus meum leve.\" Giovanni Pierluigi da Palestrina set this same text as a four-voice motet, \"Tollite jugum meum,\" published in volume 5 of the Breitkopf & Härtel collected edition.",
+        text: "Tollite jugum meum draws its verse from Matthew 11:29, lifting it out of a passage that moves from the invitation of verse 28, \"Come to me all you that labor and are burdened,\" through this call to learn meekness, and on to the reassurance of verse 30, \"For my yoke is sweet and my burden light.\" The alleluia verse omits both the summons that precedes it and the explanation that follows, resting the whole weight of the chant on the inner demand: take the yoke, learn humility, find rest. Palestrina set the same text as a four-voice motet, listed among the works collected in the Breitkopf and Härtel edition of his complete works.",
         source: "Matt. 11:29 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"List of compositions by Giovanni Pierluigi da Palestrina\" (rev. 1309884587)",
       },
     },
@@ -1734,8 +1734,8 @@ window.PROPERS_1962 = {
       gabc: "(c4) PA(fgf)ter,(eef.) *(,) cum(d) es(g/h'i)sem(h) cum(hg~) e(hjI'G)is,(hg/hih.) (;) e(h)go(ghg) ser(ge~)vá(fg)bam(g) e(gh)os,(g.) (,) quos(fe) de(d)dí(e)sti(d) mi(ded)hi,(c.) (;) al(de~)le(egF'EgvFE)lú(egff){ia} :(fe..) (:) nunc(eef) au(dgf)tem(eef.) ad(e[ll:1]d~) te(gh) vé(jij)ni(hig)o :(g.) (:) non(h) ro(ghg)go(e) ut(f) tol(ixh_i)las(g) e(gh)os(g) de(f) mun(fefvE~D~)do,(e[ll:1]d..) (;) sed(d) ut(f) ser(ixh_i)ves(g) e(ghg___)os(f) a(f) ma(fe)lo,(d.) (;) al(f)le(f_d)lú(e[ll:1]d~){ia},(c.) (,) al(de~)le(egF'EgvFE)lú(egff){ia}.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #1091)",
       blurb: {
-        text: "Pater cum essem cum eis takes Christ's prayer that those given to him were kept while he was with them. As he comes to the Father, the Communion continues his request that they remain in the world but be guarded from evil.",
-        source: "John 17:12-13, 15 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc6-0.txt [Officium heading]; Divinum Officium, Pasc6-0 (Missale Romanum formulary)",
+        text: "Pater cum essem cum eis joins three nonconsecutive verses from John 17: Christ's keeping of those given to him, his return to the Father, and his prayer that they be kept from evil. It is sung after the Ascension.",
+        source: "John 17:12-13, 15 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
   },
@@ -1762,8 +1762,8 @@ window.PROPERS_1962 = {
       gabc: "(c3) HAec(gxf_egvFEfd/f_h) di(hhhvFEfef)es,(f.) *(;) quam(ef) fe(hh)cit(hh//ijhhvF'Ef.) (,) Dó(hfh)mi(hhh)nus :(h.f!gwh!iv.hi/jhh/iih.0) (:) ex(f)sul(h)té(hg/hi!jvHGhhg)(,)(i_[oh:h]hivHF)mus,(fhF'Efhhf//hvvGF'hee[ll:1]d.0) (:) et(de'f) lae(fef)té(hf/hhh)mur(hiHF.1) (;) in(ef) e(hf/h_i)a.(ih/ijI'H) (,) (jh/jkIG'hvF'E//f!gwh!iv.hi'j) (,) (ijijHF'gwhf.1) (::) ℣. Con(f)fi(h)té(hi~)mi(i)ni(i) Dó(ih/ij!kvJH)mi(hi/jij)no,(j_0kvJH'//jh/j_i//kvJIkvJI.) (:) quó(h.0/[-0.5]ijijHF.h.0/[-0.5]ijHF.1e.f!gwh!iv./[-0.5]llvJ'I)ni(ji)am(i.) (,) bo(iv.hhhjv_I_H_3jv_I_H_3i_[oh:h]f)nus :(f.) (:) quó(hhi)ni(h)am(h) in(h) saé(hg/hi!jvHGhhg)(,)(i_[oh:h]hivHF')cu(f)lum(fhF'Efhhf//hvvGF'hee[ll:1]d.0) (:) mi(d)se(de'f)ri(f)cór(f.0/[-0.5]hvGF'g)di(e)a(f) *() e(hf/h_i)jus.(i_[uh:l]jH'Ghi..) (,) (ef'hh'jIH'GF'gwhf.1) (::)",
       source: "Graduale Romanum (GregoBase #1075)",
       blurb: {
-        text: "Haec dies joins two distant verses of Psalm 118: the day made by the Lord and the praise that his mercy endures forever. The Easter Gradual lets rejoicing rise from that enduring mercy.",
-        source: "Ps. 118:24, 1 (Vulgate numbering Ps. 117:24, 1) (Douay-Rheims; Latin from the Clementine Vulgate)",
+        text: "Haec dies begins with Psalm 118 verse 24 and then returns to verse 1, reversing the psalm's order. Easter's Gradual moves from the day's rejoicing back to the mercy that makes praise possible.",
+        source: "Ps. 118:24, 1 (Vulgate numbering Ps. 117:24, 1) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
     alleluia: {
@@ -1775,8 +1775,8 @@ window.PROPERS_1962 = {
       gabc: "(c3) AL(e)le(e)lú(ef'!hfi//gi~){ia}.(ii) *(;) ij.(g!iwjij//ijihiHF'fe.) (;) (iv.ji/jijvIG.hih'/!ivHF'fe.) (,) (iv.ef//efd.1/fhf/gffe.) (::) ℣. Pa(h)scha(g) no(ijij)strum(i_j_i_2/j_g//hi/j_i/j_g/hihhg.) (;) im(h)mo(i)lá(il.mvLKlvKJkkki)(;)(lv.mvLKlvKJkkki//jvIHh'hf/gh'i)(,)(jkIH'ivHF'fe.)(,)(g!hwigiigi)tus(giG'FE./[-0.5]gvFEfe) est(e.) *(;) Chri(e/f'h//f!igi)stus.(iie.) (,) (i'jvIH'ivHF'fe.) (,) (iv.ef//efd.1/fhf/gffe.) (::)",
       source: "Graduale Romanum (GregoBase #761)",
       blurb: {
-        text: "Pascha nostrum names Christ as the Pasch who has been sacrificed. The surrounding passage calls for old leaven to be purged and the feast kept with sincerity and truth.",
-        source: "1 Cor. 5:7 (Douay-Rheims; Latin from the Clementine Vulgate)",
+        text: "Pascha nostrum names Christ as the Church's Passover sacrifice. In the Easter Alleluia, the proclamation calls the Church to leave old leaven behind and keep the feast in joy.",
+        source: "1 Cor. 5:7 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
     sequence: {
@@ -1919,7 +1919,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) AL(e)le(f)lú(hi~){ia}.(i_[oh:h]h/iggf.0) *(,) ij.(hv.iji./[-0.5]ef/h_f//hv.ghe/hhh.f!gwhf.1) (::) ℣. Red(f)em(f)pti(f)ó(f_e/fh!ivHGhiH'Gh_i)nem(i.) (,) mi(ijij)sit(h!jij) Dó(gh'/i_[oh:h]fhv.gh'i)mi(fhG'F)nus(f.) (;) in(fe~) pó(f)pu(f)lo(hg) () * su(hi)o.(i_[oh:h]h/iggf.0) (,) (hv.iji./[-0.5]ef/h_f//hv.ghe/hhh.f!gwhf.1) (::)",
       source: "Graduale Romanum (GregoBase #1341)",
       blurb: {
-        text: "Psalm 111:9 calls the Lord's gift to his people redemption and joins it to an everlasting covenant. The Easter Alleluia sings the verse's opening proclamation before its declaration that God's name is holy.",
+        text: "Psalm 111:9 reads in full: \"He hath sent redemption to his people: he hath commanded his covenant for ever. Holy and terrible is his name.\" The verse sets the sending of redemption within a covenant that endures forever, and closes with an awe-struck declaration about God's name. The Alleluia verse draws on only the first clause, letting the single act of sending redemption stand on its own as the Easter season's proclamation.",
         source: "Ps. 111:9 (Vulgate numbering Ps. 110:9) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1932,8 +1932,8 @@ window.PROPERS_1962 = {
       gabc: "(c4) LAu(ce/ge/ghGF'fvED)da(fd/efe.) *(,) á(fd)ni(fe)ma(f) me(hgge)a(fhG'Fghg) Dó(e)mi(egff)num :(eef.) (:) lau(e[ll:1]d~)dá(ghg)bo(h) Dó(ixhjh/i_[uh:l]j)mi(g)num(fgFE.) (;) in(f) vi(f_e/f!gwh)ta(hhg) me(ge/ghffe)a :(efE'Deef.) (:) psal(ce/gf)lam(ffff_c) De(d!ewf!gvFE)o(f.) me(ixfh!ivHG)o,(gh..) (;) quám(f)di(ixef!hig)u(g_[oh:h]f) e(f)ro,(d!ewffvED.) (;) al(ce/gf)le(ffff_c//fff_e//hg/hffe)lú(egF~'E~){ia}.(e.) (::)",
       source: "Graduale Romanum (GregoBase #668)",
       blurb: {
-        text: "Lauda anima mea Dominum draws on a single verse of Psalm 146, but stops before that verse ends. The Douay-Rheims gives the full verse as: \"Praise the Lord, O my soul, in my life I will praise the Lord: I will sing to my God as long as I shall be. Put not your trust in princes,\" and the chant leaves that final clause unsung. The chant belongs to the Third Sunday after Easter, whose Epistle from 1 Peter 2 moves in the opposite direction, instructing the faithful to be subject \"sive regi, quasi præcellénti,\" to the king as one who excels.",
-        source: "Ps. 146:2 (Vulgate numbering Ps. 145:2) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc3-0 (Missale Romanum formulary)",
+        text: "Psalm 146, verse 2 continues beyond where this offertory stops. The same verse goes on to say: \"Put not your trust in princes: In the children of men, in whom there is no salvation.\" The chant takes only the opening act of praise and leaves the warning behind, so the full verse pairs a call to sing with a reason to sing, that God, unlike earthly rulers, does not fail.",
+        source: "Ps. 146:2 (Vulgate numbering Ps. 145:2) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
     communion: {
@@ -1973,7 +1973,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) JU(c)bi(d)lá(ixdh'!iv)te(h) *() De(hjh)o(ghggf.0) (;) u(ghg)ni(hg)vér(hv.g!jjj)sa(fg) ter(ixfh!jvHGig/hi)ra :(h.) (:) ju(h)bi(h)lá(jhjGF'fvD'C)(,)(ddc/dd//cd!ff//g/hhg/hh)(,)(fg/hhh//gh!jjj//ij/kkj)(,)([oll:1;7.4mm]lk/lmK[oll:0]J'jvIH'k)te(kjjvIH) De(hjh)o(ghggf.0) (;) u(ghg)ni(hg)vér(hv.g!jjj)sa(fg) ter(fh!jvHGig/h!jjh)(,)(jjvH'Gh!iwj_i)ra :(jjjvIH'jggf.0) (:) psal(fh)mum(hg~) dí(h_g/jjj)ci(h_g)te(ghGF.) (,) nó(fg/h_f/ghg___//jkj)mi(jjji)ni(hg) e(gv.fhhghv.gh!jjjh~)jus :(hhgh.) (:) ve(jk)ní(klkl)te,(j_h) (,) et(h_g) au(gh)dí(hj/kjk)te,(k_[hl:1]h_[hl:1]) (,) et(jk[oll:1{1]/lkl[oll:}]) nar(j_h)rá(hj)bo(jjj) vo(hhg)bis,(g_[oh:h]fg.) (;) o(fg/h_f//ghg___//jkj//j'j)mnes(hjG'Fg.) (,) qui(f) ti(ghg)mé(h_fg)tis(fgd) De(fhg___)um,(g.) (:) quan(hj)ta(jji) fe(jvIH)cit(h_g) Dó(g_[oh:h]e)mi(fgffg)nus(gd..) (;) á(df/gfgf//f'ffd/g_[oh:h]ef.)(,)(hjg)ni(fdf)mae(f) me(fffgvFD)ae,(d.) (:) al(fg~)le(e_[oh:h][ll:1]d/fh//ghgefghfgvFE)lú(d!ewfef){ia}.(e[ll:1]d..) (::)",
       source: "Graduale Romanum (GregoBase #937)",
       blurb: {
-        text: "Jubilate Deo universa terra draws from Psalm 66, but not from three consecutive verses. Verses 1 and 2 open with a universal call to praise, and the chant then leaps to verse 16, where the psalmist turns personal: \"Come and hear, all ye that fear God, and I will tell you what great things he hath done for my soul.\" The intervening verses, including vows of sacrifice, are set aside entirely, so the offertory moves directly from the outward summons to the inward testimony.",
+        text: "Jubilate Deo universa terra draws from Psalm 66, but not from three consecutive verses. Verses 1 and 2 open with a universal call to praise, and the chant then leaps to verse 16, where the psalmist turns personal: \"Come and hear, all ye that fear God, and I will tell you what great things he hath done for my soul.\" The intervening verses, including vows of sacrifice, are set aside entirely.",
         source: "Ps. 66:1-2, 16 (Vulgate numbering Ps. 65:1-2, 16) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -2134,7 +2134,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) PEr(c)fi(dfe)ce(f.) *() gres(ff//fff_d)sus(cd'f) me(f_e)os(egff) (,) in(dg~) sé(gv.f!h'j)mi(g_[oh:h]e)tis(gh) tu(fdgvFE)is,(e.) (;) ut(dg) non(gfg) mo(fe)ve(d!ff)án(fff)tur(d!ff) (,) ve(d)stí(fv.ffd)gi(f)a(fhG'Fghg) me(egff)a :(fe..) (:) in(f)clí(ixef/hig)na(ghffe) au(fffd~)rem(f) tu(gf)am,(f.) (;) et(fffd) ex(f)áu(gf~)di(fg) ver(g)ba(fgff) me(d!ffd)a :(d!ewf.) (:) mi(c)rí(cd/fef)fi(f)ca(f) mi(fgf)se(f)ri(ef)cór(gh)di(g)as(ef) tu(g.f!gwhgh)as,(hg..) (;) qui(f) sal(e.f!gwh)vos(ghF'E) fa(g)cis(fff_g) (,) spe(dc)rán(df~)tes(fffddc) in(df) te,(ef'g) Dó(e)mi(egff)ne.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #265)",
       blurb: {
-        text: "Perfice gressus meos draws on three consecutive verses of Psalm 17, but it quietly trims the opening of the middle one. Psalm 17, verse 6 begins, in the Douay-Rheims, \"I have cried to thee, for thou, O God, hast heard me,\" yet the offertory drops that line entirely and picks up only with \"inclina aurem tuam,\" incline your ear, moving straight into the petition. The confident claim of being already heard disappears, and what remains is pure asking.",
+        text: "Perfice gressus meos draws on three consecutive verses of Psalm 17. The middle verse, Psalm 17:6, opens in the Douay-Rheims with an acknowledgment, \"I have cried to thee, for thou, O God, hast heard me,\" before moving to the petition to incline and hear; the Offertory drops that opening acknowledgment and begins at the petition itself. The chant also adds \"Domine\" at the close, a word not present in verse 7 of the psalm.",
         source: "Ps. 17:5, 6-7 (Vulgate numbering Ps. 16:5, 6-7) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -2306,7 +2306,7 @@ window.PROPERS_1962 = {
       gabc: "(c4)IU(c)bi(d)lá(ixdh'iv)te(h) *() De(hjh)o(ghggf.) (;) u(ghg)ni(hg)vér(hv.g!jjj)sa(fg) ter(ixfhjvHGig/hi)ra:(h.) (:) iu(h)bi(h)lá(jhjGF'fvD'C,ddc/dd/cdff!g!hhg/hh,fghhh//ghjjj//ij/kkj,lk/lmKJ'jvIH'k)te(kjjvIH) De(hjh)o(ghggf.) (;) u(ghg)ni(hg)vér(hv.g!jjj)sa(fg) ter(fhjvHGig/h/jjh,jjvH'Ghiw!j_i)ra:(jjjvIH'jggf.) (:) psal(fh)mum(hg~) dí(h_g/jjj)ci(h_g)te(ghGF.) (,) nó(fg//h_f/g_h_g_///jkj)mi(jjji)ni(hg) e(gv.fhhg/hv.gh/jjjh~)ius:(hhgh.) (:) ve(jk)ní(klkl)te,(j_h) (,) et(h_g) au(gh)dí(hj/kjk)te,(k_h_) (,) et(jk!lkl) nar(j_h)rá(hj)bo(jjj) vo(hhg)bis,(g_fg.) (;) om(fg/h_f/g_h_g_///jkjj'j)nes(hjG'Fg.) (,) qui(f) ti(ghg)mé(h_fg)tis(fgd) De(f_h_g_)um,(g.) (:) quan(hj)ta(jji) fe(jvIH)cit(h_g) Dó(g_e)mi(fgffg)nus(g.d.) (;) á(df/gfgff'ffd/g_ef.,hjg)ni(fdf)mæ(f) me(fff/gvFD)æ,(d.) (:) al(fg~)le(e_d/fh///ghg/e!fg//hf/gvFE)lú(dew!fef)ia.(e.d.) (::)",
       source: "Graduale Romanum (GregoBase #7575)",
       blurb: {
-        text: "Iubilate Deo universa terra draws from Psalm 66, but not in a continuous run. It takes the opening two verses, then moves forward to verse 16, joining an invitation to praise with a personal testimony; the intervening verses, which include an account of vows made in distress and an offering of sacrifices, are passed over. The Douay-Rheims argument for this psalm names it a psalm of the resurrection, and the Clementine Vulgate heading reads Canticum psalmi resurrectionis, a detail not carried into the chant text itself.",
+        text: "Jubilate Deo universa terra draws from Psalm 66, but skips from verse 2 to verse 16, passing over thirteen verses that include the psalmist's vows, sacrifices, and reflection on God's might. The antiphon also repeats the opening cry, \"Jubilate Deo universa terra,\" a second time before moving to verse 2, where it then drops the psalm's own closing phrase, \"date gloriam laudi ejus\" (give glory to his praise), moving instead straight to the personal invitation of verse 16: come and hear what great things the Lord has done for my soul.",
         source: "Ps. 66:1-2, 16 (Vulgate numbering Ps. 65:1-2, 16) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -2334,7 +2334,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) TI(d)mé(ff)bunt(gh~) gen(h_fgvFED.g_[oh:h]e/fg)tes(f.) (;) * no(hf/gh!jj/kjk)men(jij) tu(h_g/h/jjvH'GF)um,(h_g~) Dó(f)mi(fg!hvGF'g)ne,(gf..) (:) et(f) o(ghgh)mnes(jhhg) re(h!iwj)ges(j_i) (`) ter(jkJ'IH)rae(hjH'GhjjhjvvIH'jggf.0) (;) gló(fg'h!fg'h)ri(gf)am(fv.ef!gvgf.0) (,) tu(f!hhh//gh!jjjhjvvIH'jg./f.0h!iw!jvIH'GF'f//hvGFgf)am.(f.) (z0::c3) ℣. Quó(d)ni(d)am(d) ae(d)di(d)fi(fe)cá(eh)vit(h.) (,) Dó(h)mi(h)nus(ihh'hh_f//hhf/hhegxfgE0/[-0.5]{/[0.5]gy}D0.0/[-0.5]hhjvIH'//hvGF.) (;) Si(hi)on,(i_[oh:h]h/i/kkhi_[oh:h]h/kkkvIH'//hvGF.) (:) et(f) vi(hf)dé(h)bi(hfh)tur(hhhvF'Ef!hhhf/hhhvGF'hee[ll:1]d.0) (;) in(d) ma(d)je(d)stá(dfE'D)te(ef) *() su(fhG'Fhhh)a.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff//dfe/fee[ll:1]d.0) (::)",
       source: "Graduale Romanum (GregoBase #1173)",
       blurb: {
-        text: "Nations will fear the Lord's name and the kings of the earth his glory. The verse names the Lord's building of the holy city and his appearing in glory, which the Gradual after Epiphany proclaims.",
+        text: "Timebunt gentes takes Psalm 102's vision of nations fearing the Lord's name and earthly kings his glory. Its verse names the Lord's building of Sion and his appearing in glory, holding both declarations together.",
         source: "Ps. 102:16-17 (Vulgate numbering Ps. 101:16-17) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Epi3-0.txt [Officium heading]; Divinum Officium, Epi3-0 (Missale Romanum formulary)",
       },
     },
@@ -2443,7 +2443,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) TE(f)cum(c) prin(f)cí(f)pi(fgF'Efef)um(f.) *(,) in(hh/ijIH') di(ig'hvF'Ef/hh/if)e(f.) (;) vir(f!gwh)tú(hv.gihghf)tis(gxfegvFE.) (`) tu(e[ll:1]d/fef)ae :(fd/ef!hvvF'E//f!gwh/ihh/fgf.) (:) in(f) splen(e)dó(hh)ri(hji)bus(ihhf.) (,) san(f)ctó(h.f!gwh/i_[oh:h]f/ij)rum,(h_fhv.ghF'Ef.) (;) ex(f) ú(hfh)te(hhh)ro(h.f!gwh!iv.hi/jhh/iih.0) (:) an(hhi~)te(h) lu(h)cí(hg/hi!jvHGhhg)(,)(i_[oh:h]hivHF')fe(f)rum(fhF'Efhhf//hvvGF'hee[ll:1]d.0) (:) gé(de'fhvGF'g)nu(ef)i(hf/h_i) te.(ih/ijI'H) (,) (jh/jkIG'hvF'E//f!gwh!iv.hi'j) (,) (ijijHF'gwhf.1) (::) ℣. Di(f)xit(h) Dó(hi)mi(i)nus(i) (`) Dó(i)mi(i)no(ij) me(jvI'HG'hvF'E)(,)(ge/f!hh/ijij.)(,)(hj!kvIG'hvF'E//fgF'Ef.)(,)(i!jwk_[hl:1]jkvJI'j)o :(ji..) (:) Se(i!jw!kvJI'jw!kvJI)de(i.) (,) a(i) dex(i)tris(ij) me(j_hjvIH'hf//hhfhv.hhh_f)(,)(hi!jvIHjvIHif)is :(f.) (:) do(hh)nec(h) po(hji)nam(ihhf.) (,) in(f)i(fi)mí(i_[oh:h]f/ij)cos(h_fhv.ghF'Ef.) (,) tu(hf/hhh)os(h.f!gwh!iv.hi/jhh/iih.0) (:) sca(hh)bél(hg/hi!jvHGhhg)(,)(i_[oh:h]hivHF)lum(fhF'Efhhf//hvvGF'hee[ll:1]d.0) (:) pe(de'fhvGF'g)dum(e) *() tu(f)ó(hf/h_i)rum.(i_[uh:l]jH'Ghi..) (,) (ef'hh'jIH'GF'gwhf.1) (::)",
       source: "Graduale Romanum (GregoBase #518)",
       blurb: {
-        text: "Tecum principium draws from Psalm 110, but reverses the psalm's own order. The gradual opens with verse 3, the declaration of eternal begetting, before verse 1 arrives as the versicle. Psalm 110 itself begins with the Lord's invitation to sit at his right hand, yet the compilers place the words of the Father speaking of the Son's origin first, before the declaration of the Son enthroned.",
+        text: "Tecum principium draws from Psalm 110, but reverses the psalm's own order. The gradual opens with verse 3, the declaration of eternal begetting, before verse 1 arrives as the versicle. Psalm 110 itself begins with the Lord's invitation to sit at his right hand, yet the compilers placed the words of the Father speaking of the Son's origin first, so that on Christmas night the listener hears that origin before hearing the Son enthroned.",
         source: "Ps. 110:3, 1 (Vulgate numbering Ps. 109:3, 1) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -2482,7 +2482,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) IN(f) splen(d)dó(ff)ri(d)bus(ff) * san(g_[oh:h]f)ctó(f_[oh:h]g_[oh:h]f_[oh:h])rum,(f.) (;) ex(f) ú(fg'h)te(h_g)ro(gv.fgFD.1) (;) an(ffg~)te(f) lu(hg)cí(hv.f!h'j)fe(g)rum(fgFD.1) (,) gé(df/gh)nu(ff)i(f_[oh:h]g_[oh:h]f_[oh:h]) te.(f.) (::)",
       source: "Graduale Romanum (GregoBase #117)",
       blurb: {
-        text: "In splendoribus sanctorum is the communion chant for Christmas midnight Mass, drawn from Psalm 110:3. The chant opens mid-verse, setting aside the opening words of that verse and beginning directly with the image of brightness and birth before the day star. It is a rare example of pure pentatonic music in chant, which makes it impossible to assign to any of the standard modes.",
+        text: "In splendoribus sanctorum takes only the second half of Psalm 110:3, setting aside the opening clause about the Lord's rule in the day of his strength, and beginning instead with the image of brightness and birth before the morning star. It is sung at Communion during the Mass of Christmas Night, whose Gospel is Luke 2:1-14, the account of the birth in Bethlehem. The melody is a rare instance of pure pentatonic writing in chant, which leaves its modal assignment uncertain.",
         source: "Ps. 110:3 (Vulgate numbering Ps. 109:3) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-25m1 (Missale Romanum formulary); Wikipedia, \"In Splendoribus Sanctorum\" (rev. 1331260082)",
       },
     },
@@ -2564,7 +2564,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) AL(e)le(f)lú(hi~){ia}.(i_[oh:h]h/iggf.0) *(,) ij.(hv.iji./[-0.5]ef/h_f//hv.ghe/hhh.f!gwhf.1) (::) ℣. Di(f_e/f!gwh'!iv//jiihi)es(iv.hh/fgf.) san(fg~)cti(f)fi(f)cá(fg)tus(f.) (,) il(f)lú(fg)xit(f) no(f!hh/ijHF'ivH'GEf./hfhhf/ge)bis :(e.) (:) ve(ffe/ffe/fc..)(,)(ef!hvvF'Ehhh)ní(hi)te(h) gen(hi~)tes,(h.) (,) et(h) ad(h)o(h)rá(h)te(ivH'Gh') Dó(f)mi(f_[oh:h]g_[oh:h]f_[oh:h])num :(f.) (:) qui(f)a(f) hó(f!h'i)di(jiihi)e(iv.hh/fgf.) (,) de(f)scén(fg~)dit(f) lux(f) ma(f!hh/ijHF'ivH'GEf./hfhhf/ge)gna(e.) (;) * su(hh)per(hi~) ter(i_[oh:h]h/jij)ram.(jvvIH'GE//f!gwhf.1) (::)",
       source: "Graduale Romanum (GregoBase #324)",
       blurb: {
-        text: "Giovanni Pierluigi da Palestrina set this same text, \"Dies sanctificatus,\" as a motet for four voices, listed in volume 5 of his collected works as published by Breitkopf & Härtel between 1862 and 1907. The plainchant Alleluia verse and the polyphonic motet share their words exactly, the same proclamation of light descending on the earth for Christmas carried through two very different musical worlds.",
+        text: "Giovanni Pierluigi da Palestrina set this same text as a four-voice motet, preserved in volume 5 of the Breitkopf & Härtel collected edition. The words sung here as plainchant are the words he chose for polyphonic elaboration.",
         source: "Wikipedia, \"List of compositions by Giovanni Pierluigi da Palestrina\" (rev. 1309884587)",
       },
     },
@@ -2577,7 +2577,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) TU(f)I(ded) sunt(f) *() cae(e/fgF'EfvED)li,(fd/efe.) (;) et(fd~) tu(dfe)a(f) est(g_[oh:h]efvEDgvFE) ter(hvGFgvFE)ra :(e.) (:) or(d!g'h)bem(g) ter(fgffe)rá(egffe)rum,(fff) (;) et(dec) ple(dfe)ni(e)tú(e!gfg)di(d)nem(d.) (,) e(ff/gd/fffd/fffv_E~D~)jus(e[ll:1]d..) (,) tu(f!h'j) fun(gh)dá(egff)sti :(fe..) (:) ju(hg)stí(h_ghvGE//f!gwhgh//f!gwhgh)ti(f)a(eef.) (,) et(f.d!ewf) ju(f)dí(fffhvGF'D//gvFE'D)ci(d!ewf_d)um(d.) (;) prae(d)pa(ef)rá(gh)ti(g)o(ghGF.efED.) (,) se(fv.fffdgvFE)dis(g_[oh:h]f/hggf/ghg) tu(egff)ae.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #1274)",
       blurb: {
-        text: "Tui sunt caeli draws from two verses of Psalm 89, skipping verses 13 and 14 entirely and cutting verse 15 in half. The full verse 15 continues beyond what the chant sings: the words \"Mercy and truth shall go before thy face\" are dropped. The offertory closes on the throne and its preparation, rather than on the face of God turned toward his people.",
+        text: "Tui sunt caeli draws from two verses of Psalm 89, though not consecutive ones. Verse 12 supplies the opening lines about the heavens and the earth, and then verses 13 and 14 are set aside entirely, so the text jumps to verse 15. Even there the compiler stops midway: the psalm's verse 15 continues with \"mercy and truth shall go before your face,\" but that phrase is omitted, and the offertory closes on the image of God's throne prepared in justice and judgment.",
         source: "Ps. 89:12, 15 (Vulgate numbering Ps. 88:12, 15) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -2605,7 +2605,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) SPe(e)ci(fhg)ó(h)sus(h.) *(,) for(hh//hhh.f!gwh/i_[oh:h]h//j_ijvIG)ma(ig/hi/jh) (,) (hhh'ih/ihhg.) (;) prae(fhg) fí(hihhf)li(hig)is(hiffe.) (,) hó(fhg/h_fi)mi(hg)num :(gv.eg/ihh/fgf.) (:) dif(f)fú(hf/ghg)sa(ge/f!hhhvFE'ec) est(d_e) (,) grá(eg)ti(g)a(fgF'Ef!hh/f!hhhvGF'hee[ll:1]d.0) (;) in(f) lá(hf/gh!ivFE')bi(feec)is(efe/f!hh) tu(gxfe/fgE'DefD'C)(,)(ef!hvvF'Eff//ef/ge)is.(c./eec//e[ll:1]d/ec..) (::) ℣. E(e)ru(e)ctá(e.f!gwhgh)vit(h_g) cor(g.h!iwjij) me(jihhf/ig/h_[oh:h]i_[oh:h]h_[oh:h])(,)(hhhvFEhg/h_i)um(ih/ihhg.) (;) ver(gh/iji/jhhg)bum(g) bo(h.f!gwh_g)num :(gv.eg/ihh/fgf.) (:) di(f)co(fi) e(ivvH'Fijhhgh)go(hg..) (;) ó(hv.fhg)pe(g)ra(g) me(gh/iji/jhhg)a(g.) (,) Re(h.f!gwh_g)gi :(gv.eg/ihh/fgf.) (:) lin(f)gua(f) me(f)a(f) cá(fgfg)la(ge/f!hhhvFE'ec)mus(d_e) (,) scri(eg)bae(fgF'Ef!hh/f!hhhvGF'hee[ll:1]d.0) (;) ve(f)ló(hf/gh!ivFE')ci(feec)ter(efef) (,) * scri(hh)bén(gxfe/fgE'DefD'C)(,)(ef!hvvF'Eff//ef/ge)tis.(c./eec//e[ll:1]d/ec..) (::)",
       source: "Graduale Romanum (GregoBase #1308)",
       blurb: {
-        text: "Speciosus forma draws its respond and verse from Psalm 45, but reverses the order in which they appear there. The psalm's verse 2, beginning \"Eructavit cor meum,\" comes before verse 3, \"Speciosus forma,\" yet the Gradual opens with verse 3 and sets verse 2 as its verse. The chant also stops short of the full text of verse 3: the Douay-Rheims reads, \"Thou art beautiful above the sons of men: grace is poured abroad in thy lips; therefore hath God blessed thee for ever,\" but the closing clause, \"therefore hath God blessed thee for ever,\" is not included.",
+        text: "Speciosus forma draws its two verses from Psalm 45 in reverse order, opening the respond with verse 3, \"Speciosus forma prae filiis hominum,\" then stepping back to verse 2, \"Eructavit cor meum verbum bonum,\" for the versicle. The respond also breaks off before the end of verse 3: the psalm's line continues \"propterea benedixit te Deus in aeternum,\" therefore hath God blessed thee for ever, but the gradual leaves that phrase aside.",
         source: "Ps. 45:3, 2 (Vulgate numbering Ps. 44:3, 2) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -2672,7 +2672,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) AL(dc~)le(c/e'gF'EC'd)lú(dc/fg!hvGF'g){ia}.(g.) (;) * ij.~{~}(hghvGF//g_[oh:h]fgvFDffdev.dec.) (,) (e/ggh'GFgvFEffd//evDCd!ewfd.1) (::) ℣. Lau(h)dem(ghG'E) Dó(fe)mi(fg)ni(gvF'EC'dw!evDCd.) (;) lo(d)qué(d/ffe/ggh)tur(fvED) os(cd) me(d!ewfd)um,(d.) (:) et(de) be(gh)ne(gh)dí(h!iw!jki'jvH'G//h!iwjh)cat(h.) (,) o(h_ghvG~F~)mnis(fvED) ca(c.d!ewfd)ro(d.) (;) no(de)men(gh) san(ghgh)ctum(h.) *(,) e(h!iw!jki'jvH'G//h!iwjh)jus.(h.) (,) (hghvGF//g_[oh:h]fgvFDffdev.dec.) (,) (e/ggh'GFgvFEffd//evDCd!ewfd.1) (::)",
       source: "Graduale Romanum (GregoBase #1)",
       blurb: {
-        text: "Laudem Domini takes its verse from the very last line of Psalm 145, the psalm's closing act of praise. The Clementine Vulgate ends that verse with the phrase \"in sæculum, et in sæculum sæculi,\" meaning forever and ever, but the chant stops short of it, ending simply with \"nomen sanctum ejus,\" his holy name.",
+        text: "Laudem Domini takes its verse from the very last line of Psalm 145, the psalm's closing act of praise. The Clementine Vulgate ends that verse with the phrase \"in sæculum, et in sæculum sæculi,\" meaning forever and ever, but the chant stops short of it, ending with \"nomen sanctum ejus,\" his holy name.",
         source: "Ps. 145:21 (Vulgate numbering Ps. 144:21) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -2713,8 +2713,8 @@ window.PROPERS_1962 = {
       gabc: "(c3) O(d!ewfef//hig'hvFE'ede)mnes(e.) *(;) de(d) Sa(efe)ba(fv.hhh/ijhhvF'Egihhf) vé(f)ni(f_[oh:h]g_[oh:h]f_[oh:h])ent,(f.) (:) au(ijI~H~)rum(ih) et(fh~) thus(h_) de(f)fe(df)rén(eh~)tes,(hig'/hf.) (;) et(f) lau(h)dem(g) Dó(h)mi(f)no(d.) (,) an(df)nun(e!hgh)ti(f)án(de~)tes.(d!ewfef//highf.dfe/fee[ll:1]d.0) (::) ℣. Sur(hi~)ge,(ihhf/hiHG.hiFD.1) (,) (f!hhi/hhf/hiHG.hiFD.1) (;) et(d) il(d)lu(d)mi(d)ná(fdfED//fd/ef!hh/ig/hf/hi!kkk_[hl:1]h)re(h.) (;) Je(fh)rú(hih)sa(ffe)lem :(gxef__d_2//f_e/fgF'ED'dfvEDe[ll:1]d..) (:) qui(d)a(d) gló(fdfED')ri(d)a(d.) Dó(fd/ef!hh/i!jwk)mi(ih)ni(hiHF.1) (;) su(gxgg//gg)per(d) te(efe/ffe.) () * or(fhGF')ta(i) est.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff//dfe/fee[ll:1]d.0) (::)",
       source: "Graduale Romanum (GregoBase #205)",
       blurb: {
-        text: "Omnes de Saba venient joins the gifts of gold and frankincense with the praise of the Lord. Isaiah's oracle begins by calling Jerusalem to rise because the Lord's glory has risen upon her, so the Gradual holds gift and praise within that light.",
-        source: "Is. 60:6, 1 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-01-06 (Missale Romanum formulary)",
+        text: "Omnes de Saba venient sees the nations arriving with gold and incense while proclaiming the Lord's praise. At Epiphany, the Gradual makes the prophet's procession a prayer of worship before Christ.",
+        source: "Is. 60:6, 1 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
     alleluia: {
@@ -2739,7 +2739,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) RE(h)ges(fh) Thar(h)sis(hhh//hv.hhh) *(,) et(fh) ín(hhhjvIH)su(hvGF)lae(fhG'Fh.) (;) mú(defivHG')ne(hggfg)ra(g_[oh:h]f) óf(gxdf!gvFE')fe(feede)rent :(e[ll:1]d..) (:) re(f)ges(e) A(ef!gvgf)ra(ef!hhvFE')bum(fee[ll:1]d.0) (,) et(de) Sa(f)ba(hig'hvFE.//hig'hvFE'e[ll:1]d.0) (;) do(fhh'1hhi)na(i) ad(hhh)dú(hi!jvIH'GhvGF'g)cent :(gf..) (:) et(hf) ad(h)o(hi)rá(iv.hihhe)bunt(fhg) e(h_g)um(hig'hvFD.1) (;) o(df)mnes(f_e) re(f!hhh)ges(f_e) ter(egF'Efe)rae,(e.) (:) o(f!hihh'h)mnes(ef/g_[oh:h]f) gen(f!hihh'h)tes(ef/g_[oh:h]f) (;) sér(fh/i_[oh:h]h)vi(gxf!hhf/ge)ent(de/fhf) e(gxegF'Efd)i.(d.) (::)",
       source: "Graduale Romanum (GregoBase #1147)",
       blurb: {
-        text: "Reges Tharsis takes Psalm 72 verses 10 and 11 intact, stepping over the verse just before them, which pictures enemies licking the ground, and the two verses just after, which turn toward deliverance of the poor and needy. The text became closely associated with the Feast of Epiphany in European cathedrals, where it served as a responsory for the Day of the Three Kings. A great many composers have set it over the centuries; the most frequently performed polyphonic setting today is that of John Sheppard (c.1515 to c.1559).",
+        text: "Psalm 72 is a wide-ranging vision of a king's reign: the verses immediately surrounding this offertory speak of enemies falling, the poor being rescued, and dominion stretching to the ends of the earth. The liturgy draws out only verses 10 and 11, the lines about tribute-bearing kings, shaping the psalm into a single focused image for Epiphany. The text has attracted composers across many centuries; according to Wikipedia's article on the chant's title, the oldest surviving musical setting is the Gregorian chant itself, while the most frequently performed setting today is that by John Sheppard (c.1515 to c.1559).",
         source: "Ps. 72:10-11 (Vulgate numbering Ps. 71:10-11) (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Reges Tharsis\" (rev. 1269238249)",
       },
     },
@@ -2752,8 +2752,8 @@ window.PROPERS_1962 = {
       gabc: "(c4) VI(ef'g)di(hgh)mus(gfg//efd.1) *(,) stel(gi~)lam(i) e(j)jus(g) in(g) O(fg'h)ri(i)én(gh~)te,(e.) (:) et(ef'h) vé(h!iwj)ni(g)mus(g) cum(g) mu(g)né(fg)ri(efED'e)bus(e[ll:1]d..) (;) ad(f)o(gh)rá(g)re(ghG'Fghg') Dó(e)mi(egff)num.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #918)",
       blurb: {
-        text: "The wise men say they have seen the king's star in the East and have come to adore him. At Epiphany, the Communion preserves their announcement and their movement toward the Lord with gifts.",
-        source: "Matt. 2:2 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-01-06 (Missale Romanum formulary)",
+        text: "Vidimus stellam takes the Magi's first words from Matthew 2 and leaves Herod's troubled reply outside the chant. At Epiphany, their star and gifts become an act of adoration before the Lord.",
+        source: "Matt. 2:2 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
   },
@@ -2776,7 +2776,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) U(e)ni(f)vér(fh!ivHF'gvEC.efef)si(f.) *(,) qui(fe) te(h) ex(ij)spé(j)ctant,(j_i/j_i/j_g/h_[oh:h]i_[oh:h]h._[oh:h]) (;) non(i_[oh:h]) con(hg~)fun(ef)dén(hi)tur,(gh/ihivHG') Dó(f)mi(f_[oh:h]g_[oh:h]f_[oh:h])ne.(f.) (,) (kxef!hh//i./jkI'Gh_ihhf.) (z0::c4) ℣. Vi(dh)as(h) tu(hg)as,(gh) Dó(g_[oh:h]f)mi(g_[uh:l]h)ne,(h.) (,) (fgh!jvjh//fgh!jvjh//jvvH'Gjk//jkJH.1) (,) (ixfgh!jvjh/jjh/!iggf.0) (:) no(hk)tas(k_[hl:1]j) fac([oll:1{0]j_lKJ'[oll:}]/kjjh.) (,) mi(hf/gh/jjh//jjvH'Gh!iwj_i)hi :(jjjvIH'jggf.0) (:) et(fg~) sé(g./hjHG'gf)mi(g)tas(g) tu(hv.fgf//ef'!gvffd/ec)as(c.) *(,) é(ff)do(g_[oh:h]f)ce(f!hgh) me.(hvvGF'EC//d!ewfd.1) (::)",
       source: "Graduale Romanum (GregoBase #1169)",
       blurb: {
-        text: "Universi qui te exspectant draws from two consecutive verses of Psalm 25, trimming each one. Verse 3 reads in full, \"Neither let my enemies laugh at me: for none of them that wait on thee shall be confounded\"; the chant keeps only the second half, the promise of consolation, and drops the reference to enemies entirely. Verse 4 opens with an imprecation, \"Let all them be confounded that act unjust things without cause,\" before turning to the prayer for guidance, and the chant omits that imprecation, beginning only where the psalm turns toward God.",
+        text: "Psalm 25 verse 3 opens with a petition that enemies not mock the psalmist, but the Gradual sets that aside and draws only the confident second clause: none of them that wait on thee shall be confounded. Verse 4 similarly begins with a curse on the unjust, and the Gradual again leaves that behind, taking only the prayer to be shown the Lord's ways and taught his paths. Both times, the compiler chose supplication and trust and let the adversarial language go.",
         source: "Ps. 25:3, 4 (Vulgate numbering Ps. 24:3, 4) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -2869,7 +2869,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) JE(fge)rú(fh)sa(h_g)lem(hv.ghf) () * sur(hj)ge,(i.) (,) et(iig) sta(hi) in(ij) ex(i)cél(hi)so :(gf..) (:) et(h) vi(fv.ege/fg)de(f) ju(f)cun(hffe~)di(f)tá(hihi)tem,(hg..) (;) quae(g) vé(ij)ni(ig)et(high) ti(fv.e!gef)bi(fvEC.) (,) a(e) De(gih)o(hv.giH'Gh) tu(f_[oh:h]g_[oh:h]f_[oh:h])o.(f.) (::)",
       source: "Graduale Romanum (GregoBase #966)",
       blurb: {
-        text: "Jerusalem surge draws from two separate verses of Baruch. It opens with the command of chapter 5, verse 5, \"surge, et sta in excelso,\" then sets aside that verse's imagery of children streaming home from east to west, and closes instead with the promise of chapter 4, verse 36: \"vide jucunditatem quae veniet tibi a Deo tuo.\" The joining of these two verses leaves only the bare address to Jerusalem and the single note of joy coming from God.",
+        text: "Jerusalem surge is woven from two separate verses in Baruch. The opening command to arise and stand on high comes from Baruch 5:5, which in full reads, in the Latin of the Vulgate, \"Exsurge, Jerusalem, et sta in excelso: et circumspice ad orientem, et vide collectos filios tuos,\" calling Jerusalem to look eastward and behold her scattered children gathering from sunrise to sunset. The antiphon then sets aside that vision entirely and closes instead with the promise from Baruch 4:36, \"vide jucunditatem a Deo tibi venientem,\" turning from the return of the exiles to a single word: joy.",
         source: "Bar. 5:5; Bar. 4:36 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -2910,7 +2910,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(e)ne(e)di(e)xí(ege/ghgffd!fw!gvFE)sti,(e.) (,) * Dó(ef'g)mi(ixfhg/hi)ne,(h.) (,) ter(jhjvGF'fd./fg!hvGF')ram(gffd~) tu(dgF'E)am :(e.) (:) a(d)ver(g)tí(ixhg/hi)sti(h.) (,) ca(h)pti(h)vi(h)tá(h)tem(jhhf~) Ja(ghg)cob :(dghvFDgv.gg/hjhhg.) (:) re(dg)mi(g)sí(hiHG'hwi'!jv)sti(j.) (,) in(j)i(j)qui(ih)tá(jkj)tem(ig~) ple(hv.ghG'Fg_[uh:l]hghG'Fg_[uh:l]h)bis(g.) tu(egff)ae.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #113)",
       blurb: {
-        text: "Benedixisti Domine draws its text from Psalm 85, joining the whole of verse 2 with only the first half of verse 3. The second half of that verse, \"operuisti omnia peccata eorum\" (thou hast covered all their sins), is left out. By stopping before that line, the chant lets the psalm's language of the Lord's blessing and restoration stand on its own.",
+        text: "Benedixisti Domine draws its text from Psalm 85, joining the whole of verse 2 with only the first half of verse 3. The second half of that verse, \"operuisti omnia peccata eorum\" (thou hast covered all their sins), is left out. The same opening words appear earlier in this same Mass, in the Introit whose title gives Gaudete Sunday its name, which closes with the line \"Benedixisti Domine terram tuam: avertisti captivitatem Jacob.\" The psalm's language of return and blessing thus frames the liturgy from its opening antiphon through the Offertory.",
         source: "Ps. 85:2 (Vulgate numbering Ps. 84:2) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Adv3-0 (Missale Romanum formulary); Wikipedia, \"Gaudete Sunday\" (rev. 1343206205)",
       },
     },
@@ -3006,8 +3006,8 @@ window.PROPERS_1962 = {
       gabc: "(f3) DO(f)mi(efE'C)ne,(efeffe//f!gwhghhg/h_f//ghghf.) (;) * non(f) se(f)cún(f)dum(efE'C) pec(e.f!gwh)cá(h)ta(gf) no(g)stra,(f/gh/iffe.) (;) quae(e) fé(gh)ci(f)mus(f_e/f!gwh'!iv) nos :(hg/hiih.0) (:) ne(e)que(gh) se(f)cún(fg~)dum(f) in(f)i(f)qui(f)tá(fg)tes(f) no(f_e/f!gwh'!iv)stras(hg/hiih.0) (;) re(ehg)trí(hihhe)bu(fgf)as(hg~) no(hvGF)bis.(fefEC//fefggf.0) (::) ℣. Dó(fhg)mi(hi)ne,(ijIH'ihh'hhvGEf_e/f!gw!hvGFgf..) (;) ne(fe) me(h)mí(hi'j)ne(jvIH'GhvGF'g)ris(gf..) (;) in(f)i(f)qui(hg)tá(h)tum(f) no(f)strá(fg)rum(f.) (,) an(fg~)ti(f)quá(f!hh//hhh)rum :(fe/ggf/gh/iffe.) (:) ci(e)to(e) an(gh)tí(f)ci(f)pent(fg~) nos(f.) (,) mi(f)se(f)ri(f)cór(fg~)di(f)ae(f) tu(f_e/f!gwh'!iv)ae,(hg/hiih.0) (;) qui(h)a(h) páu(hihhg)pe(fe)res(fhg) fa(h)cti(h) su(h)mus(gh/ihi) ni(f)mis.(f/ggf.0) (::) ℣. Ad(kxh!iwj'!kv)ju(j)va(j) nos,(j) De(ji)us(ij..) (,) sa(h)lu(hf)tá(h)ris(hi'j) no(jvIH'GhvGF'g)ster :(gf..) (;) et(f) pro(f)pter(hg) gló(h)ri(f)am(f) nó(fg)mi(f)nis(f) tu(f)i,(fe) Dó(fg)mi(f)ne,(f.) (,) lí(f)be(f!hh//hhh)ra(fg) nos :(fe/ggf/gh/iffe.) (:) et(e) pro(e)pí(gh)ti(f)us(f) e(fg)sto(f.) (,) pec(f)cá(fg)tis(f) no(f_e/f!gwh'!iv)stris,(kxhgi.jkiih.0) (;) pro(hihhg)pter(fe~) no(fgf)men(g.) *() tu(i_[oh:h]hivHFg.)(,)(h!jijH'GF)um.(fe/f!hh/ijI'Gh.) (,) (gh!jvIH'hvGFggf.0) (::)",
       source: "Graduale Romanum (GregoBase #425)",
       blurb: {
-        text: "Domine non secundum opens with an allusion to Psalm 103's confession that God has not dealt with sinners according to their sins. The Tract then asks the Lord not to repay iniquities, to remember former sins no more, and to forgive for his name's sake.",
-        source: "Ps. 103:10 (Vulgate numbering Ps. 102:10) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quadp3-3.txt [Officium heading]; Divinum Officium, Quadp3-3 (Missale Romanum formulary)",
+        text: "Domine non secundum begins with Psalm 103's refusal to repay sins according to their measure. Its later verses ask for mercy, help, deliverance, and forgiveness, making Ash Wednesday's Tract a sustained plea before God.",
+        source: "Ps. 103:10 (Vulgate numbering Ps. 102:10) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Quadp3-3 (Missale Romanum formulary)",
       },
     },
     offertory: {
@@ -3032,7 +3032,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) QUI(e[ll:1]d) me(gh)di(g)tá(hj)bi(j)tur(j.) *(,) in(j) le(j)ge(ih) Dó(i/jkj)mi(j)ni(ig) (,) di(h)e(gf) ac(ixfghig/h_g) no(egff)cte,(fe..) (:) da(h)bit(ghg) fru(h!iwj)ctum(g_[oh:h]f) su(ef!gvFEfvED)um(fd/efef.) (,) in(de) tém(gh)po(g)re(g.d!ewf) su(egff)o.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #582)",
       blurb: {
-        text: "Qui meditabitur draws its text from two consecutive verses of Psalm 1 but quotes selectively from each. Verse 2 opens \"sed in lege Domini voluntas ejus, et in lege ejus meditabitur die ac nocte,\" yet the chant begins mid-verse, taking only the clause about meditation. From verse 3 it keeps only \"dabit fructum suum in tempore suo,\" setting aside the image of a tree planted near running waters and the closing assurance that \"omnia quæcumque faciet prosperabuntur.\" The result joins meditation on the law directly to fruitfulness, without the tree metaphor between them.",
+        text: "Qui meditabitur, the Communion chant for Ash Wednesday, draws its text from two consecutive verses of Psalm 1 but quotes selectively from each. Verse 2 opens \"sed in lege Domini voluntas ejus, et in lege ejus meditabitur die ac nocte,\" yet the chant begins mid-verse, taking only the clause about meditation. From verse 3 it keeps only \"dabit fructum suum in tempore suo,\" setting aside the image of a tree planted near running waters and the closing assurance that \"omnia quæcumque faciet prosperabuntur.\" The result joins meditation on the law directly to fruitfulness, without the tree metaphor between them.",
         source: "Ps. 1:2, 3 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -3060,8 +3060,8 @@ window.PROPERS_1962 = {
       gabc: "(f3) QUI(f_) há(f_)bi(efE'C)tat(ef//ef/hghvvGFggf.0) *(;) in(g) ad(e)ju(f)tó(hi)ri(hvGF)o(f') Al(gh'i)tís(hhg)si(fe)mi,(ef/gf/ggf/gh/iffe.) (:) in(e) pro(e)te(gh)cti(f)ó(f_e/f!gwh'!iv)ne(hgh.) De(i_[oh:h])i(e) cae(f!hh//hhh)li(gf..) (,) com(hg~)mo(h)rá(i_[oh:h]f//ihhvGF)bi(ef)tur.(f/ggf.0) (::) ℣. Di(hi)cet(f) Dó(hi)mi(ivH'GhvGF'g)no :(gf..) (;) Sus(hg)cé(h)ptor(fg~) me(f!hh//hhh)us(fg) es,(fe/ggf/gh/iffe.) (:) et(e) re(f)fú(f!h_gh//gh!jvIGhvGF'g)gi(fg)um(fg) me(fg)um,(fg) (,) De(fg)us(fg) me(f_e/f!gwh'!iv)us :(hg/hiih.0) (;) spe(ehg)rá(h/ihhe)bo(fgf) (`) in(hg) e(h_f/ggf)(,)(hiH'GhiF'E//hhhvGF')um.(f/ggf.0) (::) ℣. Quó(f)ni(e)am(f) i(h/ihhf/hh/ijhhg/ihhggf!gwhgh)pse(gf..) (;) li(f)be(hfh)rá(iv.hi/ji)vit(ig~) me(giH'GhvGFgf..) (;) de(hg) lá(hi)que(hvGE)o(f') ve(gh'i)nán(hhg)ti(fe)um,(ef/gf/ggf/gh/iffe.) (:) et(e) a(f) ver(hhi~)bo(h) á(hv.gh/ihi)spe(f)ro.(f/ggf.0) (::) ℣. Scá(i)pu(hiH'F)lis(f!gwh) su(hiH'F)is(f.) (,) ob(hg)um(hi~)brá(i_[oh:h]gi)bit(hg~) ti(hvGF)bi,(fe/ggf/gh/iffe.) (:) et(e) sub(e) pen(gh)nis(f) e(f_e/f!gwh'!iv)jus(hiH'GhvG'FEf_e) (,) spe(fhf)rá(hvvGF')bis.(f/ggf.0) (::) ℣. Scu(h)to(hh//hhh) cir(f)cúm(hfh)da(iv.hi/ji)bit(ig~) te(giH'GhvGFgf..) (;) vé(hi)ri(hvGE')tas(f) e(g_[oh:h]fg)jus :(fe/ggf/gh/iffe.) (:) non(gh) ti(f)mé(f_e/f!gwh'!iv)bis(hg/hiih.0) (;) a(i) ti(e)mó(f)re(f) no(hg)ctúr(hvGF)no.(fefEC//fefggf.0) (::) ℣. A(fhg) sa(h)gít(iji___/jij)ta(f.) vo(h)lán(hi!jvIH'GhvGF'g)te(gf..) (,) per(hg~) di(h_fg)em,(fe/ggf/gh/iffe.) (:) a(c) ne(c)gó(ef)ti(fe)o(f/hhhvF'E//f_efv.) (;) per(f)am(f)bu(hg)lán(hv.gh/ihi)te(f') in(gh'i) té(hhg)ne(fe)bris,(ef/gf/ggf/gh/iffe.) (:) a(c) ru(c)í(ef)na(f/hhhvF'E//f_efv.) (;) et(f) dae(hg)mó(hv.gh/ihi)ni(fe)o(ef) (,) me(ec)ri(e)di(f)á(fih/ihh'hhvF'EDef/hf)no.(f.) (::) ℣. Ca(hi/j_i)dent(ijIH'ihh'hhvGEf_e/f!gw!hvGFgf..) (;) a(h) lá(hi'j)te(jvIH'GhvGF'g)re(g_[oh:h]f) tu(f)o(fi) (,) mil(hiHF'fe//hiHF'fe//hvGF'ihhvGF'hfgv_[oh:h]F~E~)le,(fe..) (;) et(f) de(e)cem(f) míl(f!hh/ijhhg/ihhggf!gwh_g)li(hg)a(f.) (;) a(f!gwh_g) dex(h)tris(f!gwh_g) tu(hvGF)is :(fe/ggf/gh/iffe.) (:) ti(gh)bi(f) au(f_e/f!gwh'!iv)tem(hg/hiih.0) (;) non(i) ap(e)pro(f)pin(hg~)quá(hvGF)bit.(fefEC//fefggf.0) (::) ℣. Quó(f)ni(e)am(f) An(hi)ge(hiH'F)lis(f!gwh) su(hiH'F)is(f.) (;) man(fi~)dá(i_[oh:h]gi)vit(hg) de(fg) te,(fe/ggf/gh/iffe.) (:) ut(e) cu(e)stó(gh)di(f)ant(f_e/f!gwh'!iv) te(hg/hiih.0) (;) in(i) ó(i)mni(e)bus(f) vi(h)is(g/hihi) tu(f)is.(f/ggf.0) (::) ℣. In(h) má(i)ni(jiihi)bus(iv.hh/fgf.) (;) por(hfh)tá(iv.hi/ji)bunt(ig~) te,(giH'GhvGFgf..) (;) ne(hg) un(hi)quam(hvGE') of(f)fén(g_[oh:h]fg)das(fe/ggf/gh/iffe.) (:) ad(gh~) lá(f_e/f!gwh'!iv)pi(hi)dem(ivH'GhvG'FEf_e) (`) pe(h)dem(gh/ihi) tu(f)um.(f/ggf.0) (::) ℣. Su(fhg)per(h) á(i)spi(jiihi)dem(iv.hh/fgf.) (;) et(f) ba(f)si(hfh)lí(iv.hi!jvIG)scum(giH'GhvGFgf..) (;) am(f)bu(i)lá(hiHF'fe//hiHF'fe//hvGF'ihhvGF)bis,(fhffe.) (:) et(gh~) con(fg~)cul(f)cá(f_e/f!gwh'!iv)bis(hg/hiih.0) (;) le(f)ó(fefEC//f_e/f!gw!hvGF'g)nem(gf..) (,) et(hg~) dra(h)có(hjihjIH'ihh'hhvGEf_e/f!gw!hvGF'g)nem.(gf..) (::) ℣. Quó(f_)ni(f_e)am(e) in(f) me(hi) spe(f)rá(f!hh/ijhhg/ihhggf!gwhgh)vit,(gf..) (;) li(f)be(hg)rá(h)bo(f) e(f!hh//hhh)um :(fe/ggf/gh/iffe.) (:) pró(gh)te(f)gam(f) e(f_e/f!gwh'!iv)um,(hg/hiih.0) (;) quó(hi)ni(hvGE')am(f) co(fe~)gnó(gh)vit(h) no(h)men(gh/ihi) me(f)um.(f/ggf.0) (::) ℣. In(fhg)vo(h)cá(i)bit(jiihi) me,(iv.hh/fgf.) (;) et(h) e(hi'j)go(jvIH'GhvGFgf..) (,) ex(hg)áu(hi)di(hvGE')am(f) e(g_[oh:h]fg)um :(fe/ggf/gh/iffe.) (:) cum(gh) i(f)pso(f_e/f!gwh'!iv) sum(hg/hiih.0) (;) in(hi) tri(hhg)bu(fef)la(eh)ti(gh/ihi)ó(f)ne.(f/ggf.0) (::) ℣. E(h)rí(i)pi(hiH'F)am(f.) e(f!h_gh//gh!jvIGhvGF'g)um,(gf..) (;) et(fg~) glo(f)ri(f)fi(hg)cá(h)bo(f) e(f!hh//hhh)um :(fe/ggf/gh/iffe.) (:) lon(e)gi(f)tú(f!h_gh//gh!jvIGhvGF'g)di(fg)ne(fg) di(f)é(h)rum(hh//hhh) (,) ad(f)im(hg~)plé(h)bo(f) e(f!hh//hhh)um,(fe/ggf/gh/iffe.) (:) et(e) os(e)tén(gh)dam(f) il(f_e/f!gwh'!iv)li(kxhgi.jkiih.0) (;) sa(h/ihhg)lu(fe)tá(fgf)re(g.) *() me(i_[oh:h]hivHFg.)(,)(h!jijH'GF)um.(fe/f!hh/ijI'Gh.) (,) (gh!jvIH'hvGFggf.0) (::)",
       source: "Graduale Romanum (GregoBase #889)",
       blurb: {
-        text: "The one who dwells in the Most High's help calls the Lord protector and refuge. Lent's opening Sunday Tract continues through Psalm 91's promises of shelter, angelic care, deliverance in tribulation, and salvation.",
-        source: "Ps. 91:1-7, 11-16 (Vulgate numbering Ps. 90:1-7, 11-16) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quad1-0.txt [Officium heading]; Divinum Officium, Quad1-0 (Missale Romanum formulary)",
+        text: "Qui habitat passes from Psalm 91 verse 7 directly to verse 11, leaving verses 8 through 10 unsung. The long tract for the first Sunday of Lent then continues through angels, trial, rescue, and the promise of salvation.",
+        source: "Ps. 91:1-7, 11-16 (Vulgate numbering Ps. 90:1-7, 11-16) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
     offertory: {
@@ -3127,8 +3127,8 @@ window.PROPERS_1962 = {
       gabc: "(c3) ME(c)di(ef)tá(f/hhe/gf)bor(f.) *(,) in(e) man(f)dá(hih)tis(hh/ih) tu(hh/ihhvGF)is,(gf..) (;) quae(hg) di(h)lé(hji)xi(hji) val(h_g_f~)de :(f.) (:) et(e) le(f)vá(hhi)bo(h.hhh) (,) ma(fhh'1hh)nus(ef) me(fh)as(hhh/ih/!ih//h'hhvF'Ef.) (,) ad(e) man(f)dá(hih)ta(high) tu(fgffe)a,(e.) (;) quae(hg) di(h)lé(hjIH'/!hf//ih/!ih//h'hhvFE'D)(,)(efE'Defef)xi.(f!gwhhvGF'gwhhvGF.) (::)",
       source: "Graduale Romanum (GregoBase #810)",
       blurb: {
-        text: "Meditabor in mandatis tuis turns Psalm 119's prayer toward commandments already loved. First comes meditation, then lifted hands, while the verses around it speak of seeking those commandments, speaking of them before kings, and hope in God's word.",
-        source: "Ps. 119:47, 48 (Vulgate numbering Ps. 118:47, 48) (Douay-Rheims; Latin from the Clementine Vulgate)",
+        text: "Meditabor in mandatis tuis joins meditation on God's commandments to lifted hands and love. The Psalm's neighboring verses speak of seeking those commandments and finding comfort in God's word, so the 2nd Sunday of Lent Offertory makes obedience a prayer of affection and hope.",
+        source: "Ps. 119:47, 48 (Vulgate numbering Ps. 118:47, 48) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
     communion: {
@@ -3181,7 +3181,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) JU(d)stí(f)ti(fff)ae(f!gwhg/h_g) Dó(f)mi(fg!hvGF'g)ni(gf..) (,) * re(fff!gwhgh)ctae,(gf..) (;) lae(fff)ti(d!ew!fvEC)fi(d)cán(f)tes(fff) cor(f!gwhghv_G~F~)da,(gf..) (:) et(fd~) dul(fg)ci(fg'h)ó(hggf/ghGF'g)ra(gf..) (;) su(f)per(d) mel(df'!gv) et(g_[oh:h]f) fa(f.d!ewf/ge//fddcd)vum :(dc..) (:) nam(c!fff) et(fe~) ser(gh)vus(f_e) tu(fhg___)us(g.) (;) cu(f)stó(h_f/hgh)di(gf)et(fv.fffcfv) e(fv.fffhvGFgvFE)a.(e.) (::)",
       source: "Graduale Romanum (GregoBase #591)",
       blurb: {
-        text: "Justitiae Domini rectae draws from four consecutive verses of Psalm 19, but stitches them together selectively. After taking the opening of verse 9, the compiler skips the rest of that verse and the whole of verse 10, which reads in the Vulgate \"Timor Domini sanctus, permanens in saeculum saeculi; judicia Domini vera, justificata in semetipsa.\" The chant then picks up at the end of verse 11, the comparison with honey, and closes with the first half of verse 12, setting aside its second half: \"in custodiendis illis retributio multa,\" meaning \"in keeping them there is a great reward.\"",
+        text: "Justitiae Domini rectae draws from four verses of Psalm 19 but does not quote them in full. It opens with the first half of verse 9, skips verse 10 altogether, then moves to the closing phrase of verse 11, \"dulciora super mel et favum,\" and ends with the opening clause of verse 12. The full verse 9 continues \"præceptum Domini lucidum, illuminans oculos,\" and verse 10 reads \"Timor Domini sanctus, permanens in sæculum sæculi; judicia Domini vera, justificata in semetipsa,\" both of which the chant passes over in order to arrive at the image of honey.",
         source: "Ps. 19:9, 10, 11, 12 (Vulgate numbering Ps. 18:9, 10, 11, 12) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -3356,8 +3356,8 @@ window.PROPERS_1962 = {
       gabc: "(c3) PA(hh)ter,(ggf.0) *(,) si(eg) non(gf~) pot(h)est(f) hic(e) ca(dfe)lix(e.) trans(e)í(fg)re,(ge) (,) ni(g)si(i) bi(i)bam(h) il(gih)lum :(g.) (;) fi(hih)at(hgh) vo(f)lún(ghf~)tas(g) tu(e.)a.(e.) (::)",
       source: "Graduale Romanum (GregoBase #650)",
       blurb: {
-        text: "Matthew 26:42 records Christ's second prayer before his arrest. The Communion gives voice to his acceptance of the chalice within the Father's will, as his prayer returns to the Father.",
-        source: "Matt. 26:42 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quad6-0.txt [Officium heading]; Divinum Officium, Quad6-0 (Missale Romanum formulary)",
+        text: "Matthew 26:42 gives this Communion the second prayer before Christ's arrest. On Palm Sunday, the chant holds acceptance of the cup within the Father's will.",
+        source: "Matt. 26:42 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
   },
@@ -3425,7 +3425,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) AL(cd)le(ef!ghhg)lú(gi/jhivH~G~){ia}.(g.) (;) {*} ij.(gh/ijh.1___jvIHG.f!hfg./egFE'DC.) (,) (cd!ef!ghhvGF'D/!e[ll:1]ddc.) (::) ℣. As(cd)súm(fe~)pta(fg) est(gvFEDfg!hvhg.) (,) Ma(g/hhg)rí(fvED)a(d.) in(dgF'E) cae(cdc___)lum :(c.) (:) gau(g/hgjv.ijh/!hvGEfg~)det(g.) (,) ex(cd)ér(ef!ghhg)ci(gi/jhivHG)tus(g.) *(;) An(d)ge(d)ló(gh/ijh.1___jvIHG.f!hfg)rum.(egFE'DC.) (,) (cd!ef!ghhvGF'De[ll:1]ddc.) (::)",
       source: "Graduale Romanum (GregoBase #960)",
       blurb: {
-        text: "Assumpta est Maria proclaims Mary in heaven for the Assumption's Alleluia. The short verse turns immediately to the rejoicing of the angels, so the feast is sung as shared heavenly joy.",
+        text: "At the Assumption, the Alleluia announces Mary's taking up into heaven and hears the angelic host rejoice. The feast's proclamation is therefore answered by a heavenly chorus.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -3567,7 +3567,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) DI(f)es(e) i(f)rae,(d) di(e)es(c) il(d)la,(d.) (;) Sol(f)vet(fg) sae(fe)clum(dc) in(e) fa(f)víl(e)la :(d.) (;) Te(a)ste(cd) Da(d)vid(dc) cum(e) Si(f)býl(e)la.(d.) (::) Quan(f)tus(e) tre(f)mor(d) est(e) fu(c)tú(d)rus,(d.) (;) Quan(f)do(fg) ju(fe)dex(dc) est(e) ven(f)tú(e)rus,(d.) (;) Cun(a)cta(cd) stri(d)cte(dc) dis(e)cus(f)sú(e)rus!(d.) (::) Tu(h)ba(j) mi(j)rum(igh) spar(hvGF)gens(g) so(h)num(hd..) (;) Per(f) se(e)púl(f)cra(d) re(e)gi(c)ó(d)num,(d.) (;) Co(f)get(gh) o(hvGF)mnes(evDC) an(e)te(f) thro(e)num.(d.) (::) Mors(h) stu(j)pé(j)bit(igh) et(hvGF) na(g)tú(h)ra,(hd..) (;) Cum(f) re(e)súr(f)get(d) cre(e)a(c)tú(d)ra,(d.) (;) Ju(f)di(gh)cán(hvGF)ti(evDC) re(e)spon(f)sú(e)ra.(d.) (::) Li(h)ber(gf) scri(g)ptus(h_d) pro(dc)fe(a)ré(cd)tur,(d.) (;) In(fe) quo(d) to(c)tum(a) con(c)ti(d)né(f)tur,(ecd.) (;) Un(h)de(f) mun(g)dus(d) ju(c)di(d)cé(f)tur.(ecd.) (::) Ju(h)dex(gf) er(g)go(h_d) cum(dc) se(a)dé(cd)bit,(d.) (;) Quid(fe)quid(d) la(c)tet(a) ap(c)pa(d)ré(f)bit :(ecd.) (;) Nil(h) in(f)úl(g)tum(d) re(c)ma(d)né(f)bit.(ecd.) (::) Quid(f) sum(e) mi(f)ser(d) tunc(e) di(c)ctú(d)rus?(d.) (;) Quem(f) pa(fg)tró(fe)num(dc) ro(e)ga(f)tú(e)rus?(d.) (;) Cum(a) vix(cd) ju(d)stus(dc) sit(e) se(f)cú(e)rus.(d.) (::) Rex(f) tre(e)mén(f)dae(d) ma(e)je(c)stá(d)tis,(d.) (;) Qui(f) sal(fg)ván(fe)dos(dc) sal(e)vas(f) gra(e)tis,(d.) (;) Sal(a)va(cd) me,(d) fons(dc) pi(e)e(f)tá(e)tis.(d.) (::) Re(h)cor(j)dá(j)re(igh) Je(hvGF)su(g) pi(h)e,(hd..) (;) Quod(f) sum(e) cau(f)sa(d) tu(e)ae(c) vi(d)ae :(d.) (;) Ne(f) me(gh) per(hvGF)das(evDC) il(e)la(f) di(e)e.(d.) (::) Quae(h)rens(j) me,(j) se(igh)dí(hvGF)sti(g) las(h)sus :(hd..) (;) Red(f)e(e)mí(f)sti(d) cru(e)cem(c) pas(d)sus :(d.) (;) Tan(f)tus(gh) la(hvGF)bor(evDC) non(e) sit(f) cas(e)sus.(d.) (::) Ju(h)ste(gf) ju(g)dex(h_d) ul(dc)ti(a)ó(cd)nis,(d.) (;) Do(fe)num(d) fac(c) re(a)mis(c)si(d)ó(f)nis,(ecd.) (;) An(h)te(f) di(g)em(d) ra(c)ti(d)ó(f)nis.(ecd.) (::) In(h)ge(gf)mí(g)sco,(h_d) tam(dc)quam(a) re(cd)us :(d.) (;) Cul(fe)pa(d) ru(c)bet(a) vul(c)tus(d) me(f)us :(ecd.) (;) Sup(h)pli(f)cán(g)ti(d) par(c)ce(d) De(f)us.(ecd.) (::) Qui(f) Ma(e)rí(f)am(d) ab(e)sol(c)ví(d)sti,(d.) (;) Et(f) la(fg)tró(fe)nem(dc) ex(e)au(f)dí(e)sti,(d.) (;) Mi(a)hi(cd) quo(d)que(dc) spem(e) de(f)dí(e)sti.(d.) (::) Pre(f)ces(e) me(f)ae(d) non(e) sunt(c) di(d)gnae :(d.) (;) Sed(f) tu(fg) bo(fe)nus(dc) fac(e) be(f)ní(e)gne,(d.) (;) Ne(a) per(cd)én(d)ni(dc) cre(e)mer(f) i(e)gne.(d.) (::) In(h)ter(j) o(j)ves(igh) lo(hvGF)cum(g) prae(h)sta,(hd..) (;) Et(f) ab(e) hae(f)dis(d) me(e) se(c)qué(d)stra,(d.) (;) Stá(f)tu(gh)ens(hvGF) in(evDC) par(e)te(f) dex(e)tra.(d.) (::) Con(h)fu(j)tá(j)tis(igh) ma(hvGF)le(g)dí(h)ctis,(hd..) (;) Flam(f)mis(e) á(f)cri(d)bus(e) ad(c)dí(d)ctis :(d.) (;) Vo(f)ca(gh) me(hvGF) cum(evDC) be(e)ne(f)dí(e)ctis.(d.) (::) O(h)ro(gf) sup(g)plex(h_d) et(dc) ac(a)clí(cd)nis,(d.) (;) Cor(fe) con(d)trí(c)tum(a) qua(c)si(d) ci(f)nis :(ecd.) (;) Ge(h)re(f) cu(g)ram(d) me(c)i(d) fi(f)nis.(ecd.) (::) La(d)cri(h)mó(ixhi)sa(h) di(g)es(fe) il(g)la,(h.) (;) Qua(f) re(e)súr(g)get(h.) ex(dfED'C) fa(f)víl(e)la,(d.) (::) Ju(h)di(j)cán(k)dus(jvIH) ho(hvGF)mo(g) re(h)us :(hd..) (;) Hu(f)ic(e) er(g)go(h.) par(dfED'C)ce(f) De(e)us.(d.) (::) Pi(h)e(g) Je(f)su(e) Dó(g)mi(g)ne,(h.) (;) do(f)na(e) e(g)is(ede) ré(f)qui(e)em.(d.) (::) A(ce!fvED)men.(cd..) (::)",
       source: "Graduale Romanum (GregoBase #1198)",
       blurb: {
-        text: "Dies irae moves from the trumpet that summons creation before the Judge to the speaker's plea for mercy and pardon. Its last prayer asks Jesus to grant rest to the dead, which gives the Mass for the Dead its final word.",
+        text: "The Dies irae imagines the day when the Judge comes, the dead rise, and the hidden book is opened. Its prayer moves from fear and contrition to a plea for pardon, ending with the request that the dead be given rest.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -3593,7 +3593,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) LUX(h) ae(gf)tér(gh)na(g.) (,) * lú(h)ce(j)at(i) e(j)is,(h) Dó(g)mi(fg)ne :(g.) (:) * Cum(h) san(j)ctis(i) tu(j)is(h) in(i) ae(j)tér(h)num,(ghg.) (,) qui(e)a(f) pi(gh)us(h) es.(g.) (::) V/. Ré(g)qui(h)em(j) ae(j)tér(j)nam(j) do(j)na(j) e(j)is(k) Dó(k)mi(j)ne,(j.) (;) et(h) lux(j) per(j)pé(j)tu(j)a(j) lú(j)ce(i)at(j) e(h)is.(g.) (::) * Cum(h) san(j)ctis(i) tu(j)is(h) in(i) ae(j)tér(h)num,(ghg.) (,) qui(e)a(f) pi(gh)us(h) es.(g.) (::)",
       source: "Graduale Romanum (GregoBase #241)",
       blurb: {
-        text: "Lux aeterna sets part of a longer Latin passage; the antiphon stops before the closing petition, which runs \"Requiem aeternam dona eis, Domine; et lux perpetua luceat eis,\" a prayer that God grant eternal rest and that everlasting light shine upon them once more. The chant draws on the opening of that passage, resting on the image of light and the mercy of God.",
+        text: "Lux aeterna is the Communion antiphon for the Mass for the Dead. The text it sets is part of a longer Latin passage; the antiphon stops before the closing petition, which runs \"Requiem aeternam dona eis, Domine; et lux perpetua luceat eis,\" a prayer that God grant them eternal rest and that everlasting light shine upon them once more. The antiphon draws on the opening of that text, resting on the image of light and the mercy of God.",
         source: "Wikipedia, \"Lux Aeterna\" (rev. 1336040155); Wikipedia, \"Lux Aeterna (Ligeti)\" (rev. 1338432940)",
       },
     },
@@ -3608,7 +3608,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(d)ne(ff)dí(f!hgh)cta(h) es(gg) tu,(gf..) *(,) Vir(f)go(h) Ma(ixi)rí(h_g)a,(g./hiHF.ghFD.ev.dec./[-0.5]fg/hggf.0) (;) a(j) Dó(jk)mi(j)no(jh) De(j)o(jk) ex(j)cél(ixjhi)so,(hgiHGkv.jkJ//F.0gh/jiih.0) (:) prae(j_h) ó(ixi!jwk)mni(jk_[hl:1]J'_[hl:1]IH'i)bus(h.) mu(ixi)li(h)é(gh!i'j)ri(ih)bus(h.) (;) su(j)per(ixhi) ter(g_[oh:h]f)ram.(fhg___//jkijh.fhg/hggf.0) (z0::c3) ℣. Tu(df) gló(hvvGFhvGEff//gxde!fgF'EfvEDe.)(,)(fh/ih/ih/ijh)ri(gh)a(h.) (,) Je(h)rú(ih/kkh/ih/kkvI'H)sa(h_ghvGF'g)lem,(gf..) (:) tu(hhi) lae(h)tí(h.i!jwk)ti(ih)a(h.) (,) Is(gxfgFE.fgFD.fvEDe[ll:1]d)ra(bd)el,(d.) (:) tu(de) ho(ef)no(hf/ge)ri(ef)fi(hih)cén(h)ti(gh)a(gxfhE'D//hf/gf..) (,) pó(d)pu(ef)li(f/h_fg) () * no(e.f!gwh)stri.(he) (,) (gxhfgED'//ef/!hf/!f/ded.) (::)",
       source: "Graduale Romanum (GregoBase #713)",
       blurb: {
-        text: "Judith 13 blesses a daughter above all women upon the earth. The Immaculate Conception Gradual directs that biblical blessing to the Virgin Mary and continues with the praise of Jerusalem, Israel, and the people.",
+        text: "Benedicta es tu begins with Judith 13:23, a blessing first spoken to Judith after Israel's deliverance. On the Immaculate Conception, its verse continues the praise by naming Mary the glory, joy, and honor of her people.",
         source: "Judith 13:23 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Sancti-12-08 (Missale Romanum formulary)",
       },
     },
@@ -3621,7 +3621,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) AL(d!ff/gf)le(e[ll:1]d)lú(ixfgh!ivHG'gf/gh~){ia}.(h.) (,) * ij.(def!gvFE'/!e[ll:1]d.0) (;) (de!fg!hv'1//jg/!gf/!gh/!h//def!gvFE'/!e[ll:1]d.0) (,) (hvGF'ghh//def!gvFE'/!e[ll:1]d.0) (::) ℣. To(d!ew!fv_ED'Cde)ta(d.) pul(fgh)chra(ixhiGF'gwhg/hi) es,(h.) (:) Ma(ffvEDfg/hfgvFE)rí(d!ewfef)a :(e[ll:1]d..) (:) et(hg~) má(gj)cu(i)la(jkJH.1) (,) o(hg)ri(hjIG.egff'ffvD'C)gi(dfd)ná(egE'DfvDCde)lis(e./ghdfvED.) *(;) non(d!ff/gf) est(e[ll:1]d) in(ixfgh!ivHG'gf/gh~) te.(h.//def!gvFE'/!e[ll:1]d.0) (;) (de!fg!hv'1//jg/!gf/!gh/!h//def!gvFE'/!e[ll:1]d.0) (,) (hvGF'ghh//def!gvFE'/!e[ll:1]d.0) (::)",
       source: "Graduale Romanum (GregoBase #1057)",
       blurb: {
-        text: "Tota pulchra es draws on Canticle of Canticles 4:7, but makes two deliberate changes. Where the Canticle reads \"amica mea\", my love, the chant replaces those words with \"María\", applying the verse directly to the Virgin by name. It also inserts \"originális\", turning the Canticle's unspecified \"macula\" into \"macula originális\", the stain of original sin, sharpening the verse into an explicit statement of the Immaculate Conception.",
+        text: "Canticle of Canticles 4:7 underlies this chant, but two deliberate changes shape it for the feast. Where the Vulgate reads \"amica mea\" (my love), the chant substitutes \"María\" directly. It also inserts \"originális,\" so the Canticle's unspecific spot becomes the stain of original sin, pointing the verse precisely at the doctrine the feast celebrates.",
         source: "Cant. 4:7 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -3647,7 +3647,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) GLo(gg)ri(gh)ó(hvGF//g.h!iwjg)sa(g.) *(,) di(g!jj)cta(j) sunt(kij) de(h) te,(hvGF') Ma(h)rí(hjI'G)a :(g.) (:) qui(g)a(hih) fe(g)cit(e) ti(ffg)bi(gvFED.) () () ma(f/gh/jg)gna(g.) (,) qui(f) pot(ghg/h!jjh)ens(hig) est.(g.) (::)",
       source: "Graduale Romanum (GregoBase #1004)",
       blurb: {
-        text: "Mary's Communion joins the Psalm's words about glorious things said of the city of God to the words from Luke's song: the Mighty One has done great things for her. The two texts form its praise of Mary.",
+        text: "Psalm 87:3 calls Sion the city of God, where glorious things are said. The Immaculate Conception Communion joins that praise to Mary's words in Luke 1:49, where she says that the Mighty One has done great things for her.",
         source: "Ps. 87:3; Luke 1:49 (Vulgate numbering Ps. 86:3; Luke 1:49) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Sancti-12-08 (Missale Romanum formulary)",
       },
     },
@@ -3688,7 +3688,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) DIf(df)fú(ef!ghhghhgh)sa(fhg) est(g.) *(,) grá(hv./[-0.5]jkjkvJ'I)ti(jjj_h)a(hg..) (;) in(hggf~) lá(h_g/jjjh//jkJ'I)bi(jjjhhg)is(h.) tu(gjIH'hg)is :(ghggf.0) (:) pro(hj)ptér(jjj//jkj)e(jj/kj)a(jkjjgh.) (,) be(gihhg)ne(g)dí(hv./[-0.5]jkj)xit(j) te(jkjj) De(ji)us(j.) (;) in(jjj_ghjkj) ae(jjj_g//hj/klj)tér(jjj_g//jvIH'hg~)num,(ghggf.0) (:) et(fh) in(hjI'H) saé(gj//j'1j//jjj)cu(jj/k_[hl:1]j)lum(j.) (,) saé(jkjjg//hj/kj/kjjh//jjj_h/jj//jkj//hiH'G)cu(fg)li.(g.) (,) (jjvH'Gh_ihhg.) (::)",
       source: "Graduale Romanum (GregoBase #177)",
       blurb: {
-        text: "Psalm 45 verse 3 opens with a line this offertory sets aside: \"Thou art beautiful above the sons of men.\" The chant begins instead with the grace poured on the lips. It then extends the psalm's phrase \"in aeternum\" by adding \"et in saéculum saéculi,\" so that the blessing runs not simply \"for ever\" but \"for ever, and for ages of ages.\"",
+        text: "Diffusa est gratia begins in the middle of Psalm 45:3, dropping the verse's opening phrase, \"Thou art beautiful above the sons of men.\" The verse closes with \"benedixit te Deus in æternum,\" and the Offertory extends it with \"et in saéculum saéculi,\" and for ages of ages. A version of that phrase, \"per omnia sæcula sæculorum,\" ends many of the prayers spoken throughout every Mass.",
         source: "Ps. 45:3 (Vulgate numbering Ps. 44:3) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -3701,7 +3701,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) RE(d)spón(fh~)sum(g) *() ac(g)cé(gh)pit(ghg) Sí(f)me(ghg)on(hvGFghd.1___) (,) a(d) Spí(g)ri(f)tu(e) San(fg~)cto,(d!ewf.) (;) non(d) vi(d)sú(fg'h)rum(g) se(gf) mor(hj)tem,(ji/jkJ'I) (,) ni(h)si(ji) vi(g)dé(h)ret(ghG'F) Chri(fh)stum(ji) Dó(g)mi(ghg___)ni.(g.) (::)",
       source: "Graduale Romanum (GregoBase #803)",
       blurb: {
-        text: "Responsum accepit Simeon tells of the Spirit's promise that Simeon will behold Christ before death. The Presentation Communion follows that promise into the temple, where Simeon takes the child in his arms and blesses God.",
+        text: "Luke 2:26 gives this Communion its focus: the Spirit's promise to Simeon before he sees Christ. At the Presentation, the verse stands just before Simeon takes the Child in his arms and blesses God.",
         source: "Luke 2:26 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Sancti-02-02 (Missale Romanum formulary)",
       },
     },
@@ -3729,7 +3729,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) AL(g)le(ghG'Fg)lú(h/jh/jhhg~){ia}.(g'//hvG'Fg.) *(;) ij.(hjjikvJHG.ihj/hiHG.) (,) (kkg//hiHG.iih!iw!jvIH'hg.) (::) ℣. Fe(gjji)lix(i/jkJH'hg) es,(g.) (,) sa(hgh)cra(fh!jjlvKJH'G) Vir(fg~)go(g.) (,) Ma(ghG'Fg/hj)rí(ghg___)a,(g.) (:) et(g) o(ghG~'F~)mni(f) lau(hg/jjhivHG.)(,)(kkg//hiHG.iih!iw!jvI~H~)de(hg) di(hih')gnís(g)si(fg)ma :(g.) (:) qui(gd)a(fe) ex(fg) te(g.) or(hg/hf//gh!jvHGef!gvFEfg)tus(dc) est(c.) (;) sol(gf) ju(fh)stí(hg)ti(fg)ae,(g.) (,) Chri(gh)stus(g) De(g)us(ghG'Fg) ()* no(h/jh/jhhg~)ster.(g'//hvG'Fg.) (,) (hjjikvJHG.ihj/hiHG.) (,) (kkg//hiHG.iih!iw!jvIH'hg.) (::)",
       source: "Graduale Romanum (GregoBase #481)",
       blurb: {
-        text: "Felix es sacra Virgo praises Mary as blessed and worthy of praise because Christ, the sun of justice, arose from her. The Visitation Alleluia gives that praise its brief proclamation of Mary.",
+        text: "Felix es sacra Virgo praises Mary as worthy of every praise because Christ, the sun of justice, arose from her. The title comes from the prophet Malachi: \"unto you that fear my name, the Sun of justice shall arise.\" At the Visitation that sun is first greeted, when the child John leaps in Elizabeth's womb at Mary's approach.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -3742,7 +3742,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(fg)á(g./[-0.5]hjHG'gf)ta(ghg___) es,(g.) *(,) Vir(jvIHk_[hl:1]j//ijh/ig./[-0.5]hi/jg.)(,)(jvIHk_[hl:1]j//ijh/ig./[-0.5]hi/jg.)(,)(ggghvGFg_[oh:h]d//g!jhi)go(hg..) (,) Ma(ig/h!jjk)rí(hg)a,(gd..) (;) quae(d) ó(d)mni(d)um(d) por(d)tá(dc/d!ff/gh/jg)sti(g.) (;) Cre(h)a(g)tó(gjI'Ghh//fh!jvGF'fd/ef!ghg)rem :(g.) (:) ge(g_[oh:h]d)nu(f_e)í(fhg)sti(g.) (,) qui(g) te(gh) fe(h_g/hiH'Gj_g//hiH'G//fg/hg/hjjh/i_[oh:h]g)cit,(g.) (:) et(hvGF) in(hji) ae(jhj)tér(hjg)num(gfh.) (,) pér(gj)ma(ji)nes(jkJH'//gi.hjIH'//g!jj/h_[oh:h]i_[oh:h]g_[oh:h]) Vir(ghg___)go,(g.) (:) al(g@k!ik~)le(kv.jkj'kvJ'IG.hj/ijHG.)(,)(h!kik./jkj'kvJ'IG.hi//hjg___)lú(ghg___){ia}.(g.) (::)",
       source: "Graduale Romanum (GregoBase #567)",
       blurb: {
-        text: "Beata es Virgo Maria accompanies the Visitation's preparation of the gifts with a blessing for Mary. Its words marvel that she carried the Creator, brought forth her maker, and remains a virgin forever.",
+        text: "At the Visitation's offertory, Beata es Virgo Maria blesses Mary as the one who bore the Creator and gave birth to the one who made her. This paradox parallels the paradox of bringing bread and wine to the altar to offer to God, who created them and owned them to begin with.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -3755,7 +3755,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(d)á(f)ta(fe) ví(fg)sce(efED'e)ra(e[ll:1]d..) (,) * Ma(f)rí(gh)ae(hvGF) Vír(ixghg/hi)gi(h)nis,(h.) (:) quae(f) por(gh~)ta(hg/hfgvFE)vé(d!ewfef)runt(e[ll:1]d..) (,) ae(h)tér(ixjhhg/hi)ni(h.) Pa(dc/fg'h)tris(f_e) Fí(cd)li(d_c/d!ewf)um.(e[ll:1]d..) (::)",
       source: "Graduale Romanum (GregoBase #160)",
       blurb: {
-        text: "Beata viscera alludes to Luke 11:27, where a woman in the crowd calls out to Jesus, in the Latin of the Vulgate: \"Beatus venter qui te portavit, et ubera quæ suxisti.\" The chant text draws on that cry but reshapes it, naming Mary by name, specifying her virginity, and identifying the child as the Son of the eternal Father. The same text was also set as a monophonic conductus by Pérotin (fl. c. 1200), the Notre Dame composer: Anonymous IV, a late-thirteenth-century English student who studied in Paris, lists \"Beata viscera etc.\" among Pérotin's works of that form.",
+        text: "Beata viscera alludes to Luke 11:27, where a woman in the crowd calls out to Jesus, in the Latin of the Vulgate: \"Beatus venter qui te portavit, et ubera quæ suxisti.\" The chant text draws on that cry but reshapes it, naming Mary by name, specifying her virginity, and identifying the child as the Son of the eternal Father. Around 1200 the Notre Dame composer Pérotin set the same words as a conductus, a song for one voice. We know it is his because a later English student in Paris, known as Anonymous IV, named \"Beata viscera\" among Pérotin's works.",
         source: "Cf. Luke 11:27 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Pérotin\" (rev. 1367640205)",
       },
     },
@@ -3904,8 +3904,8 @@ window.PROPERS_1962 = {
       gabc: "(c4) LAe(d)tá(d!ewf!gvFD)mi(d!ewf_c)ni(c.) *(,) in(fg) Dó(gj!kvJH')mi(h)no,(h/jjj/h_[oh:h]i_[oh:h]h._[oh:h]) (;) et(fh!jvHG) ex(g_[oh:h]f)sul(fg)tá(gjIH'hg)te(g_[oh:h]f/gff/ded.) (,) ju(dff'1f/[1]{/[-1]ix}f/hig'hvF'D)sti :(dfddc.) (:) et(dff'1ff/gfg) glo(d!fdf)ri(cd)á(df)mi(fhg)ni(g.) (;) o(f/hjg')mnes(f/hjG'FED'ewf.) (,) re(d!ewf/g_[oh:h]f)cti(fff/h_g/h_f) cor(fg//ffg/ffgvFE')de.(d//fff_d/fff/d_[oh:h]e_[oh:h]d._[oh:h]) (::)",
       source: "Graduale Romanum (GregoBase #786)",
       blurb: {
-        text: "Laetamini in Domino draws on a single verse, the closing line of Psalm 32. The two verses immediately before it read very differently: \"Do not become like the horse and the mule, who have no understanding\" and \"Many are the scourges of the sinner.\" This Offertory sets all of that aside and lifts only the psalm's final turn toward gladness, letting the exhortation to the just and the right of heart stand alone.",
-        source: "Ps. 32:11 (Vulgate numbering Ps. 31:11) (Douay-Rheims; Latin from the Clementine Vulgate)",
+        text: "Laetamini in Domino draws its single verse from the close of Psalm 32, which the Douay-Rheims describes as a penitential psalm. The two verses immediately before it warn against stubbornness and speak of many scourges falling on the sinner; the psalm then ends on a turn to exultation, and it is that final line alone that the offertory takes. The Dutch Renaissance composer Ghiselin Danckerts (c. 1510, died 1567), a singer at the Papal Chapel from 1538 to 1565, left an eight-voice motet setting of the same text, Laetamini in domino, which survives in manuscript.",
+        source: "Ps. 32:11 (Vulgate numbering Ps. 31:11) (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Ghiselin Danckerts\" (rev. 1264312428)",
       },
     },
     communion: {
@@ -4083,7 +4083,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) GLó(f)ri(ixf.g!hwihi)a(h.) *(,) et(h) ho(h)nó(iyh!jjjvIHjjjvIH//gih)re(hggfg.) (;) co(fg'h)ro(ghG'F)ná(ghg___hvGF)sti(jvvI'G) e(jjvIH'G)um :(ghggf.0) (:) et(h) con(jjk)sti(hhg)tu(f)í(fg!hvhg)sti(jjjvIH) e(ghf___fd)um(d.) (;) su(f)per(ff) ó(ff/gfg)pe(deDC'd)ra(d_c/f!gwhg.) (;) má(h/jjjvIH//giH'G)nu(gf)um(f.) tu(f)á(fgF'E)rum,(fg!hvhg.) (;) Dó(giHG'g//fhGF'fdfv.//fff/gf/gff)mi(d)ne.(fff_[oh:h]g_[oh:h]d.1_[oh:h]) (::)",
       source: "Graduale Romanum (GregoBase #407)",
       blurb: {
-        text: "Psalm 8 uses these words to describe humanity as a whole, set by God over the rest of creation. The Offertory lifts them out of that context, beginning midway through verse 6 and omitting its opening clause, \"Minuisti eum paulominus ab angelis,\" that is, \"Thou hast made him a little less than the angels.\" The chant also closes with \"Domine,\" a word that does not appear in the psalm verses at all, and it sets aside the following verse entirely: \"Omnia subjecisti sub pedibus ejus, oves et boves universas, insuper et pecora campi.\"",
+        text: "Psalm 8 uses these words to describe humanity as a whole, set by God over the rest of creation. This Offertory lifts them out of that context and applies them to John the Baptist, beginning midway through verse 6 and omitting its opening clause, \"Minuisti eum paulominus ab angelis,\" that is, \"Thou hast made him a little less than the angels.\" The chant also closes with \"Domine,\" a word that does not appear in the psalm verses at all, and it sets aside the following verse entirely: \"Omnia subjecisti sub pedibus ejus, oves et boves universas, insuper et pecora campi.\"",
         source: "Ps. 8:6-7 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4096,7 +4096,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) MA(g)gna(gh) est(h) *(,) gló(jj)ri(hg)a(g) e(gh~)jus(g.) (,) in(gh~) sa(h)lu(hf)tá(g)ri(gff) tu(f.d!ew!fvE'DC'd)o :(dc..) (:) gló(cd/fef)ri(f)am(fff) (,) et(fd~) ma(fg~)gnum(g) de(gh)có(fv.efd)rem(e[ll:1]d..) (:) im(fh~)pó(h)nes(fgf) su(g_[oh:h]f)per(f) e(fdfvEC)um,(d!ewf!g'h) Dó(e)mi(egff)ne.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #365)",
       blurb: {
-        text: "Magna est gloria ejus draws its text from a single verse of Psalm 21, verse 6 in modern numbering, nearly word for word. One small addition is the closing \"Domine\": the Vulgate verse ends at \"super eum,\" and the chant appends the address to God, turning the psalmist's declaration about the king into a direct prayer.",
+        text: "Magna est gloria ejus draws on a single verse of Psalm 21, verse 6, a psalm that moves through suffering, trust, and royal exaltation. The Vulgate verse ends with \"impones super eum\" and names no addressee, but the chant adds \"Domine\" at the close, turning the statement into a direct address to God that the psalm verse itself does not contain.",
         source: "Ps. 21:6 (Vulgate numbering Ps. 20:6) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4178,7 +4178,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) COn(dg)stí(g./hji)tu(jkj)es(jvIH.) *() e(hj!kvJH)os(hjhhg.) (,) prín(ikj)ci(jvIH)pes(h_g//ih/igh.) (;) su(ef)per(g) o(h_g/jki'jvH'G)mnem(g_[oh:h]fh) ter(ghfg)ram :(f.) (:) mé(ffff_d/gih)mo(g)res(g./hjh) e(f_d/fhg)runt(ef'g) (,) nó(gh/jij)mi(gjj'1jj)nis(gj) tu(ixjjjvH'GF'gwh!ivHG'h)i,(hg..) (:) in(hji___) o(jkjijh)mni(h.) pro(dg)gé(gj)ni(jjjvH'G)e(g.) (;) et(f) ge(ef'g)ne(fh/jgh)ra(ef)ti(g)ó(g./h!iw!jvIH)ne.(hjH'GF.) (,) (fff//hvG'FEf_e//g_[oh:h]f/gffe.) (::)",
       source: "Graduale Romanum (GregoBase #1319)",
       blurb: {
-        text: "Constitues eos principes draws from Psalm 45, verses 17 and 18, but takes only the second half of verse 17 and runs into verse 18, leaving aside the closing doxology, \"propterea populi confitebuntur tibi in æternum, et in sæculum sæculi.\" The trimmed text turns a royal wedding psalm's language of sons and fathers into a direct acclamation of those made princes over all the earth.",
+        text: "Constitues eos principes draws from Psalm 45, verses 17 and 18, but takes only the second half of verse 17 and runs into verse 18, leaving aside the closing doxology, \"propterea populi confitebuntur tibi in æternum, et in sæculum sæculi.\" That trimmed text turns a royal wedding psalm into a direct acclamation of Peter and Paul as princes over all the earth.",
         source: "Ps. 45:17-18 (Vulgate numbering Ps. 44:17-18) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)",
       },
     },
@@ -4206,7 +4206,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) COn(d)stí(ff)tu(f!hgh)es(h) e(gg)os(gf..) *(,) prín(h)ci(ixi)pes(h_g//hiHF.ghFD.ev.dec.!/[-0.5]fg/!hggf.0) (;) su(jjk)per(j_h) o(jk~)mnem(j) ter(ixjhi)ram :(hgiHGkv.jkJ//F.0gh/jiih.0) (:) mé(ixj_h/i!jwk)mo(ixjk_[hl:1]J'_[hl:1]IH'i)res(h.) e(ixgh!i'j)runt(i_[oh:h]h) (,) nó(ixjhi)mi(gf)nis(f) tu(h_g)i,(jj) (`) Dó(ixjhi)mi(gf)ne.(fhg___) (,) (jkijh.fhg/hggf.0) (z0::c3) ℣. Pro(df) pá(hvvGFhvGEff//gxde!fgF'EfvEDe.)(,)(fh/ih/ih/ijh)tri(gh)bus(h.) (,) tu(ih/kkh/ih/kkvIH)is(hv.ghGF.) (;) na(h.i!jwk)ti(ih) sunt(h.) ti(f!hhe)bi(f.) (,) fí(gxfgFE.fgFD.fvEDe[ll:1]d)li(bd)i :(d.) (:) pro(de)ptér(ef)e(hf/ge)a(ef!hih.) (,) pó(h)pu(gh)li(gxfhE'D//hf/gf..) (,) con(d)fi(ef)te(f)bún(f)tur(hV_!fg~) *() ti(e.f!gwh)bi.(he) (,) (gxhfgED'//ef/hff/ded.) (::)",
       source: "Graduale Romanum (GregoBase #307)",
       blurb: {
-        text: "Psalm 45 verse 17 reads in full: \"Instead of thy fathers, sons are born to thee: thou shalt make them princes over all the earth.\" The gradual takes the second clause of that verse first, opening with \"Constitues eos principes,\" then draws its close from the opening of verse 18. The verse (℣) reverses the sequence, beginning where the psalm's verse 17 begins, \"Pro patribus tuis nati sunt tibi filii,\" before returning to verse 18. Verse 18 ends \"in æternum, et in sæculum sæculi,\" but the chant stops short of that closing phrase.",
+        text: "Psalm 45 verse 17 reads in full: \"Instead of thy fathers, sons are born to thee: thou shalt make them princes over all the earth.\" The gradual takes the second clause first, opening with \"Constitues eos principes,\" then draws its close from the opening of verse 18. The verse reverses the sequence, beginning where verse 17 begins, \"Pro patribus tuis nati sunt tibi filii.\" On an apostle's feast the princes over all the earth are the apostles, sent to preach to every nation.",
         source: "Ps. 45:17-18 (Vulgate numbering Ps. 44:17-18) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4232,7 +4232,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) COn(dg)stí(g./hji)tu(jkj)es(jvIH.) *() e(hj!kvJH)os(hjhhg.) (,) prín(ikj)ci(jvIH)pes(h_g//ih/igh.) (;) su(ef)per(g) o(h_g/jki'jvH'G)mnem(g_[oh:h]fh) ter(ghfg)ram :(f.) (:) mé(ffff_d/gih)mo(g)res(g./hjh) e(f_d/fhg)runt(ef'g) (,) nó(gh/jij)mi(gjj'1jj)nis(gj) tu(ixjjjvH'GF'gwh!ivHG'h)i,(hg..) (:) in(hji___) o(jkjijh)mni(h.) pro(dg)gé(gj)ni(jjjvH'G)e(g.) (;) et(f) ge(ef'g)ne(fh/jgh)ra(ef)ti(g)ó(g./h!iw!jvIH)ne.(hjH'GF.) (,) (fff//hvG'FEf_e//g_[oh:h]f/gffe.) (::)",
       source: "Graduale Romanum (GregoBase #1319)",
       blurb: {
-        text: "Constitues eos principes draws from Psalm 45, verses 17 and 18, but takes only the second half of verse 17 and runs into verse 18, leaving aside the closing doxology, \"propterea populi confitebuntur tibi in æternum, et in sæculum sæculi.\" The trimmed text turns a royal wedding psalm's language of sons and fathers into a direct acclamation of those made princes over all the earth.",
+        text: "Constitues eos principes draws from Psalm 45, verses 17 and 18, but takes only the second half of verse 17 and runs into verse 18, leaving aside the closing doxology, \"propterea populi confitebuntur tibi in æternum, et in sæculum sæculi.\" That trimmed text turns a royal wedding psalm into a direct acclamation of Peter and Paul as princes over all the earth.",
         source: "Ps. 45:17-18 (Vulgate numbering Ps. 44:17-18) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)",
       },
     },
@@ -4273,7 +4273,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) AL(d)le(efde/ffe)lú(df/hvGFhh)ia.(e.;hv/ijj/h/ii/efE'Dffe.,h'/ig'/hvF'ED'CB.e.f!gwhhvG'FEffe.) ℣.(::) Can(eh~)dor(h_g/fge) est(f_e) (,) lu(d!ewfefhvGF'ge)cis(e.) æ(ei)tér(i./jkjjvIHjh/ij)næ,(i.) (:) spé(ij)cu(i)lum(i) si(i)ne(i) má(j!kwljkvJIjvIHii,ij/kljkvJIjvIHii,eijvIH'hvGF'Efe)cu(de)la,(e/ffe.) (:) et(ehg) i(hi)má(i./jkjjvIH'Ghih)go(i.) (,) bo(h)ni(f)tá(f'/hvG'FE'Dfgffe)tis(e./de!fvfe.) (,) il(d)lí(df/hvGFhh)us.(e.;hv/ijj/h/ii/efE'Dffe.,h'/ig'/hvF'ED'CB.e.f!gwhhvG'FEffe.) (::)",
       source: "Graduale Romanum (GregoBase #10479)",
       blurb: {
-        text: "Candor est lucis aeternae calls Christ the brightness of eternal light, the spotless mirror, and the image of goodness. The Transfiguration Alleluia gathers those three titles into one acclamation.",
+        text: "The Transfiguration Alleluia names Christ as the brightness of eternal light, the unspotted mirror, and the image of God's goodness. Its brief verse gives the feast a concentrated praise of the Son.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -4314,7 +4314,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) PRo(d)bá(ff)sti,(fh) *(,) Dó(ixhiHG')mi(hggfg)ne,(fv.eg'!hv//fg!hvF'EDef!gvgf.0) (;) cor(ixfg/ih) me(ixii//iiivGF'ixgi'!jvIH'i)um,(iv.hi'j/hig./hihig.) (:) et(f) vi(f)si(f)tá(ixhf/giif)sti(f.) (,) no(ixffgffc/d_f//eg/hig)cte.(ixg'/hi'GF//{/[-3]iy}hgh/fh/ji/j_h) (,) (ixiv.hig./ihivG'Fg.) (,) (fgf//f'ff'hg/hggf.0) (z0::c3) ℣. I(hi)gne(hi) me(hgh.) (,) ex(h)a(h)mi(h)ná(gxhihh'hf//gvFEfvEDf.0/[-0.5]hhvF'Ef)sti,(f.) (:) et(h) non(i_[oh:h]h/i!jwkk) est(k_l_h.1_) (,) in(ih~)vén(hj!kv'1IG'hvF'E//f!gwhhi~)ta(h.) in(hh) me(hih.) *(,) in(f)í(fh!ij)qui(hg)tas.(hhhf/hhhf/hhf.) (,) (de/!f!hh/!ijghf.gxegFD.1) (::)",
       source: "Graduale Romanum (GregoBase #1027)",
       blurb: {
-        text: "Probasti Domine draws on a single verse of Psalm 17, adding the word \"Dómine\" to the opening line, a word that does not appear in the Vulgate text of that verse. The gradual's versicle then singles out the second clause of the same verse, repeating only the fire imagery: \"Igne me examinásti, et non est invénta in me iníquitas.\" The feast's collect reaches for the same image in the opposite direction, asking God to extinguish the flames of sin in us as he granted blessed Lawrence to overcome the flames of his torments, \"tormentórum suórum incéndia superáre.\"",
+        text: "Psalm 17:3 speaks of being tried by fire as a metaphor for divine testing of the heart, but on the feast of Lawrence, who was martyred by fire, the phrase carries a more literal weight. The gradual's versicle repeats only the fire clause: \"Igne me examinásti, et non est invénta in me iníquitas.\" The collect for the same Mass draws the same connection openly, asking God to help the faithful extinguish their vices as Lawrence was granted to overcome \"tormentórum suórum incéndia,\" the flames of his torments.",
         source: "Ps. 17:3 (Vulgate numbering Ps. 16:3) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-08-10 (Missale Romanum formulary)",
       },
     },
@@ -4340,7 +4340,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) COn(f)fés(f)si(ixg!hwih)o(hhg.) *(,) et(g_[oh:h]f) pul(h/jjh)chri(gh/igh)tú(e)do(egf/gffe.) (;) in(df/gV!ef~) con(f)spé(ff/gf/gff)ctu(dgF'E) (,) e(fff//ghG'//Dfff//ghgh)jus :(h.) (:) sán(h)cti(g)tas(ixgiHG'hffe.) (,) et(fg) ma(fge~)gni(fg)fi(hvGF)cén(ixgiHG'h)ti(ef/gfg)a(fgFD.1) (;) in(ef) san(e[ll:1]d~)cti(ef)fi(e[ll:1]d)ca(ef)ti(e[ll:1]d)ó(ixfh!ivHGhvGE)ne(g_h_g_2//h_ghvGF'fd) (,) e(fffd/fff//ghgh)jus.(hvG'FEf_e//g_[oh:h]f/gffe.) (::)",
       source: "Graduale Romanum (GregoBase #105)",
       blurb: {
-        text: "Confessio et pulchritudo draws a single verse from Psalm 96, a psalm calling all nations to praise God. The verses immediately before it declare that the Lord is to be feared above all gods, and the verses immediately after summon the peoples of the earth to bring offerings into his courts. The offertory lifts just this one still moment of adoration from within that wider movement. Its Latin also differs slightly from the Clementine Vulgate: where the psalm reads sanctimonia, the chant sings sanctitas, a word that tends toward personal holiness rather than ritual consecration.",
+        text: "Confessio et pulchritudo sets a single verse from Psalm 96: \"Praise and beauty are in his sight: holiness and majesty in his sanctuary.\" The verses that follow it in the psalm call the nations to bring glory and honour to the Lord, to bring sacrifices and come into his courts. That immediate context, a summons to offer and to enter, makes the verse a fitting choice for an Offertory.",
         source: "Ps. 96:6 (Vulgate numbering Ps. 95:6) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4394,7 +4394,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(d)á(f)ta(fe) ví(fg)sce(efED'e)ra(e[ll:1]d..) (,) * Ma(f)rí(gh)ae(hvGF) Vír(ixghg/hi)gi(h)nis,(h.) (:) quae(f) por(gh~)ta(hg/hfgvFE)vé(d!ewfef)runt(e[ll:1]d..) (,) ae(h)tér(ixjhhg/hi)ni(h.) Pa(dc/fg'h)tris(f_e) Fí(cd)li(d_c/d!ewf)um.(e[ll:1]d..) (::)",
       source: "Graduale Romanum (GregoBase #160)",
       blurb: {
-        text: "Beata viscera alludes to Luke 11:27, where a woman in the crowd calls out to Jesus, in the Latin of the Vulgate: \"Beatus venter qui te portavit, et ubera quæ suxisti.\" The chant text draws on that cry but reshapes it, naming Mary by name, specifying her virginity, and identifying the child as the Son of the eternal Father. The same text was also set as a monophonic conductus by Pérotin (fl. c. 1200), the Notre Dame composer: Anonymous IV, a late-thirteenth-century English student who studied in Paris, lists \"Beata viscera etc.\" among Pérotin's works of that form.",
+        text: "Beata viscera alludes to Luke 11:27, where a woman in the crowd calls out to Jesus, in the Latin of the Vulgate: \"Beatus venter qui te portavit, et ubera quæ suxisti.\" The chant text draws on that cry but reshapes it, naming Mary by name, specifying her virginity, and identifying the child as the Son of the eternal Father. Around 1200 the Notre Dame composer Pérotin set the same words as a conductus, a song for one voice. We know it is his because a later English student in Paris, known as Anonymous IV, named \"Beata viscera\" among Pérotin's works.",
         source: "Cf. Luke 11:27 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Pérotin\" (rev. 1367640205)",
       },
     },
@@ -4422,7 +4422,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) AL(d)le(efdeffe)lú(df!hvGFhh){ia}.(e.) (;) * ij.(hvijj/h/ii//efE'Dffe.) (,) (h'/ig'hvF'ED'C[ull:0]B.e.f!gwhhvG'FEffe.) (::) ℣. Sol(eh)é(h_gfge)mni(fe)tas(e.) (,) glo(d)ri(efef)ó(hvGF'ge)sae(e.) (;) Vír(ei)gi(iv.jkj/!jvIHjh/ij)nis(i.) (,) Ma(ij)rí(ij/kljkvJIjvIH'i)ae,(i.) (;) ex(i) sé(ij)mi(i)ne(ij/kljkvJIjvIHii) (,) (eijvIH'hvGF'E) A(de)bra(effe)hae,(e.) (:) or(e)tae(ehg) de(hi) tri(i./jkjjvIH'Ghih)bu(i.) (,) Ju(hv.fhG'FE'Dfgffe)da,(e.) (:) cla(d)ra(efdeffe) ex(d) stir(df!hvGFhh)pe(e.) (;) * Da(hvijj/h/ii//efE'Dffe.)(,)(h'/ig'hvF'ED'C[ull:0]B.e.f!gwhhvG'FEffe)vid.(e.) (::)",
       source: "Graduale Romanum (GregoBase #420)",
       blurb: {
-        text: "Solemnitas gloriosae Virginis greets Mary's Nativity as a feast of joy. The Alleluia calls her Abraham's seed, born from Judah and the line of David, framing the celebration through those ancestral names.",
+        text: "Mary's Nativity receives an Alleluia that names her glorious solemnity and traces her descent through Abraham, Judah, and David. The verse celebrates her birth by placing it within a remembered ancestral line.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -4435,7 +4435,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(fg)á(g./[-0.5]hjHG'gf)ta(ghg___) es,(g.) *(,) Vir(jvIHk_[hl:1]j//ijh/ig./[-0.5]hi/jg.)(,)(jvIHk_[hl:1]j//ijh/ig./[-0.5]hi/jg.)(,)(ggghvGFg_[oh:h]d//g!jhi)go(hg..) (,) Ma(ig/h!jjk)rí(hg)a,(gd..) (;) quae(d) ó(d)mni(d)um(d) por(d)tá(dc/d!ff/gh/jg)sti(g.) (;) Cre(h)a(g)tó(gjI'Ghh//fh!jvGF'fd/ef!ghg)rem :(g.) (:) ge(g_[oh:h]d)nu(f_e)í(fhg)sti(g.) (,) qui(g) te(gh) fe(h_g/hiH'Gj_g//hiH'G//fg/hg/hjjh/i_[oh:h]g)cit,(g.) (:) et(hvGF) in(hji) ae(jhj)tér(hjg)num(gfh.) (,) pér(gj)ma(ji)nes(jkJH'//gi.hjIH'//g!jj/h_[oh:h]i_[oh:h]g_[oh:h]) Vir(ghg___)go,(g.) (:) al(g@k!ik~)le(kv.jkj'kvJ'IG.hj/ijHG.)(,)(h!kik./jkj'kvJ'IG.hi//hjg___)lú(ghg___){ia}.(g.) (::)",
       source: "Graduale Romanum (GregoBase #567)",
       blurb: {
-        text: "Mary's birthday feast places Beata es Virgo Maria at the offertory. The chant praises the Virgin whose motherhood carries the Creator, then returns to her lasting virginity with an Alleluia.",
+        text: "For the Nativity of Mary, the offertory calls her blessed because she bore the Creator of all. The child she brings forth is also the one who made her. That paradox matches the Offertory itself, where bread and wine are brought to the altar and offered to God, who created them and owned them from the start.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -4517,7 +4517,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(f)ne(ffff_c)dí(d!ewf_e)ci(f)te(fffd/fff) (,) * Dó(e.f!gwh_g)mi(hg)num(ixg_[uh:l]h//e.f!gw!higff/ded.) (;) o(g)mnes(hj) An(j)ge(j)li(j) e(jj//jjjvHGigh)jus :(h.) (,) (i_j_i_2/j_[hl:1]k_[hl:1]i'_[hl:1]//kvJ'IHjvIH) (,) (jj/ki'jvHG'jh'/ihhg.) (:) pot(g)én(hjI~H~)tes(jkJ'H) vir(jjh~)tú(jjj_g)te,(ixg_[uh:l]h//e.f!gw!higff/ded.) (;) qui(gji) fá(jji/j_k)ci(jkJ'Hg!ihi)tis(ij'k) ver(jk~)bum(g_[oh:h]f) (,) e(f!h'j~)jus.(i_[oh:h]g//ivHGhhf/hh) (,) (g!jj//jj//jjjvH'GF'Ef_h//ixivGFghg/hgge.) (::) ℣. Bé(e)ne(e)dic(ege/ghgff/ded.) (,) á(dc)ni(g)ma(hj) me(ijh)a(h.) Dó(h!jij)mi(hgh)num,(h.) (,) (i_j_i_2/j_[hl:1]k_[hl:1]i'_[hl:1]//kvJ'IHjvIH) (,) (jj/ki'jvHG'jh'/ihhg.) (:) et(ijg) ó(h_j)mni(j)a(jj) (,) in(ijg)ter(h_i)i(i)ó(ki/jk_[hl:1]j//ki/jk_[hl:1]jk//ij/kjkkj)ra(j_i) (,) me(jh/jjjvHG'h!jjjvHG'h)a(hv.gjh/ihhg.) (:) no(hji)men(jj//jjjh/ijHG.) (,) (jj//jjjh/ijHG.) (,) (jj/kh/jjk/jk/ljjj'1h/ijHG.) (,) (jg/i_[uh:l]j//gh!jjjvH'GF'fd.) (;) san(fd/ffd/ef!gh/jjj)ctum(g_[oh:h]f) *() e(f!h'j~)jus.(i_[oh:h]g//ivHGhhf/hh) (,) (g!jj//jj//jjjvH'GF'/[-0.5]{ix}E0f_h//ivGFghg/hgge.) (::)",
       source: "Graduale Romanum (GregoBase #609)",
       blurb: {
-        text: "Benedicite Dominum omnes Angeli draws from two points of Psalm 103 in reverse order. The respond takes verse 20, a summons to the angels, and the verse then steps back to the psalm's very opening line, verse 1, where the soul turns the same blessing inward: \"Bless the Lord, O my soul, and let all that is within me bless his holy name.\" Verse 20 in its psalm context is one call in a chain that extends to all God's hosts and all his works (verses 21-22), but the chant lifts only the angel verse, pairing it with the psalm's personal opening to frame the feast.",
+        text: "Benedicite Dominum omnes Angeli draws from two points of Psalm 103 in reverse order. The respond takes verse 20, a summons to the angels, and the verse then steps back to the psalm's very opening line, verse 1, where the soul turns the same blessing inward: \"Bless the Lord, O my soul, and let all that is within me bless his holy name.\" Verse 20 in its psalm context is one call in a chain that extends to all God's hosts and all his works (verses 21-22), but the chant focuses only on the angel verse to match the feast.",
         source: "Ps. 103:20, 1 (Vulgate numbering Ps. 102:20, 1) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4530,7 +4530,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) AL(d)le(ggf)lú(hg~){ia}.(gv.efd.1) *(;) ij.(df!ghhgjvIHG.) (,) (giihkvJIH'GivHG'Fgh//fefd.) (,) (df!ghhgjvIH'hg.) (::) ℣. San(dg~)cte(gh) Mí(gf)cha(de)el(ev.dec.) (,) Arch(ghi)án(ih~)ge(h/jkJH'GF'g)le,(g.) (;) de(g)fén(e)de(fe) nos(d) in(d) proé(ef)li(g)o :(g/iihkvJIH'hg.) (:) ut(gk) non(k_[hl:1]g) per(hf)e(ghi)á(i.h!iw!jvI'HG)mus(g'/hfg.) (;) in(d) tre(ggf)mén(hg~)do(g.) * ju(f)dí(de)ci(ev.dec)o.(c.) (;) (df!ghhgjvIHG.) (,) (giihkvJIH'GivHG'Fgh//fefd.) (,) (df!ghhgjvIH'hg.) (::)",
       source: "Graduale Romanum (GregoBase #1103)",
       blurb: {
-        text: "Saint Michael's Alleluia asks for defense in battle before the dreadful judgment. On the feast of Michael, Gabriel, and Raphael, the chant makes that plea a prayer for God's protection.",
+        text: "Saint Michael's Alleluia asks for defense in battle, that we may not perish at the dreadful judgment. Its opening words, \"Sancte Michael Archangele, defende nos in proelio,\" also begin the prayer to St. Michael that Pope Leo XIII added to the prayers said after every Low Mass.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -4543,7 +4543,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(c)ne(d)dí(ixdh'!iv)ci(h)te(h) *() Dó(h!jjj_h)mi(hg)num(h.) (;) o(f!gwhg~)mnes(h) An(hjh___!iwj)ge(g)li(fgffe) e(de!fvE~D~)jus :(e[ll:1]d..) (:) mi(d)ní(d!f'g)stri(g) e(hgh)jus,(ixhig'hvF'Df.) (;) qui(df) fá(ghg)ci(h)tis(gf) ver(hjI~'H~)bum(hgh) e(fg!hvG~F~)jus,(gf..) (:) ad(g) au(fgf)di(d)én(d!ew!fvEDevD~C~)dam(dc__) vo(f!hgh)cem(hjhghgfgF'Df.) (,) ser(d!fff)mó(f)num(fgffe) e(de!fvED'e)jus.(e[ll:1]d..) (::)",
       source: "Graduale Romanum (GregoBase #1270)",
       blurb: {
-        text: "Benedicite Dominum draws from both verses of Psalm 103:20-21, combining them into a single sentence rather than quoting either one straight through. From verse 20 it takes the opening call to the angels and the closing phrase about hearkening to his commands; from verse 21 it draws in \"ministri ejus\" (his ministers), but replaces that verse's \"voluntatem ejus\" (his will) with \"verbum ejus\" (his word), matching the phrasing already used in verse 20.",
+        text: "Benedicite Dominum, ministri ejus draws from two consecutive verses of Psalm 103, weaving them into a single text that matches neither verse exactly. The opening call to the angels and the closing phrase \"ad audiendam vocem sermonum ejus\" come from verse 20, while \"ministri ejus, qui facitis\" comes from verse 21. Where verse 21 ends with \"voluntatem ejus,\" his will, the Offertory substitutes \"verbum ejus,\" his word, borrowing that word from verse 20 and drawing both verses more tightly together around the theme of obedience to God's word.",
         source: "Ps. 103:20-21 (Vulgate numbering Ps. 102:20-21) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4590,8 +4590,8 @@ window.PROPERS_1962 = {
       gabc: "(c4) PO(f)su(g)í(g./hjHG'gf/ghg___)sti(g.) *(,) Dó(hg/h!jjkvJH)mi(gfh)ne(h.) (;) in(h) cá(jhhf/!ghGF'/!fde'1c)(,)(cd!ff/gh/jh)pi(g)te(f) e(fg~)jus(g.) (;) co(g.h!iwj)ró(jj/ij_g//h!jijkljj)nam(ki/jhhg.) (;) de(g) lá(g)pi(g)de(gggvED'eg'!hvGFg.) (,) pre(g)ti(hj)ó(ig/h!jj/klK'Ijkjjh/ig)so :(g.) (:) vi(g)tam(gh~) pé(hvGFgvFEf.0/!ghffdg)ti(fg)it(g.) (,) a(h) te,(gjI'Ghh//fh!jvGF'fd/ef!ghg.) (:) tri(g)bu(g)í(gjji/jh)sti(h) e(gh)i,(h.) (;) al(h!iwji~)le(jkJH'//gi.hjIH'//g!jj/h_[oh:h]i_[oh:h]g_[oh:h])lú(ghg___){ia}.(g.) (::)",
       source: "Graduale Romanum (GregoBase #487)",
       blurb: {
-        text: "Saint Matthew's Offertory sings of a crown of precious stones set on the king's head and the life he asked of God. Psalm 21 supplies both gifts, followed by an alleluia.",
-        source: "Ps. 21:4-5 (Vulgate numbering Ps. 20:4-5) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Commune/C2a (Missale Romanum formulary)",
+        text: "Psalm 21 gives the king blessings, a crown of precious stones, and length of days. For St. Matthew's Offertory, the verses become a prayer of praise for the apostle, whose feast keeps the royal image before God.",
+        source: "Ps. 21:4-5 (Vulgate numbering Ps. 20:4-5) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
   },
@@ -4644,8 +4644,8 @@ window.PROPERS_1962 = {
       gabc: "(c4) DO(g)mus(fg) me(gh!ivHG'h)a,(hg..) (,) * do(jjk)mus(j) o(f)ra(g)ti(hj)ó(j)nis(g) vo(ixi)cá(ihi)bi(f)tur,(ixg_[uh:l]i) (,) di(ixi)cit(g_[oh:h]i_[oh:h]g_[oh:h]!hw!ivHG') Dó(f)mi(fg!hvGF'g)nus :(gf..) (:) in(f) e(gh)a(h) o(ixhg/higgf~)mnis,(f) qui(f) pe(hj)tit,(j) ác(jij)ci(h_[oh:h]i_[oh:h]h_[oh:h])pit :(h.) (;) et(hj~) qui(j) quae(j)rit,(ij) ín(h)ve(ixf!gwhg/hi)nit,(h.) (;) et(h) pul(j)sán(j_hjvIG'h)ti(f_g) a(fh)pe(g!jij)ri(h)é(f_[oh:h]g_[oh:h]f_[oh:h])tur.(f.) (::)",
       source: "Graduale Romanum (GregoBase #43)",
       blurb: {
-        text: "Jesus calls his house a house of prayer. The Communion for the Dedication of the Lateran Basilica joins that saying to the promise that those who ask, seek, and knock will receive, find, and be opened to.",
-        source: "Matt. 21:13 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Commune/C8 (Missale Romanum formulary)",
+        text: "Domus mea names Christ's house as a house of prayer and extends its invitation to all who ask, seek, and knock. The Communion lets the promise of receiving, finding, and an opened door follow the call to prayer.",
+        source: "Matt. 21:13 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
   },
@@ -4659,7 +4659,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) COn(d)stí(ff)tu(f!hgh)es(h) e(gg)os(gf..) *(,) prín(h)ci(ixi)pes(h_g//hiHF.ghFD.ev.dec.!/[-0.5]fg/!hggf.0) (;) su(jjk)per(j_h) o(jk~)mnem(j) ter(ixjhi)ram :(hgiHGkv.jkJ//F.0gh/jiih.0) (:) mé(ixj_h/i!jwk)mo(ixjk_[hl:1]J'_[hl:1]IH'i)res(h.) e(ixgh!i'j)runt(i_[oh:h]h) (,) nó(ixjhi)mi(gf)nis(f) tu(h_g)i,(jj) (`) Dó(ixjhi)mi(gf)ne.(fhg___) (,) (jkijh.fhg/hggf.0) (z0::c3) ℣. Pro(df) pá(hvvGFhvGEff//gxde!fgF'EfvEDe.)(,)(fh/ih/ih/ijh)tri(gh)bus(h.) (,) tu(ih/kkh/ih/kkvIH)is(hv.ghGF.) (;) na(h.i!jwk)ti(ih) sunt(h.) ti(f!hhe)bi(f.) (,) fí(gxfgFE.fgFD.fvEDe[ll:1]d)li(bd)i :(d.) (:) pro(de)ptér(ef)e(hf/ge)a(ef!hih.) (,) pó(h)pu(gh)li(gxfhE'D//hf/gf..) (,) con(d)fi(ef)te(f)bún(f)tur(hV_!fg~) *() ti(e.f!gwh)bi.(he) (,) (gxhfgED'//ef/hff/ded.) (::)",
       source: "Graduale Romanum (GregoBase #307)",
       blurb: {
-        text: "Psalm 45 verse 17 reads in full: \"Instead of thy fathers, sons are born to thee: thou shalt make them princes over all the earth.\" The gradual takes the second clause of that verse first, opening with \"Constitues eos principes,\" then draws its close from the opening of verse 18. The verse (℣) reverses the sequence, beginning where the psalm's verse 17 begins, \"Pro patribus tuis nati sunt tibi filii,\" before returning to verse 18. Verse 18 ends \"in æternum, et in sæculum sæculi,\" but the chant stops short of that closing phrase.",
+        text: "Psalm 45 verse 17 reads in full: \"Instead of thy fathers, sons are born to thee: thou shalt make them princes over all the earth.\" The gradual takes the second clause first, opening with \"Constitues eos principes,\" then draws its close from the opening of verse 18. The verse reverses the sequence, beginning where verse 17 begins, \"Pro patribus tuis nati sunt tibi filii.\" On an apostle's feast the princes over all the earth are the apostles, sent to preach to every nation.",
         source: "Ps. 45:17-18 (Vulgate numbering Ps. 44:17-18) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4672,7 +4672,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) AL(c)le(d!fdf)lú(ef!gvFEfg~){ia}.(g) *(;) ij.(hvGFgvFEf_ghvGFgvFE'Cd.) (,) (dfE'DCddc.) (;) (ghF'EDde!f'g/ef/gddc.) (,) (e/gghF'ED//efefd.) (::) ℣. Di(h)lé(h_g)xit(g_[oh:h]e//fgf/gddc.) (,) An(cd)dré(ef'g)am(gv.e!g_4[uh:l]h) Dó(fvED)mi(d.c!dw!evDCde)nus(d.) (:) in(dede) o(ce)dó(ixg_[uh:l]h/ig/h_e)(,)(fvEDfe/g_[oh:h]e//fvECe[ll:1]d/fd..)(;)(ixce!g_4[uh:l]h/ig/h_e)(,)(fvEDfe/g_[oh:h]e//fvECe[ll:1]d/fd..)(;)(gv.ef/g_[oh:h]e/f_dev.)(,)(gv.ef/g_[oh:h]e/f_dev.c!dwe'!fv)rem(e[ll:1]d..) *(:) su(c)a(d!fdf)vi(ef!gvFE)tá(fg)tis.(g.) (;) (hvGFgvFEf_ghvGFgvFE'Cd.) (,) (dfE'DCddc.) (;) (ghF'EDde!f'g/ef/gddc.) (,) (e/gghF'ED//efefd.) (::)",
       source: "Graduale Romanum (GregoBase #984)",
       blurb: {
-        text: "Dilexit Andream Dominus gives Andrew's feast its Alleluia verse. By naming the apostle and describing the Lord's love as a sweet odor, it makes praise itself the center of the acclamation.",
+        text: "St. Andrew's Alleluia speaks in one short sentence: the Lord loved Andrew with a sweet fragrance. The Gospel that follows shows that love at its beginning, when Jesus calls Andrew and his brother Peter from their nets by the Sea of Galilee.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -4698,7 +4698,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) VE(g)ní(g)te(d) post(gV!eg~) me :(g.) *(,) fá(g!jij)ci(hg)am(g) vos(ggd.) (,) pi(d)sca(e)tó(gg)res(gih/i_[oh:h]h) hó(g)mi(gh!ivHG'h)num :(hg..) (:) at(j) il(jV!hj~)li,(j) re(j)lí(j)ctis(jh~) ré(ij)ti(hiHG'h)bus(hg..) (,) et(ge~) na(g//h'i/hig)vi,(g.) (;) se(g)cú(g)ti(h) sunt(gee[ll:1]d/geg) Dó(g)mi(ghg___)num.(g.) (::)",
       source: "Graduale Romanum (GregoBase #552)",
       blurb: {
-        text: "Venite post me draws its words from Matthew 4:19-20, but it quietly adjusts them. The Vulgate's verse 20 reads \"relictis retibus secuti sunt eum,\" meaning they left their nets and followed him; the antiphon adds \"et navi\" (and ship) and replaces \"eum\" with \"Dominum,\" so that the disciples leave nets and ship and follow the Lord. The day's Gospel (Matt 4:18-22) goes on to the calling of James and John, who leave their nets and their father; the Communion antiphon stays with Andrew and Peter alone, folding the image of the abandoned ship into their response.",
+        text: "Venite post me draws its words from Matthew 4:19-20, but it adjusts them. The Vulgate's verse 20 reads \"relictis retibus secuti sunt eum,\" meaning they left their nets and followed him. The antiphon adds \"et navi\" (and ship) and replaces \"eum\" with \"Dominum,\" so that the disciples leave nets and ship and follow the Lord. Sung as the faithful come to receive, the antiphon makes that same call to them.",
         source: "Matt. 4:19-20 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-11-30 (Missale Romanum formulary)",
       },
     },
@@ -4780,7 +4780,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) AL(e)le(f)lú(hi~){ia}.(i_[oh:h]h/iggf.0) *(,) ij.(hv.iji./[-0.5]ef/h_f//hv.ghe/hhh.f!gwhf.1) (::) ℣. Hic(f_e/f!gwh'!iv//jiihi) est(iv.hh/fgf.) (,) di(f)scí(fg)pu(f)lus(f) il(f!hh/ijHF'ivH'GEf./hfhhf/ge)le,(e.) (:) qui(f) te(e)sti(f)mó(f)ni(f)um(f) pér(f)hi(ffe/ffe/fc..)(,)(ef!hvvF'E//hhi)bet(h) de(ivH'Ghf) his :(f.) (:) et(f) sci(f!h'i/jiihi)mus(iv.hh/fgf.) (,) qui(fg)a(f) ve(f!hh/ijHF'ivH'GEf./hfhhf/ge)rum(f) est(e.) (;) te(hh)sti(h)mó(h)ni(h)um(hi) *() e(i_[oh:h]h/jij)jus.(jvvIH'GE//f!gwhf.1) (::)",
       source: "Graduale Romanum (GregoBase #914)",
       blurb: {
-        text: "John 21:24 identifies the beloved disciple as both witness and writer, the Vulgate reading \"qui testimonium perhibet de his, et scripsit hæc,\" who bears testimony of these things and wrote these things. The alleluia verse quietly drops \"et scripsit hæc,\" keeping only the testimony. The chant rests entirely on the weight of witness rather than on the act of authorship.",
+        text: "John 21:24 identifies the beloved disciple as both witness and writer, the Vulgate reading \"qui testimonium perhibet de his, et scripsit hæc,\" who bears testimony of these things and wrote these things. The alleluia verse drops \"et scripsit hæc,\" keeping only the testimony.",
         source: "John 21:24 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4806,7 +4806,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) EX(h)i(hhh)it(f.) * ser(fg~)mo(e) in(fh)ter(gh~) fra(f_[oh:h]g_[oh:h]f_[oh:h])tres,(f.) (;) quod(e) di(f)scí(h)pu(hi)lus(i) il(ij)le(i_[oh:h]h) (,) non(hgh) mó(f)ri(fgf)tur :(efe.) (:) et(ef) non(fi) di(iji)xit(hiH'G) Je(f)sus :(hv.ijIH.) (,) Non(hgh) mó(f)ri(fgf)tur :(efe.) (:) sed :(e) Sic(f) e(fi)um(i) vo(ij)lo(h) ma(h)né(f!gw!hvG'FE'f)re,(fe..) (;) do(f_ef)nec(edf) vé(f)ni(f!gwh_f)am.(f.) (::)",
       source: "Graduale Romanum (GregoBase #781)",
       blurb: {
-        text: "Exiit sermo takes its text from John 21:23, where a saying circulating among the early disciples is carefully corrected. The community had understood Jesus to mean that John would not die, but the verse insists Jesus said no such thing: \"So I will have him to remain till I come\" was not a promise of immortality. The formulary's reading from John 21:19-24 places the Communion beside that quiet insistence on what Jesus did and did not say.",
+        text: "Exiit sermo takes its text from John 21:23, the verse where a saying circulating among the early disciples is carefully corrected. The community had understood Jesus to mean that John would not die, but the verse insists Jesus said no such thing: \"So I will have him to remain till I come\" was not a promise of immortality. This same passage, John 21:19-24, is the Gospel read at this Mass, so the communion draws the congregation back to a word they have just heard, with its quiet insistence on what Jesus did and did not say.",
         source: "John 21:23 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-27 (Missale Romanum formulary)",
       },
     },
@@ -4814,12 +4814,12 @@ window.PROPERS_1962 = {
   "holy-innocents": {
     gradual: {
       title: "Anima nostra",
-      latin: "Anima nostra, sicut passer, erépta est de láqueo venántium : láqueus contrítus est, et nos liberáti sumus.",
-      translation: "Our soul has escaped like a bird from the snare of the fowlers: the snare is broken, and we are delivered.",
-      mode: "Gradual · The Holy Innocents, Martyrs · Mode II",
+      latin: "Anima nostra, sicut passer, erépta est de láqueo venántium. ℣. Láqueus contrítus est, et nos liberáti sumus : adjutórium nostrum in nómine Dómini, qui fecit caélum et terram.",
+      translation: "Our soul has been delivered as a sparrow out of the snare of the fowlers. ℣. The snare is broken, and we are delivered: our help is in the name of the Lord, who made heaven and earth.",
+      mode: "Gradual · The Holy Innocents, Martyrs · Mode V",
       reference: "Ps. 124:7-8",
-      gabc: "(f3) A(ce)ni(ef)ma(f) *() no(f/hhh_f/hjIH'ihh'hhvF'Ef!gwhf)stra,(f.) (;) sic(f!hfh)ut(ef) pas(f!gwh/ih)ser,(f!hfh.) (,) e(ef)ré(hi)pta(ij) est(kxhj/kjji.) (;) de(kxh.i!jwk_[hl:1]j) lá(jji)que(ih)o(h!iwjihh/fgf.) (,) ve(hhi)nán(kxjkij)ti(h_f)um :(fhF'Ef.) (:) lá(fh)que(hhh//hv.hhh)us(fh) con(hih)trí(hi)tus(kxi./jki) est,(h.) (:) et(iv.hhhi) nos(ijhh/fgf.) (,) li(h_g)be(gihh)rá(iv.hjIH'hf/hih)ti(hv.hhh//hv.hhh) (,) su(f)mus.(f!hhh_f/hhh/f_[oh:h]g_[oh:h]f._[oh:h]) (::)",
-      source: "Graduale Romanum (GregoBase #1031)",
+      gabc: "(c3) A(dd)ni(d)ma(d) no(ded//d'd)stra,(d_b/dec'/de[ull:0]b'/cbba.) *(;) sic(d)ut(f) pas(hf/hhh)ser,(h.) (,) e(h_g/i!jwk)ré(i_[oh:h]h)pta(h) est(hihh/fgf.) (;) de(h_f) lá(h)que(hi)o(i) ve(ihhf)nán(gxhfgED')ti(d!f'h)um.(gyhighf.) (,) (de/f!hh/ijghf.gxegFD.1) (::) ℣. Lá(d)que(gxf)us(fh/ih/i_[oh:h]hivFD'//fh.ivFD'f!hfg.) (,) (fh/ih/i_[oh:h]h//ivFD'e_[oh:h][ll:1]d.0ddd!f_h/ijh.1) (,) con(hi'j)trí(i_[oh:h]h)tus(h) est,(hg/i_[oh:h]hjvIH'Ghf..) (:) et(hh) nos(h) li(h)be(h)rá(ih/ij_hih/ij_ij//hi/jij)ti(jh/jkihhf.) (,) su(hf/hhh)mus :(h.f!gwh!iv.hi/jhh/iih.0) (:) ad(hhi)ju(h)tó(hi)ri(h)um(hf~) no(hi)strum(h.) (,) in(hf~) nó(hi)mi(h)ne(hh) Dó(hih/ihjvIG'hvF'Ef!hhivHG)mi(hg)ni,(h.) (;) qui(hh) fe(h)cit(h) cae(ivHF)lum(f.) *(,) et(f!h'i) ter(hgiHF)ram.(f.//de/f!hh/ijghf.gxegFD.1) (::)",
+      source: "Graduale Romanum (GregoBase #432)",
       blurb: {
         text: "Both verses 7 and 8 of Psalm 124 belong to this gradual, giving it two distinct movements. The respond carries the image of the sparrow freed from the snare, while the following verse, \"Adjutorium nostrum in nomine Domini, qui fecit cælum et terram,\" names the ground of that deliverance: help is in the Lord who made heaven and earth. The psalm's preceding verses, which speak of enemies' teeth and an overpowering torrent, are left aside; the chant enters only at the moment of escape and resolution.",
         source: "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)",
@@ -4834,7 +4834,7 @@ window.PROPERS_1962 = {
       gabc: "(c2) AL(c)le(cfe)lú(fg~){ia}.(g.) *(,) ij.(ffg/e!g'h//fhg___!hwi_[oh:h]g.e.[ll:1]d!ewf/gffc) (,) (fffd//fe/gffvD'Cd_eddc.) (::) ℣. A(cfe)ni(fg)ma(g) no(ghF'Ef_g)stra(g.) (;) sic(g)ut(g) pas(g)ser(i.g!hw!ivHG') e(g)ré(ghF'E)pta(f_g) est(ghfgvFEfe..) (;) de(f) lá(e.f!gwh)que(hg)o(ghFDgv) ve(g)nán(gffvE'DC)ti(fg)um :(g.) (:) lá(cfe)que(fg)us(g) con(gh)trí(g!hwi/jiig!hwi_[oh:h]hivHG)tus(h_g) est,(g.) (:) et(g) nos(i.g!hwi_[oh:h]hivHGh_g) li(g)be(gf)rá(g)ti(dfe) () * su(fg)mus.(g.) (,) (ffg/e!g'h//fhg___!hwi_[oh:h]g.e.[ll:1]d!ewf/gffc) (,) (fffd//fe/gffvD'Cd_eddc.) (::)",
       source: "Graduale Romanum (GregoBase #1302)",
       blurb: {
-        text: "Anima nostra draws its verse from Psalm 124:7, which the psalm pairs with a second verse: \"Our help is in the name of the Lord, who made heaven and earth.\" The chant stops before that line, letting the image of the broken snare stand on its own, without the explanatory turn that follows it in the psalm.",
+        text: "Anima nostra draws its verse from Psalm 124:7, which the psalm pairs with a second verse: \"Our help is in the name of the Lord, who made heaven and earth.\" The chant stops before that line, letting the image of the broken snare stand on its own.",
         source: "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4847,7 +4847,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) A(ce)ni(ef)ma(f) *() no(f/hhh_f/hjIH'ihh'hhvF'Ef!gwhf)stra,(f.) (;) sic(f!hfh)ut(ef) pas(f!gwh/ih)ser,(f!hfh.) (,) e(ef)ré(hi)pta(ij) est(kxhj/kjji.) (;) de(kxh.i!jwk_[hl:1]j) lá(jji)que(ih)o(h!iwjihh/fgf.) (,) ve(hhi)nán(kxjkij)ti(h_f)um :(fhF'Ef.) (:) lá(fh)que(hhh//hv.hhh)us(fh) con(hih)trí(hi)tus(kxi./jki) est,(h.) (:) et(iv.hhhi) nos(ijhh/fgf.) (,) li(h_g)be(gihh)rá(iv.hjIH'hf/hih)ti(hv.hhh//hv.hhh) (,) su(f)mus.(f!hhh_f/hhh/f_[oh:h]g_[oh:h]f._[oh:h]) (::)",
       source: "Graduale Romanum (GregoBase #1031)",
       blurb: {
-        text: "In the Offertory, Anima nostra joins the two closing verses of Psalm 124:7-8. The sparrow's escape from the fowler's snare is followed by the declaration that the snare is broken and deliverance has come, while the psalm's earlier images of enemies' teeth and an overwhelming torrent remain outside the chant.",
+        text: "Anima nostra takes both verses 7 and 8 of Psalm 124:7-8. The image of a sparrow freed from the fowler's snare gives way to the confession that the snare is broken and deliverance has come. The psalm's earlier images of enemies' teeth and an overwhelming torrent are left outside the chant, which begins at the moment of escape.",
         source: "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4860,7 +4860,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) VOX(ii) in(h) Ra(hi)ma(i) *() au(ih~)dí(ij)ta(j) est,(i.) (;) plo(i)rá(iih)tus(g) et(h) u(i)lu(gh)lá(gh)tus :(g.) (:) Ra(i)chel(i.h!iwj_i) plo(g!igh)rans(h_g) fí(i)li(h)os(gh) su(f_[oh:h]g_[oh:h]e_[oh:h])os,(e.) (:) nó(ggh)lu(f!gwh)it(he) con(hhhf~)so(h)lá(hi)ri,(g.) (;) qui(iihivHGh.f!gwh'!iv)a(g) non(efe~___) sunt.(e.) (::)",
       source: "Graduale Romanum (GregoBase #136)",
       blurb: {
-        text: "Vox in Rama takes the exact words of Matthew 2:18, the final verse of the Gospel passage appointed in the Holy Innocents formulary, Matthew 2:13-18. Matthew introduces the verse as the fulfillment of a prophecy, naming Jeremias as its source. The chant therefore carries the passage's cry of lamentation into the liturgy.",
+        text: "The Gospel proclaimed at this Mass runs from Matthew 2:13 through 2:18, closing with the exact words sung here at Communion. The antiphon is not drawn from the middle of a passage but is the Gospel's final verse, so the feast's Mass begins and ends, in a sense, with the same cry of lamentation. Matthew himself introduces the verse as the fulfillment of a prophecy, naming Jeremias as its source.",
         source: "Matt. 2:18 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-28 (Missale Romanum formulary)",
       },
     },
@@ -4875,7 +4875,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) NI(egf)mis(f.) *(,) ho(f)no(f)rá(hfghvF'Egef)ti(g) sunt(f.) (;) a(f)mí(hf/hi'j)ci(h_f) tu(f_e)i,(gxegFE.) (,) De(e[ll:1]d/fef)us :(fd/ef!hvvF'E//f!gwh/ihh/fgf.) (:) ni(hh)mis(h) con(h)for(h)tá(hg/hi!jvHGhhg)(,)(i_[oh:h]hivHF')tus(f) est(fhF'Efhhf//hvvGF'hee[ll:1]d.0) (:) prin(d)ci(ef)pá(f.0/[-0.5]hvGF'g)tus(e) e(f)ó(hf/h_i)rum.(ih/ijI'H) (,) (jh/jkIG'hvF'E//f!gwh!iv.hi'j) (,) (ijijHF'gwhf.1) (::) ℣. Di(f)nu(h)me(hi)rá(i)bo(ij) e(jvI'HG'hvF'E)(,)(ge/f!hh/ijij.)(,)(hj!kvIG'hvF'E//fgF'Ef.)(,)(i!jwk_[hl:1]jkvJI'j)os :(ji..) (:) et(i) su(k.i!jw!kvJI')per(i) a(ij)ré(j_hjvIH'hf//hhfhv.hhh_f)(,)(hi!jvIHjvIHif)nam(f.) *(:) mul(d)ti(ef)pli(f.0/[-0.5]hvGF'g)ca(ef)bún(hf/h_i~)tur.(i_[uh:l]jH'Ghi..) (,) (ef'hh'jIH'GF'gwhf.1) (::)",
       source: "Graduale Romanum (GregoBase #148); byte-for-byte the same Common-of-Apostles Gradual text as Sancti/12-21.txt's own spelled-out Graduale.",
       blurb: {
-        text: "Nimis honorati sunt draws both its respond and its verse from Psalm 139, verses 17 and 18. The verse as the psalm has it does not end where the chant ends: the full line in the Vulgate continues, \"Exsurrexi, et adhuc sum tecum,\" meaning \"I rose up, and am still with thee,\" but the gradual sets that closing phrase aside, leaving the verse on the image of multiplication above the sand. In the Thomas formulary, this image is heard alongside the account in John 20 of Thomas refusing to believe until he had touched the wounds, and then confessing Christ.",
+        text: "Nimis honorati sunt draws both its respond and its verse from Psalm 139, verses 17 and 18. The verse as the psalm has it does not end where the chant ends: the full line in the Vulgate continues, \"Exsurrexi, et adhuc sum tecum,\" meaning \"I rose up, and am still with thee,\" but the gradual sets that closing phrase aside, leaving the verse on the image of multiplication above the sand. The Gospel of the day, from John 20, is the account of Thomas refusing to believe until he had touched the wounds, and then confessing Christ.",
         source: "Ps. 139:17-18 (Vulgate numbering Ps. 138:17-18) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-21 (Missale Romanum formulary)",
       },
     },
@@ -4901,7 +4901,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) IN(e!g'h) o(hiH'G)mnem(g.ggg//hihi) ter(ghE'D)(,)(de/ghg___//hi/k_[hl:1]i/j_kh)ram(h.) *(;) ex(jj)í(j_i)vit(jjj_h) so(hjjh)nus(h.) e(gh)ó(hjj'1jjh//kjjh/ig)rum :(g.) (:) et(jj) in(j) fi(kjjh)nes(h) or(g!jjj)bis(j) ter(hig)rae(e!geg.) (;) ver(deg)ba(e/ghg___//ikj'kvJ'IH) e(h)ó(h)rum.(h!iwjjvIHiih.0) (::)",
       source: "Graduale Romanum (GregoBase #570); Sancti/12-21.txt's Offertorium cross-references @Sancti/07-04oct (the Octave of Sts. Peter & Paul), whose own Offertorium is this proper text (Ps 18:5).",
       blurb: {
-        text: "In omnem terram draws on a single verse, Psalm 19:5, taken from a psalm that opens by describing the heavens declaring God's glory day and night. The melody carrying these words had a life beyond the liturgy. A late 14th-century composer known as Johannes Alanus took it as the tenor cantus firmus of his isorhythmic motet Sub Arturo plebs, one of the most rhythmically intricate pieces of its era, built around the chant melody as a structural foundation while two newly composed voices sang above it.",
+        text: "Psalm 19 is a hymn to creation, and the verses surrounding this single quotation speak of day and night pouring forth speech and of the sun rejoicing like a giant to run its course. The verse itself, \"their sound hath gone forth into all the earth,\" describes the voice of the heavens in that original setting, but the liturgy applies it here to the apostles. The melody also served as the borrowed tenor voice in a 14th-century isorhythmic motet, Sub Arturo plebs, by the English composer Johannes Alanus, who died in 1373.",
         source: "Ps. 19:5 (Vulgate numbering Ps. 18:5) (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Isorhythm\" (rev. 1322163626); Wikipedia, \"Sub Arturo plebs\" (rev. 1326414432)",
       },
     },
@@ -5009,7 +5009,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(c)ne(d)dí(ixdh'!iv)cam(hg~) Dó(h!jjj_h)mi(hg)num,(h.) *(;) qui(f) mi(g.h!iwj_h)hi(h) trí(h)bu(hgh)it(fg!hvhg.) (,) in(f)tel(ghg~)lé(h/jjjvG'F//h_g/hjh___!iwj_h)ctum :(h.) (:) pro(f)vi(g)dé(h)bam(j) De(jkJ'H)um(h.) (;) in(f) con(gh)spé(h_fh)ctu(h) me(gh!jjjggf)o(f.) sem(ixh_g/ihhf~)per :(gf..) (:) quó(fh)ni(h!iwji)am(ijh'ivG'Fg.) (,) a(f!gwhg) dex(h_f/g_[oh:h]f/hjh___!iwj)tris(g) est(f) mi(d!ew!fvED'e)hi,(dc..) (;) ne(d) com(fe~)mó(f_d//gf/gffd//g_[oh:h]f//hvGF)(,)(fff/gf/gffe)ve(de!fvED'e)ar.(e[ll:1]d..) (::)",
       source: "Graduale Romanum (GregoBase #143, Solesmes) — per Sancti/06-05.txt's [Offertorium] (Ps 15:7-8); its parenthetical seasonal \"(Allelúja.)\" is not modeled here, consistent with this project not tracking the general Paschaltide alleluia-append rubric elsewhere.",
       blurb: {
-        text: "Benedicam Dominum draws its text from Psalm 16, verses 7 and 8, but trims verse 7. The full verse 7 continues beyond the opening clause, adding that the reins, or inward conscience, reproved the singer through the night; the offertory sets only the first clause, then moves directly to verse 8 complete. The two kept portions join the act of blessing God for understanding to the image of keeping him always in sight, at his right hand, unmoved.",
+        text: "Benedicam Dominum draws from two consecutive verses of Psalm 16, but drops the second half of verse 7. The full verse reads, in the Douay-Rheims, \"I will bless the Lord, who hath given me understanding: moreover, my reins also have corrected me even till night\"; the offertory takes only the first clause, then moves directly into verse 8. The omitted phrase, about the inmost being offering correction through the night, falls away, and the two remaining thoughts, blessing God for understanding and keeping God always in sight, join into a single, uninterrupted act of trust.",
         source: "Ps. 16:7, 8 (Vulgate numbering Ps. 15:7, 8) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
