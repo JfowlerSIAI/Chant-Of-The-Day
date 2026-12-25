@@ -84,17 +84,21 @@
   // playback.js reads pitch straight off score.notations[].notes[].pitch, so this
   // is the only place to fix it.
   //
-  // Drop the octave test rather than repair it: adjustStep already keys on the
-  // step (pitch class), a chant's ambitus is about a ninth, and "flatten this
-  // pitch class for the rest of the word" is what a flat on the one B line of a
-  // c4 chant means in practice.
+  // Apply the sign where the letter becomes a pitch instead, and only to notes on
+  // the sign's own staff line. Dropping the octave test alone isn't enough:
+  // adjustStep lowers Ti and Mi alike, so a B-flat also turned every later E in its
+  // word into E-flat ("ixhiHG'ge." ended on E-flat).
   //
   // Not patched, deliberately: the cb3/cb4 clef-signature flat is broken the same
   // way (DoClef.staffPositionToPitch compares defaultAccidental.step, but
   // Accidental only ever sets staffPosition). No chant in data/ uses those clefs.
-  if (window.exsurge && window.exsurge.Accidental) {
-    window.exsurge.Accidental.prototype.applyToPitch = function (pitch) {
-      pitch.step = this.adjustStep(pitch.step);
+  if (window.exsurge && window.exsurge.Gabc) {
+    window.exsurge.Gabc.convertGabcStaffPositionToScribamPitch = function (clef, letter) {
+      var line = this.convertGabcStaffPositionToScribamStaffPosition(clef, letter);
+      var pitch = clef.staffPositionToPitch(line);
+      var sign = clef.activeAccidental;
+      if (sign && sign.staffPosition === line) pitch.step = sign.adjustStep(pitch.step);
+      return pitch;
     };
   }
 
@@ -213,10 +217,26 @@
   //
   // Braces in the words -- "al(f)le(g)lú(h){ia}.(g)" -- only tell Gregorio how to
   // center a syllable. Exsurge printed them, so they are dropped outside note groups.
+  //
+  // A syllable can have a space before its punctuation -- "gen(efe___)tes :(e.)" -- but
+  // Exsurge splits at every space. It made "tes" a syllable without notes, which is a
+  // silent breath in the middle of the word, and gave its note to the ":". Close the gap.
+  //
+  // "hvv" and "hsss" are shorthand for a repeated note, "hv/hv" and "hs/hs/hs"
+  // (gregorio-project.github.io/gabc/details.html#repetitions). Exsurge reads one note
+  // however many times the shape is given, so write the repeats out.
   function sanitizeGabc(gabc) {
     return gabc.replace(/[a-m]\+(?=::)/g, "")
-      .replace(/\([^)]*\)|[{}]/g, function (m) { return m[0] === "(" ? m.replace(/\[[^\]]*\]/g, "") : ""; })
+      .replace(/([^\s()]) +([:;!?.,]*\()/g, "$1$2")
+      .replace(/\([^)]*\)|[{}]/g, function (m) { return m[0] === "(" ? sanitizeNotes(m) : ""; })
       .replace(/([A-M]'?)~/g, "$1");
+  }
+
+  function sanitizeNotes(group) {
+    return group.replace(/\[[^\]]*\]/g, "")
+      .replace(/([a-m])(vv+|ss+)/g, function (_, letter, shapes) {
+        return shapes.split("").map(function (shape) { return letter + shape; }).join("/");
+      });
   }
 
   // The synchronous part of Exsurge's ChantScore.performLayout.

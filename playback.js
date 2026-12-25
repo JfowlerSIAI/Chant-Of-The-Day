@@ -140,17 +140,22 @@ window.ChantPlayback = (function () {
   // Exsurge auto-inserts a clef at each line start and a custos ("Custod…") at each
   // line end; neither is in score.notations. Every other ChantNotationElement group
   // is, in order — so filtering those two yields groups aligned 1:1 with notations.
+  // A clef that follows another group is a change of clef written in the chant, as in
+  // many Graduals before the verse. It is in score.notations, so it has to stay.
   function notationGroups(svg) {
     var all = Array.prototype.slice.call(svg.querySelectorAll("g.ChantNotationElement"));
     return all.filter(function (g) {
       var uses = g.getElementsByTagName("use");
       for (var i = 0; i < uses.length; i++) {
         var href = uses[i].getAttribute("xlink:href") || uses[i].getAttribute("href") || "";
-        if (/Clef|Custod/.test(href)) return false;
+        if (/Custod/.test(href)) return false;
+        if (/Clef/.test(href)) return isNotation(g.previousElementSibling);
       }
       return true;
     });
   }
+
+  function isNotation(el) { return !!el && el.classList.contains("ChantNotationElement"); }
 
   var activeNoteEl = null;  // currently tinted single-note glyph, if using the dim/bright split
 
@@ -202,10 +207,25 @@ window.ChantPlayback = (function () {
     var groups = notationGroups(svg);
     var aligned = groups.length === score.notations.length;
     var Mora = ex.Mora, Episema = ex.HorizontalEpisema, QUIL = ex.NoteShape.Quilisma;
+    var LineBreak = ex.ChantLineBreak;
     var out = [];
     var lastNoteStep = null;   // for "lengthen the note before a quilisma"
 
+    // A repeated dot or episema covers the notes before it as well: "gf.." is "g.f."
+    // and "efe___" is "e_f_e_". Exsurge puts every repeat on the last note.
+    function reachBack(signs, beats) {
+      for (var k = 2; k <= signs; k++) {
+        var earlier = out[out.length - k];
+        if (!earlier || earlier.rest) return;
+        earlier.beats = Math.max(earlier.beats, beats);
+      }
+    }
+
     score.notations.forEach(function (nt, i) {
+      // A flat or natural sign, a change of clef and a forced line break are notations
+      // of their own in Exsurge, but they take no time: no note, and no breath either.
+      if (nt.isAccidental || nt.isClef || (LineBreak && nt instanceof LineBreak)) return;
+
       var group = aligned ? groups[i] : null;
       var sounding = (nt.notes || []).filter(function (n) { return !n.isAccidental && n.pitch; });
 
@@ -226,11 +246,9 @@ window.ChantPlayback = (function () {
 
       sounding.forEach(function (n, j) {
         var beats = 1;
-        var marks = n.markings || [];
-        var hasMora = Mora && marks.some(function (m) { return m instanceof Mora; });
-        var hasEpisema = Episema && marks.some(function (m) { return m instanceof Episema; });
-        if (hasEpisema) beats += EPISEMA_ADD;
-        if (hasMora) beats = Math.max(beats, MORA_MULT);
+        var moras = countMarks(n, Mora), episemas = countMarks(n, Episema);
+        if (episemas) beats += EPISEMA_ADD;
+        if (moras) beats = Math.max(beats, MORA_MULT);
 
         // A quilisma broadens the PREVIOUS note (the quilisma itself passes quickly).
         if (n.shape === QUIL && lastNoteStep) {
@@ -247,9 +265,15 @@ window.ChantPlayback = (function () {
         };
         out.push(step);
         lastNoteStep = step;
+        reachBack(moras, MORA_MULT);
+        reachBack(episemas, 1 + EPISEMA_ADD);
       });
     });
     return out;
+  }
+
+  function countMarks(note, Mark) {
+    return (note.markings || []).filter(function (m) { return Mark && m instanceof Mark; }).length;
   }
 
   /* ---- Scheduler ---------------------------------------------------------- */

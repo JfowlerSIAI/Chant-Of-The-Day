@@ -249,6 +249,13 @@ source corrections, and wrong-note reports are all useful.
 Run `node tests/gabc-to-abc-tests.cjs` from the repository root. The test uses
 three bundled chant scores to check the legacy converter's pitch sequences.
 
+## Test score playback
+
+Run `node tests/score-playback-tests.cjs` from the repository root, for example after
+adding a chant. It renders every score in `data/` with the bundled Exsurge and checks
+that playback gives the notes, lengths and pauses written in the GABC, and that each
+note is highlighted. The tests use only Node.js built-ins.
+
 ---
 
 ## Licensing
